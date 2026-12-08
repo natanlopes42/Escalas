@@ -94,6 +94,14 @@
     "id": "cat-1796763116608",
     "nome": "Internação",
     "icone": "📋",
-    "escalas": []
+    "escalas": [
+      {
+        "id": "esc-1796763145494",
+        "nome": "Pádua",
+        "desc": "avalia o risco de tromboembolismo venoso (TEV) em pacientes adultos internados por condições clínica",
+        "url": "https://www.tadeclinicagem.com.br/guia/calculadoras/21/padua/",
+        "imagem": ""
+      }
+    ]
   }
 ]
