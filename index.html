@@ -34,8 +34,16 @@
       justify-content: space-between;
       align-items: center;
     }
-    header h1 { font-size: 1.4rem; cursor: pointer; }
-    .header-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    header h1 { font-size: 1.35rem; cursor: pointer; }
+    .header-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+    .status-badge {
+      font-size: 0.8rem;
+      padding: 5px 10px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.18);
+      color: white;
+    }
 
     .container { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
 
@@ -166,7 +174,7 @@
       max-height: 90vh;
       overflow-y: auto;
     }
-    .modal h2 { margin-bottom: 16px; font-size: 1.2rem; }
+    .modal h2 { margin-bottom: 14px; font-size: 1.2rem; }
     .form-group { margin-bottom: 14px; }
     .form-group label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 5px; }
     .form-group input, .form-group textarea {
@@ -200,10 +208,11 @@
 
   <header>
     <div class="header-content">
-<h1 onclick="voltarInicio()">🩺 Escalas Médicas - Natan Lopes</h1>
+      <h1 onclick="voltarInicio()">🩺 Escalas Médicas - Natan Lopes</h1>
       <div class="header-actions">
+        <span id="status-sync" class="status-badge">☁️ Carregando...</span>
         <button class="btn btn-light" onclick="abrirModalCategoria()">+ Categoria</button>
-        <button class="btn btn-light" onclick="abrirModalBackup()">💾 Backup</button>
+        <button class="btn btn-light" onclick="abrirModalSync()">⚙️ Nuvem</button>
       </div>
     </div>
   </header>
@@ -276,8 +285,8 @@
         <input type="file" id="escala-img-file" accept="image/*">
       </div>
       <div class="form-group">
-        <label>Ou cole o caminho/link de uma imagem (ex: imagens/pps.jpg)</label>
-        <input type="text" id="escala-img-url" placeholder="imagens/pps.jpg ou https://...">
+        <label>Ou cole o link de uma imagem</label>
+        <input type="text" id="escala-img-url" placeholder="https://...">
       </div>
       <div class="modal-footer">
         <button class="btn btn-outline" onclick="fecharModais()">Cancelar</button>
@@ -294,31 +303,36 @@
     </div>
   </div>
 
-  <!-- Modal Backup -->
-  <div id="modal-backup" class="modal-bg">
+  <!-- Modal Configuração da Nuvem (GitHub) -->
+  <div id="modal-sync" class="modal-bg">
     <div class="modal">
-      <h2>Backup dos Dados</h2>
-      <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 16px;">
-        As escalas adicionadas pelo site ficam salvas neste navegador. Use os botões abaixo para transferir para outro aparelho.
+      <h2>⚙️ Salvamento na Nuvem (GitHub)</h2>
+      <p style="font-size: 0.88rem; color: var(--muted); margin-bottom: 14px;">
+        Cole seu Token do GitHub abaixo para que toda alteração seja salva automaticamente no repositório e apareça em qualquer PC ou celular.
       </p>
-      <div style="display:flex; flex-direction:column; gap:10px;">
-        <button class="btn btn-primary" onclick="exportarDados()">⬇️ Baixar Backup (.json)</button>
-        <label class="btn btn-outline" style="justify-content:center;">
-          ⬆️ Restaurar Backup (.json)
-          <input type="file" accept=".json" style="display:none;" onchange="importarDados(event)">
-        </label>
-        <button class="btn btn-outline" style="color:var(--danger);" onclick="resetarDados()">🗑️ Restaurar padrão inicial</button>
+      <div class="form-group">
+        <label>Seu usuário do GitHub</label>
+        <input type="text" id="gh-owner" placeholder="Ex: natanlopes">
       </div>
-      <div class="modal-footer">
-        <button class="btn btn-outline" onclick="fecharModais()">Fechar</button>
+      <div class="form-group">
+        <label>Nome do Repositório</label>
+        <input type="text" id="gh-repo" placeholder="Ex: escalas-medicas">
+      </div>
+      <div class="form-group">
+        <label>Token do GitHub (Fine-grained)</label>
+        <input type="password" id="gh-token" placeholder="github_pat_...">
+      </div>
+      <div class="modal-footer" style="justify-content: space-between;">
+        <button class="btn btn-outline" style="color:var(--danger);" onclick="limparToken()">Desconectar</button>
+        <div style="display:flex; gap:8px;">
+          <button class="btn btn-outline" onclick="fecharModais()">Cancelar</button>
+          <button class="btn btn-primary" onclick="salvarConfigGitHub()">Salvar e Sincronizar</button>
+        </div>
       </div>
     </div>
   </div>
 
   <script>
-    // =========================================================================
-    // DADOS INICIAIS (Você pode editar aqui direto no GitHub se quiser fixo)
-    // =========================================================================
     const dadosPadrao = [
       {
         id: "cat-paliativos",
@@ -409,11 +423,125 @@
     let dados = JSON.parse(localStorage.getItem("escalas_medicas_v1")) || dadosPadrao;
     let categoriaAtualId = null;
 
-    function salvarNoNavegador() {
+    // Detecta automaticamente usuário e repositório quando está no GitHub Pages
+    function detectarGitHub() {
+      const host = window.location.hostname;
+      const pathParts = window.location.pathname.split("/").filter(Boolean);
+      let owner = localStorage.getItem("gh_owner") || "";
+      let repo = localStorage.getItem("gh_repo") || "";
+
+      if (!owner && host.endsWith(".github.io")) {
+        owner = host.replace(".github.io", "");
+      }
+      if (!repo && host.endsWith(".github.io") && pathParts.length > 0) {
+        repo = pathParts[0];
+      }
+      return {
+        owner,
+        repo,
+        token: localStorage.getItem("gh_token") || ""
+      };
+    }
+
+    function setStatus(texto) {
+      document.getElementById("status-sync").textContent = texto;
+    }
+
+    function utf8ToBase64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = "";
+      bytes.forEach(b => bin += String.fromCharCode(b));
+      return btoa(bin);
+    }
+
+    // Carrega dados.json direto do GitHub (funciona em qualquer PC sem precisar de token)
+    async function carregarDaNuvem() {
+      const { owner, repo, token } = detectarGitHub();
+      if (!owner || !repo) {
+        setStatus("💻 Modo local");
+        renderizar();
+        return;
+      }
+
+      try {
+        const headers = { "Accept": "application/vnd.github.v3.raw" };
+        if (token) headers["Authorization"] = `Bearer ${token}`;
+
+        const res = await fetch(`https://api.github.com/repos/${owner}/${repo}/contents/dados.json?t=${Date.now()}`, { headers });
+
+        if (res.ok) {
+          const nuvem = await res.json();
+          if (Array.isArray(nuvem)) {
+            dados = nuvem;
+            localStorage.setItem("escalas_medicas_v1", JSON.stringify(dados));
+            setStatus(token ? "☁️ Sincronizado" : "☁️ Somente leitura");
+          }
+        } else if (res.status === 404) {
+          setStatus(token ? "☁️ Pronto p/ salvar" : "⚙️ Configure a Nuvem");
+        } else {
+          // Fallback para o arquivo estático se bater limite da API
+          const fallback = await fetch(`./dados.json?t=${Date.now()}`);
+          if (fallback.ok) {
+            dados = await fallback.json();
+            setStatus("☁️ Sincronizado");
+          }
+        }
+      } catch (e) {
+        setStatus("💻 Offline (local)");
+      }
+      renderizar();
+    }
+
+    // Salva dados.json no GitHub automaticamente
+    async function salvarTudo() {
       try {
         localStorage.setItem("escalas_medicas_v1", JSON.stringify(dados));
+      } catch (e) {}
+
+      const { owner, repo, token } = detectarGitHub();
+      if (!owner || !repo || !token) {
+        setStatus("⚠️ Salvo só neste PC");
+        return;
+      }
+
+      setStatus("⏳ Salvando...");
+      try {
+        const url = `https://api.github.com/repos/${owner}/${repo}/contents/dados.json`;
+        const headers = {
+          "Authorization": `Bearer ${token}`,
+          "Accept": "application/vnd.github+json",
+          "Content-Type": "application/json"
+        };
+
+        // Busca o SHA atual do arquivo (se já existir)
+        let sha = null;
+        const getRes = await fetch(`${url}?t=${Date.now()}`, { headers });
+        if (getRes.ok) {
+          const fileInfo = await getRes.json();
+          sha = fileInfo.sha;
+        }
+
+        const body = {
+          message: "Atualizar escalas médicas",
+          content: utf8ToBase64(JSON.stringify(dados, null, 2))
+        };
+        if (sha) body.sha = sha;
+
+        const putRes = await fetch(url, {
+          method: "PUT",
+          headers,
+          body: JSON.stringify(body)
+        });
+
+        if (putRes.ok) {
+          setStatus("☁️ Salvo no GitHub ✅");
+        } else {
+          const err = await putRes.json();
+          setStatus("❌ Erro ao salvar");
+          alert("Erro ao salvar no GitHub: " + (err.message || "verifique seu Token em ⚙️ Nuvem."));
+        }
       } catch (e) {
-        alert("Limite de armazenamento do navegador atingido (muitas imagens grandes). Considere hospedar as imagens na pasta 'imagens' do GitHub.");
+        setStatus("❌ Sem conexão");
       }
     }
 
@@ -538,7 +666,6 @@
       renderizar();
     }
 
-    // Modais
     function fecharModais() {
       document.querySelectorAll(".modal-bg").forEach(m => m.classList.remove("active"));
     }
@@ -555,17 +682,17 @@
       if (!nome) return alert("Digite o nome da categoria.");
 
       dados.push({ id: "cat-" + Date.now(), nome, icone, escalas: [] });
-      salvarNoNavegador();
       fecharModais();
       renderizar();
+      salvarTudo();
     }
 
     function excluirCategoria(event, id) {
       event.stopPropagation();
       if (!confirm("Deseja excluir esta categoria e todas as escalas dentro dela?")) return;
       dados = dados.filter(c => c.id !== id);
-      salvarNoNavegador();
       renderizar();
+      salvarTudo();
     }
 
     function abrirModalEscala() {
@@ -600,13 +727,13 @@
         const img = new Image();
         img.onload = () => {
           const canvas = document.createElement("canvas");
-          const maxW = 1200;
+          const maxW = 1000;
           let w = img.width, h = img.height;
           if (w > maxW) { h = Math.round((h * maxW) / w); w = maxW; }
           canvas.width = w;
           canvas.height = h;
           canvas.getContext("2d").drawImage(img, 0, 0, w, h);
-          callback(canvas.toDataURL("image/jpeg", 0.82));
+          callback(canvas.toDataURL("image/jpeg", 0.78));
         };
         img.src = e.target.result;
       };
@@ -640,9 +767,9 @@
             imagem: imagemFinal || ""
           });
         }
-        salvarNoNavegador();
         fecharModais();
         renderizar();
+        salvarTudo();
       };
 
       if (fileInput.files && fileInput.files[0]) {
@@ -658,8 +785,8 @@
       if (!confirm("Deseja excluir esta escala?")) return;
       const cat = dados.find(c => c.id === catId);
       cat.escalas = cat.escalas.filter(e => e.id !== escalaId);
-      salvarNoNavegador();
       renderizar();
+      salvarTudo();
     }
 
     function verImagem(catId, escalaId) {
@@ -669,49 +796,36 @@
       document.getElementById("modal-imagem").classList.add("active");
     }
 
-    // Backup
-    function abrirModalBackup() {
-      document.getElementById("modal-backup").classList.add("active");
+    // Configuração da Nuvem
+    function abrirModalSync() {
+      const cfg = detectarGitHub();
+      document.getElementById("gh-owner").value = cfg.owner;
+      document.getElementById("gh-repo").value = cfg.repo;
+      document.getElementById("gh-token").value = cfg.token;
+      document.getElementById("modal-sync").classList.add("active");
     }
 
-    function exportarDados() {
-      const blob = new Blob([JSON.stringify(dados, null, 2)], { type: "application/json" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = "backup-escalas-medicas.json";
-      a.click();
-    }
+    async function salvarConfigGitHub() {
+      const owner = document.getElementById("gh-owner").value.trim();
+      const repo = document.getElementById("gh-repo").value.trim();
+      const token = document.getElementById("gh-token").value.trim();
 
-    function importarDados(event) {
-      const file = event.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = e => {
-        try {
-          const novo = JSON.parse(e.target.result);
-          if (Array.isArray(novo)) {
-            dados = novo;
-            salvarNoNavegador();
-            fecharModais();
-            voltarInicio();
-            alert("Backup restaurado com sucesso!");
-          }
-        } catch {
-          alert("Arquivo inválido.");
-        }
-      };
-      reader.readAsText(file);
-    }
+      if (!owner || !repo || !token) return alert("Preencha usuário, repositório e token.");
 
-    function resetarDados() {
-      if (!confirm("Isso vai apagar suas alterações e voltar às escalas iniciais. Continuar?")) return;
-      localStorage.removeItem("escalas_medicas_v1");
-      dados = JSON.parse(JSON.stringify(dadosPadrao));
+      localStorage.setItem("gh_owner", owner);
+      localStorage.setItem("gh_repo", repo);
+      localStorage.setItem("gh_token", token);
       fecharModais();
-      voltarInicio();
+      await salvarTudo();
     }
 
-    renderizar();
+    function limparToken() {
+      localStorage.removeItem("gh_token");
+      fecharModais();
+      setStatus("☁️ Somente leitura");
+    }
+
+    carregarDaNuvem();
   </script>
 </body>
 </html>
