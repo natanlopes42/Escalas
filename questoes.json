@@ -1,0 +1,2676 @@
+[
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 59 anos tem o histórico de diabete melito tipo 1 há cerca de 40 anos, complicado por doença renal de estadio final em programa de hemodiálise três vezes por semana há 12 anos. Ela está internada para tratamento de várias feridas extremamente dolorosas nas extremidades inferiores, consistentes com calcifilaxia. O tratamento com analgésicos simples não foi eficaz. Como a dor é muito intensa, optou-se por prescrever um medicamento mais forte. Nessa paciente, a escolha é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "hidromorfona.",
+        "correta": true,
+        "explicacao": "A hidromorfona e a metanona são opções seguras em pacientes com insuficiência renal avançada, pois seus metabólitos não se acumulam de forma tóxica como ocorre com a morfina."
+      },
+      {
+        "letra": "B",
+        "texto": "meperidina.",
+        "correta": false,
+        "explicacao": "A meperidina gera um metabólito tóxico (normeperidina) que pode causar neurotoxicidade e convulsões, sendo fortemente desaconselhada, especialmente em DRC."
+      },
+      {
+        "letra": "C",
+        "texto": "morfina.",
+        "correta": false,
+        "explicacao": "A morfina possui metabólitos ativos (morfina-6-glicuronídeo) que se acumulam na insuficiência renal grave, resultando em sedação profunda e depressão respiratória."
+      },
+      {
+        "letra": "D",
+        "texto": "tramadol.",
+        "correta": false,
+        "explicacao": "O tramadol tem eliminação predominantemente renal e seus metabólitos também podem acumular-se, além de ser menos potente para dores neuropáticas intensas como na calcifilaxia."
+      }
+    ],
+    "id": "q_1796768954084_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um Médico atende, no Pronto-Socorro, uma mulher de 27 anos, casada, com sangramento vaginal de quantidade moderada. Durante a consulta esta revela que praticou um aborto, usando misoprostol comprado pela internet. Qual deve ser a atitude do médico? Assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Comunicar o fato à autoridade policial por tratar-se de crime contra a vida",
+        "correta": false,
+        "explicacao": "O sigilo médico é protegido por lei e a revelação de segredo profissional obtido em virtude da profissão é vedada, exceto por justa causa, dever legal ou consentimento, sendo que a confissão de ato ilícito pelo paciente não obriga a denúncia policial."
+      },
+      {
+        "letra": "B",
+        "texto": "Fazer um Boletim de Ocorrência na Delegacia mais próxima, sem revelar o nome da paciente",
+        "correta": false,
+        "explicacao": "O médico deve prestar atendimento de urgência e garantir o sigilo profissional, não cabendo a realização de Boletim de Ocorrência por ato praticado pela própria paciente."
+      },
+      {
+        "letra": "C",
+        "texto": "Não comunicar o fato à autoridade policial ou judicial.",
+        "correta": true,
+        "explicacao": "A confissão de aborto está protegida pelo segredo médico. O papel do médico é prestar assistência à saúde, sem dever legal de denúncia que viole o sigilo profissional nesta situação."
+      },
+      {
+        "letra": "D",
+        "texto": "Comunicar ao Diretor Clínico do hospital, a quem cabe fazer este tipo de denúncia.",
+        "correta": false,
+        "explicacao": "Nenhum membro da equipe de saúde possui o dever ou a prerrogativa de denunciar o aborto induzido à polícia, pois prevalece o sigilo médico e o foco na assistência."
+      }
+    ],
+    "id": "q_1796768954084_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 73a, é admitida em Unidade de Emergência por tosse produtiva, febre e piora progressiva da dispneia há quatro dias. Nas últimas horas, evoluiu com confusão mental e oligúria. Antecedentes pessoais: insuficiência cardíaca com fração de ejeção reduzida (FEVE=30%), doença pulmonar obstrutiva crônica e doença renal crônica estágio 4. Medicações em uso: bisoprolol, sacubitril/valsartana, furosemida e tiotrópio inalatório. Exame físico: Glasgow=8, extremidades frias, tempo de enchimento capilar=5s; PA=82/48mmHg, FC=118bpm, FR=32irpm, temperatura axilar=38,7°C, SpO2=89% sob O2 15L/min em máscara com reservatório. Exames laboratoriais: lactato=7.6mmol/L, creatinina=2,5mg/dL, potássio=5,8mEq/L, pH=7,12, HCO3-=12mEq/L. Apesar das medidas de suporte e do tratamento instituído, evoluiu com parada cardiorrespiratória em assistolia. São realizadas manobras de ressuscitação cardiopulmonar de alta qualidade por 30 minutos, sem retorno da circulação espontânea, após exclusão e tratamento das causas potencialmente reversíveis. A equipe médica considera encerradas as possibilidades de reversão da parada, porém os familiares solicitam que as manobras sejam mantidas até “voltar”. A MANUTENÇÃO DA RESSUSCITAÇÃO CARDIOPULMONAR, NESSA SITUAÇÃO, CARACTERIZA:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Tratamento fútil em senso estrito.",
+        "correta": true,
+        "explicacao": "A manutenção de manobras de reanimação em assistolia refratária, após tempo adequado e exclusão de reversibilidades, configura tratamento fútil (ou tecnicamente inútil) em senso estrito, pois não trará benefício fisiológico algum."
+      },
+      {
+        "letra": "B",
+        "texto": "Tratamento potencialmente inapropriado.",
+        "correta": false,
+        "explicacao": "Tratamentos potencialmente inapropriados geram dúvidas sobre o benefício real, mas a RCP sem retorno após 30 min em assistolia enquadra-se estritamente na futilidade médica."
+      },
+      {
+        "letra": "C",
+        "texto": "Tratamento proporcional e eticamente adequado.",
+        "correta": false,
+        "explicacao": "Continuar medidas invasivas e sem qualquer chance de sucesso fere o princípio da beneficência e da proporção terapêutica."
+      },
+      {
+        "letra": "D",
+        "texto": "Ortotanásia se interromper a ressuscitação após 35 minutos.",
+        "correta": false,
+        "explicacao": "A ortotanásia refere-se à morte no seu tempo natural, sem prolongamento artificial do processo de morrer; interromper a RCP inútil é uma conduta técnica e ética correta, não sendo sinônimo de eutanásia ou equívoco conceitual."
+      }
+    ],
+    "id": "q_1796768954084_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 55a, apresenta dor abdominal de difícil controle. Antecedentes pessoais: câncer avançado de pâncreas. Medicamentos em uso: morfina 10mg por via oral a cada quatro horas com alívio satisfatório. O paciente não consegue engolir os comprimidos inteiros e, em vez disso, opta por esmagá-los. A MELHOR OPÇÃO PARA FAZER A TRANSIÇÃO DE SEU MEDICAMENTO PARA UMA FORMULAÇÃO DE AÇÃO PROLONGADA É:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Metadona oral de 30mg a cada 12h.",
+        "correta": false,
+        "explicacao": "A conversão direta para metadona é complexa devido à sua farmacocinética imprevisível e meia-vida longa, não sendo a primeira escolha simples para transição de rotina."
+      },
+      {
+        "letra": "B",
+        "texto": "Oxicodona oral de liberação prolongada 10mg a cada 12 horas.",
+        "correta": false,
+        "explicacao": "A dose diária atual de morfina é 10 mg a cada 4 horas, totalizando 60 mg/dia. O equivalente em oxicodona seria em torno de 30 mg/dia (divididos em 15 mg de 12/12h), tornando a dose de 10mg muito baixa."
+      },
+      {
+        "letra": "C",
+        "texto": "Fentanil transdérmico 75mcg/h a cada 72 horas.",
+        "correta": false,
+        "explicacao": "A dose de fentanil transdérmico proposta é excessivamente alta para um paciente com uso de 60 mg/dia de morfina oral, podendo causar intoxicação grave."
+      },
+      {
+        "letra": "D",
+        "texto": "Fentanil transdérmico 25mcg/h a cada 72 horas.",
+        "correta": true,
+        "explicacao": "A dose de morfina oral de 60 mg/dia equivale aproximadamente a fentanil transdérmico de 25 mcg/h, sendo uma opção segura para transição quando o paciente apresenta dificuldade de deglutição."
+      }
+    ],
+    "id": "q_1796768954084_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 72a, foi admitido por dor intensa e difusa em dorso, sendo previamente bem controlado com oxicodona oral, paracetamol e codeína a cada 6h. Nas últimas 24 horas fez uso de seis comprimidos de codeína, sem alívio adequado. Antecedentes pessoais: câncer de pulmão metastático para o cérebro e coluna, diabetes melito, hipertensão arterial e doença renal crônica. Laboratório: creatinina=3,4mg/dL (a creatinina anterior era 1,4 mg/dL). A CONDUTA É:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Meperidina ou codeína.",
+        "correta": false,
+        "explicacao": "A codeína e a meperidina são contraindicadas na insuficiência renal aguda/crônica grave devido ao acúmulo de metabólitos tóxicos."
+      },
+      {
+        "letra": "B",
+        "texto": "Tramadol ou morfina.",
+        "correta": false,
+        "explicacao": "Tanto o tramadol quanto a morfina sofrem excreção renal importante e seus metabólitos acumulam-se no cenário de insuficiência renal avançada (creatinina de 3,4 mg/dL)."
+      },
+      {
+        "letra": "C",
+        "texto": "Codeína ou oxicodona.",
+        "correta": false,
+        "explicacao": "A codeína é inadequada pela DRC. Embora a oxicodona possa ser utilizada com cautela, a alternativa que agrupa opções inadequadas invalida esta escolha."
+      },
+      {
+        "letra": "D",
+        "texto": "Fentanil ou metadona.",
+        "correta": true,
+        "explicacao": "O fentanil e a metadona possuem metabolismo hepático e excreção predominantemente não renal, sendo os opioides de escolha em pacientes com insuficiência renal grave."
+      }
+    ],
+    "id": "q_1796768954084_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um paciente do sexo masculino, de 78 anos de idade, portador de câncer de pulmão com metástases nos ossos e nos gânglios do mediastino, tratado com radioterapia e quimioterapia, passa a maior parte do tempo sentado, incapaz de trabalhar, com necessidade de ajuda para os cuidados rotineiros e com boa cognição, procura o serviço de emergência por conta de febre elevada e mal-estar geral. Qual é a ferramenta apropriada para avaliar esse paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "CURB.",
+        "correta": false,
+        "explicacao": "CURB-65 é um escore de gravidade para pneumonia adquirida na comunidade."
+      },
+      {
+        "letra": "B",
+        "texto": "Classificação de Killip.",
+        "correta": false,
+        "explicacao": "Killip é utilizado para estratificar pacientes com infarto agudo do miocárdio com base na insuficiência cardíaca."
+      },
+      {
+        "letra": "C",
+        "texto": "qSOFA.",
+        "correta": false,
+        "explicacao": "qSOFA avalia risco de sepse fora da UTI, mas não é a escala de performance funcional oncológica descrita no enunciado."
+      },
+      {
+        "letra": "D",
+        "texto": "PPS.",
+        "correta": true,
+        "explicacao": "A Palliative Performance Scale (PPS) avalia a funcionalidade, deambulação, ingesta, nível de consciência e autocuidado em pacientes paliativos, sendo perfeitamente aplicável ao caso."
+      }
+    ],
+    "id": "q_1796768954084_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um médico intensivista encontra-se de plantão em UTI de um hospital. Ele checa que há 4 pedidos de transferências de pacientes internados na emergência para a sua unidade. Porém, há somente um leito de UTI disponível. Qual dos 4 pacientes deve ser priorizado e ter seu pedido de internação na UTI aceito?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Mulher de 66 anos intubada e com hipotensão em uso de noradrenalina IV contínua com diagnóstico de pielonefrite. Antecedentes: tabagismo e diabetes, bom status funcional previamente ao quadro.",
+        "correta": true,
+        "explicacao": "A paciente apresenta falência orgânica aguda (choque séptico necessitando de droga vasoativa) com bom prognóstico funcional prévio e reversibilidade potencial, preenchendo os critérios clássicos de prioridade para leito de UTI."
+      },
+      {
+        "letra": "B",
+        "texto": "Homem de 54 anos com AVC isquêmico com melhora neurológica após trombólise no setor de emergência e em monitorização. Antecedentes; Hipertensão e diabetes com boa aderência ao tratamento.",
+        "correta": false,
+        "explicacao": "Paciente estável após trombólise com melhora neurológica pode ser monitorizado em unidade intermediária ou enfermaria especializada, não exigindo leito de UTI de alta intensidade."
+      },
+      {
+        "letra": "C",
+        "texto": "Homem de 19 anos com síndrome convulsiva e pneumonia. Antecedentes: sequelas neurológicas por traumatismo crânio encefálico há 10 anos. Traqueostomizado e em uso de suporte ventilatório domiciliar há 4 anos.",
+        "correta": false,
+        "explicacao": "Trata-se de paciente com doença crônica estável em seu domicílio, cuja condição basal inclui dependência prolongada de ventilação, sem indicação de priorização aguda sobre falência orgânica reversível."
+      },
+      {
+        "letra": "D",
+        "texto": "Homem de 75 anos intubado por insuficiência respiratória aguda e SARA por pneumonia viral (COVID-19). Antecedentes: Ex-fumante, hipertenso e Insuficiência renal crônica em terapia dialítica. Bom status funcional não dependente de terceiros para atividades de vida diária.",
+        "correta": false,
+        "explicacao": "Embora grave, a presença de comorbidades avançadas associadas à SARA por COVID-19 em ventilação mecânica confere prognóstico reservado quando comparado à paciente com choque séptico reversível e boa reserva funcional."
+      }
+    ],
+    "id": "q_1796768954084_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "No contexto da terminalidade, considera-se como medida adequada, em relação a cuidados paliativos, o(a)",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "uso de opioides, como, por exemplo, codeína e tramadol, para sintomas respiratórios.",
+        "correta": false,
+        "explicacao": "O opioide de escolha para sintomas respiratórios (dispneia) é a morfina em baixas doses, e não codeína ou tramadol."
+      },
+      {
+        "letra": "B",
+        "texto": "prescrição de antieméticos e neurolépticos para controle de vômitos.",
+        "correta": true,
+        "explicacao": "O uso de antieméticos e neurolépticos (como o haloperidol) é uma medida fundamental e adequada no manejo de náuseas e vômitos em pacientes sob cuidados paliativos."
+      },
+      {
+        "letra": "C",
+        "texto": "prescrição de \"soro de manutenção\" ou glicosado para pacientes com impossibilidade de alimentação via oral.",
+        "correta": false,
+        "explicacao": "A hidratação parenteral excessiva em pacientes terminais pode agravar sintomas de congestão, edema e secreções, sendo frequentemente desnecessária."
+      },
+      {
+        "letra": "D",
+        "texto": "colocação de acesso venoso central, caso haja falência de acesso periférico, para que possa ser utilizada a sedação paliativa.",
+        "correta": false,
+        "explicacao": "Em cuidados paliativos exclusivos e terminalidade, vias menos invasivas como a hipodermóclise são preferidas ao acesso venoso central."
+      },
+      {
+        "letra": "E",
+        "texto": "colocação de cateter ou máscara de oxigênio em pacientes com risco de insuficiência respiratória, mesmo que apresentem saturação adequada.",
+        "correta": false,
+        "explicacao": "Oxigenoterapia suplementar não é indicada baseando-se apenas em riscos sem hipoxemia ou desconforto respiratório real."
+      }
+    ],
+    "id": "q_1796768954084_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Endoscopia digestiva alta é um dos exames mais solicitados na clínica médica. Antes da realização desse exame, é necessário que o paciente assine um termo de consentimento esclarecido. Sobre o ato do consentimento esclarecido, é correto afirmar que a discussão sobre esse tipo de termo",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "costuma piorar a relação médico-paciente.",
+        "correta": false,
+        "explicacao": "O consentimento esclarecido fortalece a relação médico-paciente ao promover transparência e confiança."
+      },
+      {
+        "letra": "B",
+        "texto": "pode gerar insegurança no paciente.",
+        "correta": false,
+        "explicacao": "A informação adequada reduz a ansiedade e esclarece dúvidas, aumentando a segurança do paciente."
+      },
+      {
+        "letra": "C",
+        "texto": "melhora a comunicação e reduz litígio.",
+        "correta": true,
+        "explicacao": "Uma comunicação clara e transparente através do termo de consentimento esclarecido melhora o entendimento do paciente e reduz consideravelmente conflitos e litígios médicos."
+      },
+      {
+        "letra": "D",
+        "texto": "pode gerar redução da autonomia do paciente.",
+        "correta": false,
+        "explicacao": "Pelo contrário, o processo de consentimento é a principal ferramenta de exercício da autonomia do paciente."
+      },
+      {
+        "letra": "E",
+        "texto": "pode gerar recusa do procedimento.",
+        "correta": false,
+        "explicacao": "O objetivo principal não é gerar recusa, mas sim garantir que o paciente decida de forma livre e informada."
+      }
+    ],
+    "id": "q_1796768954084_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 25 anos com sarcoma alveolar de partes moles em coxa esquerda há três anos, vem com piora do controle álgico nas últimas semanas. Refere dor de intensidade 8/10 na maior parte do tempo, com irradiação para terço distal de membro. Há uma semana foi aumentada a dose do opioide em 50% com melhora parcial (intensidade 5/10), mas com piora da náusea. Está em uso de dipirona 2 g VO a cada 6 h, morfina 30 mg VO 4/4h e gabapentina 300 mg 3x ao dia. A melhor hipótese diagnóstica e conduta são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hiperalgesia induzida por opioide. Manter doses de morfina e gabapentina e associar segunda droga adjuvante.",
+        "correta": false,
+        "explicacao": "O quadro descrito caracteriza tolerância ao opioide e dor de difícil controle, não hiperalgesia pura, e o simples aumento ou manutenção sem rotação não resolve."
+      },
+      {
+        "letra": "B",
+        "texto": "Hiperalgesia induzida por opioide. Trocar morfina por metadona e manter doses de resgate com morfina.",
+        "correta": true,
+        "explicacao": "Diante da falha com aumento de dose associada a efeitos colaterais e dor persistente, a rotação de opioides (especialmente para metadona, que possui ação em receptores NMDA) é a estratégia ideal."
+      },
+      {
+        "letra": "C",
+        "texto": "Tolerância ao opioide. Reduzir dose de morfina e aumentar dose de gabapetina.",
+        "correta": false,
+        "explicacao": "Reduzir a dose do opioide em um paciente com dor 5/10 e progressão de doença agravaria o sofrimento álgico."
+      },
+      {
+        "letra": "D",
+        "texto": "Tolerância ao opioide. Trocar morfina por oxicodona e associar segunda droga adjuvante.",
+        "correta": false,
+        "explicacao": "Embora a rotação seja válida, a metadona é superior em casos de falha com doses elevadas de morfina associada a componente neuropático e tolerância."
+      }
+    ],
+    "id": "q_1796768954084_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Observa-se atualmente um cenário de envelhecimento populacional, e a incidência de doenças crônico-degenerativas tem aumentado. Nesse contexto, os cuidados paliativos são necessários para garantir qualidade de vida e dignidade de morte aos pacientes que enfrentam doenças que ameaçam a vida. Com relação a cuidados paliativos, assinale a opção correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O acompanhamento pela equipe de cuidados paliativos deve iniciar-se apenas quando não houver mais possibilidade de tratamento modificador de doença.",
+        "correta": false,
+        "explicacao": "Os cuidados paliativos devem ser iniciados precocemente, em conjunto com o tratamento modificador da doença, e não apenas no fim da vida."
+      },
+      {
+        "letra": "B",
+        "texto": "O PPS (Palliative Performance Escale) é um instrumento utilizado para avaliar funcionalidade e varia de 1 a 10; nessa escala, 1 corresponde a funcionalidade totalmente preservada, ao passo que 10 corresponde a processo ativo de morte.",
+        "correta": false,
+        "explicacao": "A escala PPS varia de 0% a 100%, onde 100% significa funcionalidade totalmente preservada e 0% corresponde ao óbito."
+      },
+      {
+        "letra": "C",
+        "texto": "A sedação paliativa pode acontecer em qualquer fase da doença, sendo a meperidina a droga de escolha.",
+        "correta": false,
+        "explicacao": "A sedação paliativa é reservada para sintomas refratários em fase avançada/terminal, e a droga de escolha é o midazolam, nunca a meperidina."
+      },
+      {
+        "letra": "D",
+        "texto": "A morfina, um dos principais opioides utilizados em cuidados paliativos, pode ser administrada por via oral, endovenosa, intramuscular, subcutânea, epidural, intranasal e transdérmica.",
+        "correta": true,
+        "explicacao": "A morfina possui grande versatilidade de vias de administração, sendo amplamente utilizada por via oral, subcutânea, endovenosa, entre outras."
+      }
+    ],
+    "id": "q_1796768954084_10"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "A respeito dos Cuidados Paliativos oferecidos a pacientes com câncer, assinale a alternativa INCORRETA:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Cuidar dos sintomas é prioridade porque o maior objetivo dos Cuidados Paliativos é oferecer ao paciente a melhor qualidade de vida possível. Por isso, os cuidados paliativos não devem ser oferecidos ao paciente somente perto da sua morte.",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta. O cuidado paliativo visa a qualidade de vida e deve começar cedo."
+      },
+      {
+        "letra": "B",
+        "texto": "A dor é vista de forma abrangente e o conceito de “dor total” nos mostra que é importante cuidar de todas as esferas como a dor física, psíquica, social e espiritual.",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta. O conceito de dor total abrange todas essas dimensões do sofrimento."
+      },
+      {
+        "letra": "C",
+        "texto": "A meta da sedação paliativa, quando necessária, é aliviar o sofrimento, sem necessariamente antecipar o momento da morte. Ela deve ser indicada somente nos casos onde o alívio do sofrimento não é possível utilizando-se de outras abordagens.",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta. A sedação paliativa visa o controle de sintomas refratários sem o objetivo de abreviar a vida."
+      },
+      {
+        "letra": "D",
+        "texto": "A morte deve ser abreviada e por isso se fala em \"ortotanásia”, ou seja, morrer no tempo certo, sem prolongar o sofrimento. Devemos sedar o paciente e não mais oferecer tratamentos para evitar outros sofrimentos.",
+        "correta": true,
+        "explicacao": "Esta afirmação é a INCORRETA porque ortotanásia significa a morte no seu tempo certo, sem abreviação (o que seria eutanásia) nem prolongamento artificial (distanásia). A ortotanásia não prega abreviar a vida."
+      }
+    ],
+    "id": "q_1796768954084_11"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 44 anos, em investigação de ascite volumosa e perda ponderal de 15 quilos há 3 meses, com ECOG (Escala de performance) de 4 e o KPS (Kamnofsky) de 10% em avaliação inicial. Tomografia de abdome mostrava grande massa de limites imprecisos envolvendo pâncreas, estômago e infiltrando aorta abdominal. Realizada biópsia da massa por radiointervenção, porém ainda sem resultado. Internada com piora do estado geral, vômitos e distensão abdominal. Exame físico: MEG, descorada 3+/4+, dispneica, FC: 130 bpm, PA: 70 X 50 mmHg. Abdome com ascite volumosa e tensa. Escala de Glasgow = 8. Exames laboratoriais: Hb: 7,4 g%; Ht: 25%; GB: 22.500/mm (10% de bastonetes); creatinina: 3.4 mg/dL, ureia: 188 mg/dL, sódio: 127 mEq/L, potássio: 5,8 mEq/L. Qual é a conduta mais adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Cuidados paliativos exclusivos.",
+        "correta": true,
+        "explicacao": "Paciente com neoplasia avançada, disfunção de múltiplos órgãos, Glasgow 8, choque circulatório e falência renal, com KPS 10% e ECOG 4, possui prognóstico extremamente reservado, sendo indicada exclusivamente a abordagem de cuidados paliativos de conforto."
+      },
+      {
+        "letra": "B",
+        "texto": "Intubação orotraqueal.",
+        "correta": false,
+        "explicacao": "Medidas invasivas como intubação em paciente com doença oncológica em fase final e falência multiorgânica configuram distanásia."
+      },
+      {
+        "letra": "C",
+        "texto": "Cirurgia de urgência.",
+        "correta": false,
+        "explicacao": "Não há indicação cirúrgica devido à gravidade extrema do quadro clínico e doença oncológica disseminada irrecuperável."
+      },
+      {
+        "letra": "D",
+        "texto": "Radioterapia de urgência.",
+        "correta": false,
+        "explicacao": "Radioterapia não possui papel na instabilidade hemodinâmica e falência orgânica difusa deste cenário."
+      }
+    ],
+    "id": "q_1796768954084_12"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Existem muitas formas de comunicar notícias difíceis aos pacientes, especialmente no ambiente da prática do cuidado paliativo e da oncologia, e um dos protocolos mais usados no mundo é o protocolo SPIKES. Sobre esse protocolo, assinale a alternativa INCORRETA.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A 1ª letra S – “setting up” – significa criar uma situação na qual o paciente irá ouvir a notícia, ainda que o cenário para dar a notícia seja desconfortável.",
+        "correta": true,
+        "explicacao": "Esta é a alternativa INCORRETA, pois o 'setting up' (ou planejar a entrevista) envolve justamente o oposto: garantir privacidade, conforto, ausência de interrupções e um cenário adequado."
+      },
+      {
+        "letra": "B",
+        "texto": "A letra P – “perception” – significa fazer uso de perguntas abertas para avaliar o atual conhecimento do paciente sobre seu cenário clínico e o quanto ele já sabe sobre sua doença.",
+        "correta": false,
+        "explicacao": "Correto, a percepção avalia o que o paciente entende sobre sua condição."
+      },
+      {
+        "letra": "C",
+        "texto": "A letra K – “knowledge” – significa dar a informação ao paciente com linguagem clara, não técnica e em pequenas parcelas, garantindo a compreensão.",
+        "correta": false,
+        "explicacao": "Correto, knowledge refere-se à transmissão do conhecimento de forma adequada."
+      },
+      {
+        "letra": "D",
+        "texto": "A letra E – “emotion” – significa abordar as emoções que surgirem do diagnóstico da pessoa, sejam elas quais forem.",
+        "correta": false,
+        "explicacao": "Correto, emotion aborda a empatia e o suporte emocional diante das reações."
+      },
+      {
+        "letra": "E",
+        "texto": "A 2ª letra S – “summary and strategy” – significa discutir o plano terapêutico necessário e os próximos passos do tratamento da pessoa e resumir as informações que foram passadas.",
+        "correta": false,
+        "explicacao": "Correto, summary and strategy encerra o processo definindo o plano e resumindo a conversa."
+      }
+    ],
+    "id": "q_1796768954084_13"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Sobre os cuidados de fim de vida, é correto afirmar:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Os dispositivos eletrônicos cardíacos implantáveis (marcapasso ou cardioversor-desfibrilador implantável) não devem ser desligados para não configurar eutanásia.",
+        "correta": false,
+        "explicacao": "Desligar terapias que prolongam a vida artificialmente (como a função de desfibrilação de um CDI) a pedido do paciente ou familiares em fim de vida é eticamente aceitável e não constitui eutanásia."
+      },
+      {
+        "letra": "B",
+        "texto": "O melhor momento para conversar sobre a não adoção de ressuscitação cardiopulmonar é quando o paciente se encontra em fase ativa de morte.",
+        "correta": false,
+        "explicacao": "As conversas sobre planejamento de cuidados e DNR devem ocorrer preferencialmente de forma precoce, bem antes da fase ativa de morte."
+      },
+      {
+        "letra": "C",
+        "texto": "A equipe assistencial deve passar informações prognósticas para o paciente e seus familiares, mas de forma compassiva, que os permita falar sobre medos, esperanças e objetivos para os cuidados de fim de vida.",
+        "correta": true,
+        "explicacao": "A comunicação prognóstica deve ser compassiva, sensível e centrada nos valores, medos e objetivos do paciente e de sua família."
+      },
+      {
+        "letra": "D",
+        "texto": "A distanásia é o ato intencional de proporcionar a morte a alguém visando ao alívio dos sintomas e é permitida pelo código de ética médica brasileiro.",
+        "correta": false,
+        "explicacao": "Distanásia é a obstinação terapêutica (prolongamento artificial do processo de morrer). O conceito descrito na alternativa refere-se à eutanásia, que é proibida no Brasil."
+      },
+      {
+        "letra": "E",
+        "texto": "O local da morte deve ser escolhido pela equipe médica e o hospital deve ser a preferência na maioria dos casos.",
+        "correta": false,
+        "explicacao": "Sempre que possível e seguro, respeita-se o desejo do paciente quanto ao local de preferência para o fim de vida, que muitas vezes é o domicílio."
+      }
+    ],
+    "id": "q_1796768954084_14"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, de 91 anos, está internado na enfermaria após queda da própria altura em casa. Esta é sua segunda internação hospitalar em três meses, tendo as anteriores ocorrido por insuficiência cardíaca descompensada complicada por agudização da doença renal crônica. Apresenta antecedentes de insuficiência cardíaca com fração de ejeção reduzida (30%), asma, hipertensão arterial sistêmica, diabetes mellitus tipo 2, insônia, demência leve e doença renal crônica estágio 3. Ao exame físico, observa-se edema 1+ em membros inferiores bilateralmente. Avaliações direcionadas para delirium e depressão não sugerem esses diagnósticos. Os exames laboratoriais, incluindo análise de urina, estão dentro dos limites da normalidade. Radiografias não mostraram fraturas ou outras lesões. A família relata que ele vive sozinho há um ano, desde o falecimento da companheira, apresentando perda progressiva de peso (8kg nos últimos três meses) e força neste período. Antes conseguia andar pela casa com o auxílio de andador, mas atualmente necessita de cadeira de rodas e ajuda para tomar banho e se vestir. Passou a usar fraldas por incontinência urinária, que ele atribui ao uso de diurético e à dificuldade de locomoção até o banheiro. O paciente expressa forte desejo de permanecer em casa e evitar instituições de longa permanência, valorizando sua qualidade de vida como prioridade. Sua filha, que mora a mais de uma hora de distância, manifesta preocupação com a falta de suporte e pergunta sobre as opções de cuidado disponíveis. Qual das seguintes recomendações é mais apropriada para este paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Reabilitação em centro especializado em reabilitação intensiva.",
+        "correta": false,
+        "explicacao": "O paciente possui declínio funcional avançado e comorbidades graves múltiplas, não sendo candidato ideal para reabilitação intensiva."
+      },
+      {
+        "letra": "B",
+        "texto": "Encaminhamento para hospice com base no prognóstico do paciente.",
+        "correta": false,
+        "explicacao": "Embora em cuidados paliativos, o desejo expresso do paciente é permanecer em sua casa, devendo-se organizar o suporte domiciliar."
+      },
+      {
+        "letra": "C",
+        "texto": "Conversar sobre valores e estruturar plano de cuidado.",
+        "correta": true,
+        "explicacao": "Diante do perfil de fragilidade avançada, declínio funcional, desejo expresso de ficar em casa e preocupação familiar, a conduta ideal é o alinhamento de valores e a estruturação de um plano de cuidados voltado para o suporte domiciliar e qualidade de vida."
+      },
+      {
+        "letra": "D",
+        "texto": "Endoscopia alta e investigação de perda de peso não intencional.",
+        "correta": false,
+        "explicacao": "Investigações invasivas agressivas não são condizentes com o perfil de fragilidade e prioridades de conforto do paciente."
+      }
+    ],
+    "id": "q_1796768954084_15"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Júnia é uma paciente de 23 anos, que lhe traz um resultado de exame em consulta na UBS. O exame em questão é um ultrassom abdominal total, realizado devido a dores no abdome e perda de peso há 03 meses. No laudo, você encontra a seguinte descrição: “presença de lesões compatíveis com hepatocarcinoma”. A paciente ainda não leu o laudo. Diante desse cenário, como deve se portar o médico ao dar essa notícia para a paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A notícia deve ser dada o mais breve possível, com algum espaço para reações emotivas, dada a gravidade do quadro.",
+        "correta": true,
+        "explicacao": "A comunicação de más notícias requer empatia, ambiente adequado, transmissão gradual e respeito ao tempo do paciente para processar as emoções."
+      },
+      {
+        "letra": "B",
+        "texto": "Todas as informações devem ser dadas nesse momento, uma vez que é direito do paciente ter o completo conhecimento do seu quadro, mesmo que este não queira.",
+        "correta": false,
+        "explicacao": "O ritmo da informação deve ser dosado conforme a capacidade de absorção do paciente, respeitando também o direito de não saber, caso manifeste."
+      },
+      {
+        "letra": "C",
+        "texto": "Após receber a notícia, a paciente pode demonstrar reações emocionais fortes. Nesse momento, o silêncio do profissional pode ser adequado para dar espaço à paciente.",
+        "correta": true,
+        "explicacao": "O uso do silêncio empático e o acolhimento são fundamentais durante a comunicação de más notícias."
+      },
+      {
+        "letra": "D",
+        "texto": "Não faz parte de um momento de notícias difíceis dar um planejamento ao paciente. Isso deve ser realizado em um segundo momento.",
+        "correta": false,
+        "explicacao": "O protocolo de comunicação (SPIKES) inclui discutir estratégias e próximos passos ao final da consulta."
+      },
+      {
+        "letra": "E",
+        "texto": "Não deve haver preocupação com um local confortável para dar a notícia.",
+        "correta": false,
+        "explicacao": "O ambiente adequado e confortável é um dos primeiros passos fundamentais (Setting up)."
+      }
+    ],
+    "id": "q_1796768954084_16"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 88 anos com 6 anos de escolaridade, que se locomove em cadeira de rodas e com necessidade de auxílio para transferência devido à fratura de fêmur há 2 anos, foi ao cartório assinar a transferência da escritura de imóvel que acabara de vender. O escrivão não quis aceitar, julgando que a mulher era incapaz de tomar decisões sobre seus bens. Há 15 dias, ela foi avaliada por você com os seguintes resultados: avaliação cognitiva - miniexame do estado mental: 30 pontos; teste de fluência verbal de animais em 1 min: 15 animais; teste do desenho do relógio: normal; capacidade funcional: dependente parcial para atividades instrumentais da vida da vida diária. Ela realizou tomografia computadorizada de crânio há 6 meses com laudo de atrofia cerebral difusa. A paciente lhe solicita que faça declaração de competência para efetuar a venda do imóvel. Nesse caso você:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Deve fazer a declaração, pois a paciente, apesar de dependente para a locomoção, tem autonomia para tomar decisões.",
+        "correta": true,
+        "explicacao": "A avaliação cognitiva da paciente demonstrou preservação (MEEM 30, teste do relógio normal, boa fluência verbal), indicando capacidade plena para gerenciar seus atos civis e tomar decisões, apesar da limitação motora."
+      },
+      {
+        "letra": "B",
+        "texto": "Não deve fazer a declaração, pois a paciente é dependente e, portanto, não tem autonomia para tomar decisões.",
+        "correta": false,
+        "explicacao": "Dependência física para locomoção não é sinônimo de incapacidade civil ou cognitiva."
+      },
+      {
+        "letra": "C",
+        "texto": "Deve fazer a declaração, pois idosos, independentemente da função cognitiva, têm direito de gerenciar seus bens.",
+        "correta": false,
+        "explicacao": "A declaração é fundamentada na avaliação cognitiva favorável específica da paciente, e não em uma regra genérica para todos os idosos."
+      },
+      {
+        "letra": "D",
+        "texto": "Não deve fazer a declaração, pois a paciente tem tomografia computadorizada de crânio com alterações sugestivas de processo demencial.",
+        "correta": false,
+        "explicacao": "Achados de imagem (atrofia difusa) sem correspondência clínica e com testes cognitivos normais não invalidam a capacidade da paciente."
+      }
+    ],
+    "id": "q_1796768954084_17"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 84 anos, com comprometimento cognitivo leve, comparece à consulta acompanhada da filha. Mantém independência para as atividades básicas e instrumentais de vida diária (ABVDs e AIVDs) e capacidade para tomar decisões sobre sua própria saúde. Durante a consulta, manifesta interesse em registrar suas preferências para cuidados futuros, caso venha a perder sua capacidade de decisão. Qual é a conduta mais adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Orientar que a definição dos cuidados futuros deve ser realizada exclusivamente pelo representante legal após a perda da capacidade decisória.",
+        "correta": false,
+        "explicacao": "A vontade soberana é a do próprio paciente expressa em vida através das diretivas antecipadas."
+      },
+      {
+        "letra": "B",
+        "texto": "Orientar que as diretivas antecipadas de vontade devem ser elaboradas apenas quando houver diagnóstico de doença grave, avançada ou terminal.",
+        "correta": false,
+        "explicacao": "Qualquer indivíduo com capacidade de discernimento pode elaborar suas diretivas antecipadas a qualquer momento."
+      },
+      {
+        "letra": "C",
+        "texto": "Orientar que as diretivas antecipadas de vontade somente possuem validade quando registradas em cartório ou com firma reconhecida.",
+        "correta": false,
+        "explicacao": "Embora o registro em cartório dê segurança jurídica, a diretiva pode ser formalizada por escrito pelo paciente, inclusive no prontuário médico."
+      },
+      {
+        "letra": "D",
+        "texto": "Orientar que a paciente pode elaborar diretivas antecipadas de vontade enquanto mantém capacidade para decidir de forma livre e esclarecida.",
+        "correta": true,
+        "explicacao": "Estando a paciente com capacidade decisória preservada, ela tem pleno direito de registrar suas diretivas antecipadas de vontade para orientar os cuidados futuros."
+      }
+    ],
+    "id": "q_1796768954084_18"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 79 anos encontra-se acamada há cerca de um ano e meio, sem conseguir manter o controle de tronco ou sorrir. AP: doença de Alzheimer avançada, dois episódios de pneumonia aspirativa nos últimos 6 meses com hospitalização e antibioticoterapia parenteral. A indicação de gastrostomia para alimentação e hidratação constitui-se",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "uma intervenção fútil em senso estrito e não deve ser realizada de forma alguma.",
+        "correta": false,
+        "explicacao": "Embora não traga benefício de sobrevida em demência avançada, a discussão deve envolver valores familiares, não sendo categorizada unicamente como futilidade estrita sem ponderação ética."
+      },
+      {
+        "letra": "B",
+        "texto": "eticamente aceitável, dependendo dos valores da paciente e de sua família, a despeito de se tratar de uma intervenção fútil em senso estrito.",
+        "correta": false,
+        "explicacao": "Evidências científicas demonstram que a gastrostomia em demência avançada não reduz risco de aspiração nem prolonga a vida, sendo considerada tratamento potencialmente inapropriado."
+      },
+      {
+        "letra": "C",
+        "texto": "um tratamento potencialmente inapropriado e pode ser eticamente aceitável dependendo dos valores da paciente e de sua família.",
+        "correta": true,
+        "explicacao": "Em demência avançada, a gastrostomia é classificada como tratamento potencialmente inapropriado (ou fútil para prolongar a vida/reduzir aspiração). No entanto, o processo de tomada de decisão compartilhada pode ponderar os valores da família."
+      },
+      {
+        "letra": "D",
+        "texto": "uma medida de suporte de vida e sua não realização representaria uma forma de eutanásia passiva.",
+        "correta": false,
+        "explicacao": "Nutrição enteral por sonda em demência avançada não é considerada suporte vital básico obrigatório, e sua não instalação faz parte da ortotanásia."
+      }
+    ],
+    "id": "q_1796768954084_19"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 45 anos vem à consulta em uma UBS, com história de desânimo, sonolência, inapetência e dores diárias em braços, pernas e nas costas, que apareceram sem fator desencadeante há cerca de um mês. Durante a entrevista, ela se mostra evasiva, apática e nega qualquer tipo de trauma, acidente, crises com movimentos involuntários ou uso excessivo de força muscular no seu dia a dia. O exame físico é normal exceto por dor à palpação de alguns pontos dos membros e tronco e pela presença de um hematoma de 5cm x 7cm na região do flanco e. Que providências tomadas pela médica podem ajudar mais esta paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Rastrear depressão e violência doméstica, e encaminhá-la para serviços de psicologia e assistência social.",
+        "correta": true,
+        "explicacao": "A presença de hematoma inexplicado, atitude evasiva, dores difusas e sintomas depressivos são fortes indicadores de suspeita de violência doméstica, exigindo acolhimento, rastreio e articulação com a rede de proteção social."
+      },
+      {
+        "letra": "B",
+        "texto": "Realizar a prova do laço e investigar discrasia sanguínea com exames laboratoriais, e encaminhá-la para serviço de hematologia.",
+        "correta": false,
+        "explicacao": "O contexto clínico e o hematoma localizado decorrente de trauma (potencial violência) não sugerem discrasia primária como foco principal."
+      },
+      {
+        "letra": "C",
+        "texto": "Prescrever antidepressivo, analgésico e relaxante muscular, e encaminhá-la para serviço de reumatologia.",
+        "correta": false,
+        "explicacao": "Tratar apenas como fibromialgia ou dor crônica ignorando os sinais evidentes de violência doméstica negligencia a causa raiz do sofrimento."
+      },
+      {
+        "letra": "D",
+        "texto": "Solicitar dosagem de TSH, T4 livre e ultrassonografia da tireoide, e encaminhá-la para serviço de endocrinologia.",
+        "correta": false,
+        "explicacao": "Investigação tireoidiana não é a prioridade diante dos achados físicos sugestivos de agressão."
+      }
+    ],
+    "id": "q_1796768954084_20"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 60 anos, com queixa de astenia e dispneia aos esforços, teve confirmado o diagnóstico de câncer de mama, com metástases ósseas disseminadas. É viúva, mora sozinha e não quis se mudar para a casa da filha durante o tratamento. Faz as compras do dia a dia em um mercado ao lado de casa, mas precisa de ajuda para trazê-las. Embora precise sentar ou deitar-se durante alguns minutos, várias vezes ao dia, para descansar, consegue cuidar da casa e faz sua própria comida. Gosta de ler e assistir TV e usa a internet para pagar contas e conversar com os amigos. O escore ECOG - Eastern Cooperative Oncology Group Performance Status desta paciente é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "2.",
+        "correta": true,
+        "explicacao": "O ECOG 2 define um paciente ambulatorial, capaz de realizar o autocuidado mas incapaz de realizar qualquer trabalho físico; levado mais de 50% das horas acordadas (acima da cama/cadeira durante o dia)."
+      },
+      {
+        "letra": "B",
+        "texto": "3.",
+        "correta": false,
+        "explicacao": "ECOG 3 indica paciente capaz de apenas limitado autocuidado, confinado à cama ou cadeira mais de 50% das horas acordadas."
+      },
+      {
+        "letra": "C",
+        "texto": "4.",
+        "correta": false,
+        "explicacao": "ECOG 4 é totalmente incapacitado, incapaz de qualquer autocuidado, confinado à cama ou cadeira."
+      },
+      {
+        "letra": "D",
+        "texto": "5.",
+        "correta": false,
+        "explicacao": "ECOG 5 corresponde a óbito."
+      }
+    ],
+    "id": "q_1796768954084_21"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Opioides são uma classe de medicamentos fundamentais para manejo da dor aguda e da dor crônica. Por outro lado, estão entre as drogas responsáveis por causar dependência entre pacientes, gerando uma grande pressão entre profissionais de saúde pelo seu uso judicioso. Assinale a alternativa que apresenta uma atitude INCORRETA do profissional médico diante da pessoa com dor crônica, no que diz respeito ao uso de opioides de forma prolongada.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O médico que maneja dor crônica deve sempre verificar se a pessoa usou outros analgésicos de forma otimizada e com a máxima dose tolerada.",
+        "correta": false,
+        "explicacao": "Esta atitude está correta, pois o manejo adequado exige otimização prévia de analgésicos não opioides e adjuvantes."
+      },
+      {
+        "letra": "B",
+        "texto": "Deve-se realizar uma anamnese detalhada e buscar ativamente histórico de dependência ou de uso inapropriado de substâncias.",
+        "correta": false,
+        "explicacao": "Esta atitude está correta e é fundamental para avaliar fatores de risco para abuso."
+      },
+      {
+        "letra": "C",
+        "texto": "Pacientes com comorbidades psiquiátricas graves não são candidatos para uso prolongado de opioides, independente da intensidade da dor, pois os riscos de abuso são considerados inaceitáveis.",
+        "correta": true,
+        "explicacao": "Esta é a alternativa INCORRETA. Comorbidades psiquiátricas exigem maior cautela e monitoramento rigoroso, mas não constituem contraindicação absoluta ou proibição categórica para o uso de opioides quando a dor é grave e refratária."
+      },
+      {
+        "letra": "D",
+        "texto": "Opióides devem ser evitados em combinação com gabapentina, pois a relação entre mortes associadas a opioide e uso de gabapentina tem sido vista na literatura mais recente sobre o assunto.",
+        "correta": false,
+        "explicacao": "Esta é uma precaução real descrita na literatura devido ao risco sinérgico de depressão respiratória."
+      },
+      {
+        "letra": "E",
+        "texto": "Quando consideramos prescrever opioides de forma prolongada para o paciente, é importante destacar que haverá indicações para suspensão ou manutenção da medicação.",
+        "correta": false,
+        "explicacao": "Esta atitude está correta, pois o uso prolongado deve ser reavaliado continuamente."
+      }
+    ],
+    "id": "q_1796768954084_22"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 82 anos está internada em fase terminal de vida devido à insuficiência cardíaca congestiva. Apresenta-se com falta de ar e secreção em via aérea superior. As medicações indicadas para alívio destes sintomas são, respectivamente,",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "meperidina e hioscina.",
+        "correta": false,
+        "explicacao": "A meperidina não é o opioide de escolha para dispneia (prefere-se a morfina)."
+      },
+      {
+        "letra": "B",
+        "texto": "morfina e cetoprofeno.",
+        "correta": false,
+        "explicacao": "Aine/cetoprofeno não atua no controle de secreções de vias aéreas superiores."
+      },
+      {
+        "letra": "C",
+        "texto": "clonazepam e salbutamol.",
+        "correta": false,
+        "explicacao": "Clonazepam e salbutamol não formam a combinação padrão para dispneia e estertores de fim de vida."
+      },
+      {
+        "letra": "D",
+        "texto": "morfina e atropina.",
+        "correta": true,
+        "explicacao": "Para o manejo da dispneia em fim de vida, utiliza-se a morfina. Para o controle da hipersecREção de vias aéreas superiores (estertores/sororoca), utilizam-se anticolinérgicos como escopolamina ou atropina."
+      }
+    ],
+    "id": "q_1796768954084_23"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 92 anos, em ar ambiente, internado por Doença Pulmonar Obstrutiva Crônica em fase terminal. Paciente evolui com dispneia e secreção abundante em via aérea superior. A dispneia é refratária ao tratamento com pressão positiva, corticoide e broncodilatador. Qual é a melhor conduta para alívio dos sintomas do paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Intubação orotraqueal e ventilação mecânica.",
+        "correta": false,
+        "explicacao": "Medidas invasivas em paciente terminal com DPOC avançada são fúteis e contraindicadas."
+      },
+      {
+        "letra": "B",
+        "texto": "Morfina e Hioscina.",
+        "correta": true,
+        "explicacao": "Morfina é o opioide de escolha para alívio da dispneia refratária, e a hioscina (escopolamina) é um anticolinérgico excelente para reduzir a hipersecREção brônquica (estertores)."
+      },
+      {
+        "letra": "C",
+        "texto": "Midazolan e Fenobarbital.",
+        "correta": false,
+        "explicacao": "Associação de dois sedativos principais não trata diretamente a dispneia e a secreção como a morfina e o anticolinérgico."
+      },
+      {
+        "letra": "D",
+        "texto": "Hioscina e Fentanil",
+        "correta": false,
+        "explicacao": "Embora o fentanil seja opioide, a morfina via oral ou subcutânea/EV é a primeira escolha padrão para dispneia."
+      },
+      {
+        "letra": "E",
+        "texto": "Atropina e Fenobarbital.",
+        "correta": false,
+        "explicacao": "Falta o opioide para o tratamento específico da dispneia."
+      }
+    ],
+    "id": "q_1796768954084_24"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um paciente de 79 anos, casado, aposentado, 3 filhos, 4 netos, funcional até há 4 meses quando iniciou com perda de peso, dispneia e queda do estado geral. Em investigação clinica obteve diagnóstico de neoplasia maligna de pulmão avançado. Em avaliação com equipe da oncologia define- se o paciente como sem performance para tratamento quimioterápico e solicita encaminhamento aos cuidados paliativos. Desde o inicio, a família insiste em preservar o paciente e não contar a verdade a ele. A família crê que o paciente é muito frágil e que entraria em depressão com risco de perda de esperança para enfrentar a doença. Em relação à conspiração do silêncio no contexto de más noticias, escolha a resposta correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A percepção do paciente sobre a gravidade de sua condição clinica ocorrerá naturalmente através da progressão de doença, fato que poderá gerar maior ansiedade e sofrimento ao paciente se a conspiração for mantida.",
+        "correta": true,
+        "explicacao": "A conspiração do silêncio isola o paciente, impede o planejamento de vida e gera ansiedade e medo à medida que ele percebe a gravidade por si próprio, sendo papel da equipe romper isso com empatia e gradação."
+      },
+      {
+        "letra": "B",
+        "texto": "A equipe médica deve revelar a verdade ao paciente sem o consentimento da familia pois todo paciente tem o direito de saber seu diagnóstico e, o médico a obrigação em falar e isso não acarreta maiores consequências.",
+        "correta": false,
+        "explicacao": "A revelação deve ser feita com tato, construindo vínculo e avaliando o ritmo do paciente, sem imposições abruptas ou descuidado com o impacto emocional."
+      },
+      {
+        "letra": "C",
+        "texto": "Na conspiração do silêncio, a intenção da família é de proteger seu familiar. Portanto, esta postura deve ser respeitada e estimulada pela equipe médica.",
+        "correta": false,
+        "explicacao": "Embora a intenção inicial da família seja de proteção, a conspiração prejudica a autonomia do paciente e deve ser desconstruída gradativamente pela equipe."
+      },
+      {
+        "letra": "D",
+        "texto": "A comunicação com a família é suficiente para a quebra da conspiração do silêncio e os desejos da família devem prevalecer sobre os desejos do paciente.",
+        "correta": false,
+        "explicacao": "O paciente é o titular do direito à informação e da autonomia sobre sua própria saúde."
+      }
+    ],
+    "id": "q_1796768954084_25"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "No manejo da dor oncológica, o uso do cateter peridural está indicado para:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "administração intermitente de anestésicos locais, com efeito analgésico imediato.",
+        "correta": false,
+        "explicacao": "Embora seja possível, a infusão contínua é preferida para manter analgesia estável."
+      },
+      {
+        "letra": "B",
+        "texto": "aplicação de corticosteroides, visando reduzir o edema e a inflamação neural.",
+        "correta": false,
+        "explicacao": "Corticosteroides peridurais não são a indicação principal para cateteres analgésicos prolongados em dor oncológica."
+      },
+      {
+        "letra": "C",
+        "texto": "infusão contínua de opioides, proporcionando analgesia prolongada e efetiva.",
+        "correta": true,
+        "explicacao": "O cateter peridural ou intratecal é indicado na dor oncológica refratária (especialmente lombar, pélvica ou membros inferiores) para infusão contínua de opioides (e/ou anestésicos locais), reduzindo efeitos colaterais sistêmicos."
+      },
+      {
+        "letra": "D",
+        "texto": "realização de bloqueios anestésicos, para interromper a transmissão do estímulo doloroso.",
+        "correta": false,
+        "explicacao": "Bloqueios únicos são diferentes de cateteres de infusão contínua."
+      },
+      {
+        "letra": "E",
+        "texto": "implantação de estimulador medular, com efeito neuromodulador sobre a dor crônica.",
+        "correta": false,
+        "explicacao": "Estimuladores medulares são dispositivos distintos de cateteres peridurais para analgesia com fármacos."
+      }
+    ],
+    "id": "q_1796768954084_26"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 42 anos está internado devido a câncer de estômago metastático refratário à quimioterapia, em cuidados paliativos exclusivos. Em uso de tramadol para controle de dor e haloperidol para controle de náuseas. Vem se queixando de piora da dispneia e está bastante agitado, relatando muito medo da morte. Exame clínico: PA 110 x 60 mmHg, FC 95 bpm, SpO2 93%, FR 26 ipm. O tratamento MENOS indicado neste momento é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Inalação com ar comprimido.",
+        "correta": true,
+        "explicacao": "A inalação com ar comprimido isolada não possui eficácia farmacológica para tratar dispneia ou agitação e medo da morte em paciente paliativo, sendo a conduta menos indicada entre as opções."
+      },
+      {
+        "letra": "B",
+        "texto": "Quetiapina.",
+        "correta": false,
+        "explicacao": "Quetiapina ou neurolépticos são úteis para manejo de agitação e delirium."
+      },
+      {
+        "letra": "C",
+        "texto": "Midazolam.",
+        "correta": false,
+        "explicacao": "Midazolam é indicado para ansiedade grave e agitação associada a sofrimento existencial/dispneia."
+      },
+      {
+        "letra": "D",
+        "texto": "Trocar tramadol por morfina.",
+        "correta": false,
+        "explicacao": "A troca do tramadol por morfina é altamente indicada para tratar dispneia refratária e otimizar a analgesia."
+      }
+    ],
+    "id": "q_1796768954084_27"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 50 anos, com diagnóstico de neoplasia de pâncreas localmente avançada, irressecável, em tratamento paliativo com FOLFIRINOX (ácido folínico, 5-FU, irinotecano e oxaliplatina), procura o serviço de emergência pela terceira vez nas últimas duas semanas por dor não controlada. As tomografias mostram doença estável. Já fez uso de morfina, oxicodona e metadona. Atualmente está em uso de fentanil transdérmico 200 μg/h e mantém boa funcionalidade. Assinale a estratégia mais adequada para controle da dor.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Morfina em bomba de infusão.",
+        "correta": false,
+        "explicacao": "A paciente já faz uso de fentanil transdérmico em dose alta; retornar para morfina em BIC não resolve a refratariedade aos opioides sistêmicos."
+      },
+      {
+        "letra": "B",
+        "texto": "Associar metadona e duloxetina.",
+        "correta": false,
+        "explicacao": "Associação de múltiplos opioides fortes simultaneamente não é recomendada."
+      },
+      {
+        "letra": "C",
+        "texto": "Dobrar a dose de fentanil.",
+        "correta": false,
+        "explicacao": "Dobrar abruptamente uma dose já alta de fentanil transdérmico (200 mcg/h) acarreta alto risco de toxicidade e depressão respiratória."
+      },
+      {
+        "letra": "D",
+        "texto": "Bloqueio de nervo.",
+        "correta": true,
+        "explicacao": "Diante da falha com múltiplos opioides potentes (morfina, oxicodona, metadona e fentanil em alta dose) em paciente com neoplasia de pâncreas, a dor é viscero-refratária, sendo a indicação ideal o bloqueio neurolítico do plexo celíaco."
+      }
+    ],
+    "id": "q_1796768954084_28"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Na comunicação com o paciente internado e seus familiares, sobre cuidados de fim de vida é importante que a abordagem seja feita:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "por equipe multidisciplinar, elaborando planos que possam ser revistos e reavaliados periodicamente",
+        "correta": true,
+        "explicacao": "A abordagem nos cuidados de fim de vida deve ser interdisciplinar, abrangendo múltiplas esferas do sofrimento e com planos dinâmicos e reavaliados continuamente."
+      },
+      {
+        "letra": "B",
+        "texto": "pela enfermagem, através da Escala de Edmonton, pois esse profissional é responsável pelo plano de cuidados apresentado a este paciente",
+        "correta": false,
+        "explicacao": "A enfermagem é vital, mas a condução do planejamento de fim de vida é multiprofissional, não exclusiva."
+      },
+      {
+        "letra": "C",
+        "texto": "pelo psicólogo, pois este profissional está mais habilitado a comunicar notícias difíceis e demonstrar empatia com paciente",
+        "correta": false,
+        "explicacao": "Todos os profissionais de saúde devem ter habilidades de comunicação, sendo o plano de fim de vida construído em equipe."
+      },
+      {
+        "letra": "D",
+        "texto": "pelo médico, pois este profissional está mais habilitado para esclarecer as dúvidas e falar sobre prognóstico",
+        "correta": false,
+        "explicacao": "A exclusividade médica limita a abrangência biopsicossocial e espiritual que o cuidado paliativo exige."
+      }
+    ],
+    "id": "q_1796768954084_29"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 72 anos, advogado em atividade, com antecedente de hipertensão essencial, diabetes mellitus, cardiopatia isquêmica, faz uso de AAS, metformina, insulina, enalapril, hidroclorotiazida, atenolol e atorvastatina. É admitido na enfermaria com diagnóstico de COVID-19. Exame clínico: PA = 138 x 94 mmHg; T = 37,3°C; FC = 60 bpm; FR = 20 ipm; SpO2 = 96% (com cateter nasal de O2 3L/min). Consciente e orientado. São prescritos ceftriaxone, azitromicina, hidroxicloroquina e prednisona, sem documentação de consentimento do paciente. Estava sem queixa de dispneia ou dores e evoluiu com parada cardiorrespiratória súbita e óbito. Os princípios bioéticos que foram desrespeitados neste contexto são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Não-maleficência e justiça.",
+        "correta": false,
+        "explicacao": "Os princípios centrais violados envolvem a liberdade do paciente e os riscos sem consentimento."
+      },
+      {
+        "letra": "B",
+        "texto": "Não-maleficência e autonomia.",
+        "correta": true,
+        "explicacao": "A prescrição de medicamentos sem consentimento informado do paciente viola o princípio da autonomia. Além disso, a administração de drogas com conhecida toxicidade cardíaca e sem eficácia comprovada (como hidroxicloroquina) no contexto exposto fere o princípio da não-maleficência (causar dano)."
+      },
+      {
+        "letra": "C",
+        "texto": "Justiça e beneficência.",
+        "correta": false,
+        "explicacao": "Embora a beneficência possa ser questionada, a autonomia e a não-maleficência são flagrantemente violadas pela falta de consentimento e uso de drogas de risco."
+      },
+      {
+        "letra": "D",
+        "texto": "Autonomia e beneficência.",
+        "correta": false,
+        "explicacao": "O dano potencial das drogas sem benefício clínico configura infração à não-maleficência, e não primariamente à beneficência."
+      }
+    ],
+    "id": "q_1796768954084_30"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 81a, em acompanhamento paliativo por dor crônica com componente neuropático e nociceptivo, secundária a fraturas osteoporóticas de achatamento vertebral, mantendo dor moderada a intensa e importante limitação funcional apesar do tratamento analgésico otimizado. Antecedentes pessoais: doença renal crônica estágio 4 (taxa de filtração glomerular =21mL/min/1,73m²), síndrome de fragilidade do idoso, osteoporose e hipertensão arterial. Medicações em uso: gabapentina, dipirona e anlodipino. Exame fisico: lúcida, orientada e eupneica. PA=126/76mmHg, FC=74bpm, FR=15irpm, temperatura axilar =36.5°C, oximetria de pulso =98% em ar ambiente. Apresenta dor à palpação da coluna lombar e limitação da mobilidade, sem edemas periféricos. O OPIOIDE E A VIA DE ADMINISTRAÇÃO INDICADOS SÃO:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Buprenorfina por via transdérmica.",
+        "correta": true,
+        "explicacao": "A buprenorfina transdérmica é altamente segura em pacientes com insuficiência renal avançada (DRC estágio 4), pois seu metabolismo é predominantemente hepático e biliar, não acumulando metabólitos tóxicos renais."
+      },
+      {
+        "letra": "B",
+        "texto": "Codeína por via oral.",
+        "correta": false,
+        "explicacao": "Codeína é contraindicada na DRC avançada pelo acúmulo de metabólitos neurotóxicos."
+      },
+      {
+        "letra": "C",
+        "texto": "Meperidina por via intramuscular.",
+        "correta": false,
+        "explicacao": "Meperidina é contraindicada pelo risco de neurotoxicidade e convulsões."
+      },
+      {
+        "letra": "D",
+        "texto": "Morfina de liberação controlada por via oral.",
+        "correta": false,
+        "explicacao": "Morfina acumula metabólitos ativos na DRC estágio 4, exigindo extrema cautela ou preferência por outras drogas como buprenorfina, fentanil ou metadona."
+      }
+    ],
+    "id": "q_1796768954084_31"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 98 anos, em seguimento ambulatorial há mais de 10 anos, expressa vontade de não realizar terapia renal substitutiva há dois anos, quando foi diagnosticado com estágio G5 de doença renal crônica. O mesmo é admitido em pronto-socorro com náuseas diárias há 1 mês, associado à perda ponderal progressiva, prurido intenso e desorientação no espaço. Exames laboratoriais: creatinina 8.1 mg/dL, ureia 187 mg/dL, K 5,5 mmol/L, Na 144 mmol/L, pH 7,2, HCO3 16 mmol/L, albumina 2,1 g/dL. Qual é a conduta mais adequada para este caso?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Orientar hidratação e dieta hiperprotéica via enteral.",
+        "correta": false,
+        "explicacao": "Dieta hiperproteica agrava a uremia e o quadro urêmico em paciente com DRC estágio 5 sem diálise."
+      },
+      {
+        "letra": "B",
+        "texto": "Analgo sedação com morfina endovenosa sob internação.",
+        "correta": false,
+        "explicacao": "O paciente apresenta uremia avançada, mas não está em fim de vida imediato com dor refratária a ponto de exigir sedação; necessita de manejo sintomático conservador adequado."
+      },
+      {
+        "letra": "C",
+        "texto": "Iniciar ondansetrona e pregabalina com retorno ambulatorial.",
+        "correta": true,
+        "explicacao": "Respeitando a vontade expressa do paciente de não realizar diálise, a conduta é o tratamento conservador otimizado (manejo de náuseas, prurido e sintomas urêmicos), garantindo conforto e qualidade de vida."
+      },
+      {
+        "letra": "D",
+        "texto": "Prescrever diálise incremental após punção de cateter.",
+        "correta": false,
+        "explicacao": "Realizar diálise viola diretamente a vontade expressa e autônoma do paciente documentada previamente."
+      }
+    ],
+    "id": "q_1796768954084_32"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente masculino, 86 anos com diagnóstico de Alzheimer há oito anos. Há dois anos é totalmente dependente para atividades básicas de vida diária, faz pouco contato e está em uso de dieta enteral por gastrostomia. Nos últimos dezoito meses já foi internado duas vezes, uma por pneumonia e uma por infecção de lesão sacral. Há quatro dias apresenta novo quadro sugestivo de infecção pulmonar (aumento da secreção, coloração amarelada à aspiração, desconforto respiratório e gemência). No contexto do tratamento paliativo em idosos com Demências, assinale a alternativa incorreta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Em relação às intercorrências de fase avançada nos pacientes com Demências é possível citar: alteração de comportamento, dor, infecção e dificuldade para alimentação.",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta e descreve complicações comuns da demência avançada."
+      },
+      {
+        "letra": "B",
+        "texto": "Cuidados Paliativos devem ser indicados aos pacientes portadores de câncer e não há evidência de benefício dessa abordagem em pacientes com Demências.",
+        "correta": true,
+        "explicacao": "Esta é a alternativa INCORRETA. Cuidados paliativos são altamente indicados e possuem forte evidência de benefício em pacientes com demências avançadas, e não apenas em pacientes com câncer."
+      },
+      {
+        "letra": "C",
+        "texto": "Idosos em fase avançada de Demência respondem bem ao tratamento não farmacológico. Nesse caso devemos nos preocupar com a polifarmácia e as interações medicamentosas, tentando priorizar o tratamento não farmacológico com equipe multidisciplinar quando possível.",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta sobre a abordagem multidisciplinar e cautela com polifarmácia."
+      },
+      {
+        "letra": "D",
+        "texto": "Existe uma mudança de comportamento médico em relação ao tratamento de fases avançadas de pacientes com Demências e o Cuidado Paliativo muito tem a contribuir com o manejo de sintomas e com princípio da autonomia do paciente.",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta, destacando o papel essencial dos cuidados paliativos na demência."
+      }
+    ],
+    "id": "q_1796768954084_33"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Sobre os desafios éticos, jurídicos e morais (terminalidade), assinale a alternativa incorreta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "No Brasil, é jurídica e eticamente vedada a ortotanásia, ainda que não haja possibilidade de recuperação do paciente por meio do tratamento médico atual.",
+        "correta": true,
+        "explicacao": "Esta é a alternativa INCORRETA. A ortotanásia (morte no tempo certo, sem prolongamento artificial inútil) é permitida e respaldada pela Resolução 1.805/2006 do CFM e pelo Código de Ética Médica no Brasil."
+      },
+      {
+        "letra": "B",
+        "texto": "Além da exaustiva procura pela certeza do diagnóstico e prognóstico, a adequada comunicação entre equipe, paciente e família é fundamental.",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta e reflete a boa prática clínica."
+      },
+      {
+        "letra": "C",
+        "texto": "Tanto ou mais importante do que definir critérios para indicação à UTI é a contínua reavaliação sobre critérios de manutenção e permanência de tratamento curativo na UTI, em pacientes com prognóstico ruim.",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta, destacando a necessidade de reavaliar a proporcionalidade terapêutica."
+      },
+      {
+        "letra": "D",
+        "texto": "Apesar de os pacientes com câncer na UTI terem maior risco de mortalidade, o fator que impõe maior risco é o número e a gravidade das disfunções de órgãos, mais do que o câncer em si.",
+        "correta": false,
+        "explicacao": "Esta afirmação está correta, pois a gravidade da falência orgânica determina o prognóstico na UTI."
+      }
+    ],
+    "id": "q_1796768954084_34"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente feminina, 27 anos, tem neoplasia de mama com metástase para pleura, pulmão e ossos, e foi internada por piora de dispneia. Encontra-se com KPS (índice de Karnofsky) de 10%, gemente, dispneica, com murmúrio vesicular abolido em 2/3 inferiores à direirta e apresenta extremidades frias e cianóticas. Nessa situação, deve-se considerar fundamental na abordagem terapêutica",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Realizar toracocentese de alívio.",
+        "correta": true,
+        "explicacao": "A paciente apresenta derrame pleural volumoso (murmúrio abolido em 2/3 inferiores) com dispneia grave e hipoperfusão. A toracocentese de alívio é fundamental para descompressão pulmonar imediata e melhora sintomática."
+      },
+      {
+        "letra": "B",
+        "texto": "Realizar toracocentese seguida de pleurodese",
+        "correta": false,
+        "explicacao": "Com KPS de 10% (terminalidade iminente), procedimentos mais complexos e dolorosos como pleurodese não são indicados, priorizando-se o alívio rápido (toracocentese de alívio)."
+      },
+      {
+        "letra": "C",
+        "texto": "Realizar entubação orotraqueal e acoplar a ventilação mecânica.",
+        "correta": false,
+        "explicacao": "Intubação em paciente oncológica com KPS 10% é fútil e desproporcional."
+      },
+      {
+        "letra": "D",
+        "texto": "Iniciar opioide para manejo de dispneia e, se necessário (se julgar como sintoma refratário), iniciar sedação paliativa com benzodiazepínico.",
+        "correta": false,
+        "explicacao": "Embora o opioide seja necessário, a causa mecânica aguda (derrame pleural volumoso) exige descompressão (toracocentese) como medida imediata."
+      }
+    ],
+    "id": "q_1796768954084_35"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Sobre o uso das escalas de funcionalidade em oncologia, é correto afirmar que:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O Palliative Prognostic Index (PPI) não pode ser utilizado em pacientes com câncer avançado (tumores sólidos) em cuidados paliativos exclusivos.",
+        "correta": false,
+        "explicacao": "O PPI foi criado justamente para estimar sobrevida em pacientes com câncer avançado em cuidados paliativos."
+      },
+      {
+        "letra": "B",
+        "texto": "O PPI tem o viés de utilizar exames complementares de alta complexidade para sua determinação.",
+        "correta": false,
+        "explicacao": "O PPI utiliza parâmetros clínicos simples e exames básicos (como contagem de leucócitos e albumina)."
+      },
+      {
+        "letra": "C",
+        "texto": "Um Karnofsky Performance Status (KPS) abaixo de 50 é associado a uma sobrevida estimada de menos de 8 semanas.",
+        "correta": true,
+        "explicacao": "Na literatura de prognóstico oncológico, um KPS inferior a 50 indica declínio funcional severo, correlacionando-se com sobrevida estimada menor que 2 meses (8 semanas)."
+      },
+      {
+        "letra": "D",
+        "texto": "A funcionalidade do paciente não está diretamente relacionada ao prognóstico em oncologia.",
+        "correta": false,
+        "explicacao": "A funcionalidade é um dos preditores prognósticos mais fortes em oncologia."
+      },
+      {
+        "letra": "E",
+        "texto": "O PPI não está relacionado à estimativa de sobrevida dos pacientes em oncologia.",
+        "correta": false,
+        "explicacao": "O PPI é uma escala direta de estimativa de sobrevida."
+      }
+    ],
+    "id": "q_1796768954084_36"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 67 anos, em acompanhamento com a oncologia clínica por Carcinoma Ductal Invasivo de mama localmente avançado. Realizou mastectomia radical e primeiro ciclo de quimioterapia. Em consulta ambulatorial para reestadiamento, os exames evidenciaram progressão de doença para Sistema Nervoso Central. nPPS: 60%. Quanto a indicação de Abordagem Paliativa assinale a opção mais adequada:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Abordagem Paliativa Plena, ambulatorial",
+        "correta": false,
+        "explicacao": "A paciente mantém bom desempenho funcional (nPPS 60%) e progressão com metástase em SNC, havendo indicação de tratamento oncológico específico associado ao cuidado paliativo."
+      },
+      {
+        "letra": "B",
+        "texto": "Abordagem paliativa conjunta, ambulatorial",
+        "correta": true,
+        "explicacao": "A abordagem paliativa conjunta (ou concomitante) é indicada para pacientes com câncer avançado que ainda recebem tratamento modificador de doença, mantendo acompanhamento ambulatorial."
+      },
+      {
+        "letra": "C",
+        "texto": "Abordagem Paliativa Plena em Unidade de Internação",
+        "correta": false,
+        "explicacao": "Não há indicação de internação hospitalar para cuidados exclusivos, pois a paciente está estável e com bom PPS em âmbito ambulatorial."
+      },
+      {
+        "letra": "D",
+        "texto": "Abordagem paliativa Conjunta em Unidade de Internação",
+        "correta": false,
+        "explicacao": "A internação hospitalar não é necessária para o cenário clínico ambulatorial apresentado."
+      }
+    ],
+    "id": "q_1796768954084_37"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 32 anos, tem diagnóstico de esclerose lateral amiotrófica, com funcionalidade levemente comprometida. Refere em consulta com neurologista que não deseja a realização de traqueostomia, gastrostomia ou qualquer outra medida invasiva quando a doença evoluir, mesmo após todas as explicações do médico sobre o tempo de sobrevida ser maior com alguns procedimentos. O paciente relata ter preocupação com o sofrimento físico que eventualmente poderá ter na fase final de vida, caso não mude sua escolha. Qual opção deveria ser explicada, frente a esta preocupação com o final de vida?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Morfina em dose alta.",
+        "correta": false,
+        "explicacao": "O uso isolado de doses altas de opioide sem protocolo específico não substitui a sedação paliativa para sintomas refratários."
+      },
+      {
+        "letra": "B",
+        "texto": "Sedação paliativa.",
+        "correta": true,
+        "explicacao": "Para tranquilizar o paciente quanto ao alívio de sofrimento refratário no fim da vida (caso recuse medidas invasivas), deve-se explicar o conceito e a disponibilidade da sedação paliativa para controle de sintomas refratários."
+      },
+      {
+        "letra": "C",
+        "texto": "Aceitar o ônus da decisão.",
+        "correta": false,
+        "explicacao": "A postura médica deve ser acolhedora e esclarecedora, garantindo que o paciente não ficará desamparado."
+      },
+      {
+        "letra": "D",
+        "texto": "Traqueostomia de urgência.",
+        "correta": false,
+        "explicacao": "O paciente já manifestou expressamente o desejo de não realizar traqueostomia."
+      }
+    ],
+    "id": "q_1796768954084_38"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Em um hospital público brasileiro com grande pressão assistencial, um paciente de 58 anos encontra-se internado na UTI há 17 dias por choque séptico de origem respiratória, evoluindo com disfunção de múltiplos órgãos (DMOS), necessitando de ventilação mecânica e sedoanalgesia profunda, sem perspectiva de melhora imediata. O paciente tem histórico de linfoma em segunda linha de tratamento com bendamustina e rituximabe, sem resposta tumoral eficaz, e a disfunção orgânica vem progredindo apesar das medidas intensivas instituídas. Sua filha, única familiar contatada, está visivelmente ansiosa, acusando os médicos de quererem \"desligar os aparelhos\" e mostrando-se inconformada, visto que o pai \"estava bem antes de ser internado\". A equipe pretende abordar com a filha os limites terapêuticos e o alinhamento de objetivos de cuidado. Considerando a hierarquia das necessidades de comunicação, qual das seguintes abordagens é a mais apropriada nesse momento inicial de resistência e alta carga emocional familiar?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Explicar que a doença é incurável, apresentar dados objetivos sobre mortalidade e propor a suspensão de suporte invasivo.",
+        "correta": false,
+        "explicacao": "Abordagem excessivamente técnica e fria diante de um familiar em forte sofrimento e negação."
+      },
+      {
+        "letra": "B",
+        "texto": "Questionar diretamente se ela deseja transferência do paciente para outro hospital, visto que demonstra desconfiança em relação à equipe atual.",
+        "correta": false,
+        "explicacao": "Transferir o foco ou o paciente sem acolher a emoção gera mais ruptura na relação."
+      },
+      {
+        "letra": "C",
+        "texto": "Informar que não há mais possibilidades terapêuticas e que a decisão é exclusivamente médica, para evitar conflitos adicionais com a família.",
+        "correta": false,
+        "explicacao": "A imposição unilateral desrespeita o processo de comunicação compassiva e alinhamento de valores."
+      },
+      {
+        "letra": "D",
+        "texto": "Utilizar linguagem empática e comprometer-se com a verdade e o cuidado, validando o sofrimento dela, com o objetivo de reestabelecer a confiança antes de discutir alternativas terapêuticas.",
+        "correta": true,
+        "explicacao": "Diante de alta carga emocional e resistência, a prioridade na comunicação é o acolhimento, a escuta ativa, a validação do sofrimento e o estabelecimento de vínculo de confiança antes de aprofundar discussões sobre limitação terapêutica."
+      }
+    ],
+    "id": "q_1796768954084_39"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 78 anos, com câncer de cólon metastático para ossos, está internado por dor óssea e obstrução intestinal maligna, recebendo haloperidol, dexametasona, escopolamina, octreotide, ondansetrona e dipirona regulares, além de morfina em bomba de infusão continua. Atualmente, encontra-se sonolento e ainda com sintomas importantes, tanto de dor quanto de sensação de aumento do volume abdominal e náusea. Entre as condutas abaixo, a mais indicada para este paciente neste momento é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Prescrever lactulose três vezes ao dia.",
+        "correta": false,
+        "explicacao": "Lactulose é laxativo osmótico, inadequado e contraindicado no cenário de obstrução intestinal maligna."
+      },
+      {
+        "letra": "B",
+        "texto": "Suspender dexametasona.",
+        "correta": false,
+        "explicacao": "Dexametasona auxilia na redução do edema tumoral e náuseas na oclusão intestinal."
+      },
+      {
+        "letra": "C",
+        "texto": "Aumentar dose de morfina na infusão.",
+        "correta": true,
+        "explicacao": "Como o paciente ainda apresenta dor intensa (sintoma importante) sob infusão contínua de morfina, a conduta adequada é titular/aumentar a dose da morfina na bomba de infusão para controle álgico adequado."
+      },
+      {
+        "letra": "D",
+        "texto": "Prescrever midazolam em infusão continua.",
+        "correta": false,
+        "explicacao": "Sedação paliativa não é a primeira conduta quando há sintomas tratáveis como dor que pode ser controlada com ajuste de opioide."
+      },
+      {
+        "letra": "E",
+        "texto": "Trocar haloperidol por olanzapina.",
+        "correta": false,
+        "explicacao": "O haloperidol já está sendo usado e o foco principal não controlado é a dor."
+      }
+    ],
+    "id": "q_1796768954084_40"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Gumercinda, 92 anos, foi diagnosticada com doença de Alzheimer há cinco anos. Permanece a maior parte do tempo acamada, possui incontinência urinária e fecal e é completamente dependente para atividades básicas de vida diária. Sua filha, Jussara, observou que a mãe perdeu peso nos últimos três meses. A filha procura orientação médica sobre a possibilidade de início de dieta por via alternativa. Assinale a alternativa que contém a conduta mais apropriada para essa paciente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A dieta por via alternativa (sonda nasoenteral ou gastrostomia) é indicada pela capacidade de retardar a progressão da doença de Alzheimer;",
+        "correta": false,
+        "explicacao": "A alimentação por sonda não retarda a progressão da demência."
+      },
+      {
+        "letra": "B",
+        "texto": "A via oral exclusiva deve, idealmente, ser mantida, com suporte de uma equipe multiprofissional;",
+        "correta": true,
+        "explicacao": "Em pacientes com demência avançada, a via oral com oferta baseada no conforto e suporte multidisciplinar é a conduta preferida, pois a introdução de sonda não prolonga a vida e não reduz riscos de aspiração."
+      },
+      {
+        "letra": "C",
+        "texto": "A gastrostomia, especificamente, é capaz de reverter o declínio nutricional nessa paciente;",
+        "correta": false,
+        "explicacao": "Gastrostomia não reverte o declínio nutricional inerente à fase avançada da doença de Alzheimer."
+      },
+      {
+        "letra": "D",
+        "texto": "A dieta por via alternativa (sonda nasoenteral ou gastrostomia) será indicada apenas após uma avaliação fonoaudiológica que constate disfagia.",
+        "correta": false,
+        "explicacao": "Mesmo na presença de disfagia em demência avançada, a diretriz atual recomenda priorizar a alimentação de conforto por via oral em vez de sondas."
+      }
+    ],
+    "id": "q_1796768954084_41"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 68 anos, diagnóstico de adenocarcinoma de pâncreas metastático, em quimioterapia paliativa de segunda linha, apresenta perda involuntária de 12% do peso corporal nos últimos 3 meses, associada a anorexia progressiva, saciedade precoce e redução evidente de massa muscular. Não há obstrução do trato gastrointestinal, estando náuseas e dor adequadamente controladas. Apesar da intervenção nutricional individualizada, mantém perda ponderal e redução importante do apetite. Qual é a conduta mais apropriada nesse caso?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Iniciar acetato de megestrol.",
+        "correta": true,
+        "explicacao": "O acetato de megestrol ou a dexametasona são estimulantes de apetite indicados para caquexia neoplásica refratária a intervenções nutricionais simples, visando ganho de peso e melhora do apetite."
+      },
+      {
+        "letra": "B",
+        "texto": "Iniciar dronabinol (canabinoides).",
+        "correta": false,
+        "explicacao": "Canabinoides têm eficácia limitada e inferior ao megestrol ou corticosteroides no tratamento da caquexia oncológica."
+      },
+      {
+        "letra": "C",
+        "texto": "Iniciar olanzapina em baixa dose.",
+        "correta": false,
+        "explicacao": "Embora a olanzapina possa auxiliar no apetite, o megestrol é o agente orexígeno de primeira linha mais estudado para caquexia por câncer."
+      },
+      {
+        "letra": "D",
+        "texto": "Iniciar dexametasona.",
+        "correta": false,
+        "explicacao": "A dexametasona é um estimulante de apetite de curto prazo, mas o megestrol é mais duradouro para caquexia crônica, embora corticoides também sejam usados. (Nota: o gabarito oficial aponta o megestrol como conduta clássica)."
+      }
+    ],
+    "id": "q_1796768954084_42"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente de 58 anos, portadora de câncer de ovário refratário a todas as terapias disponíveis, com implantes metastáticos em peritônio, ossos e pulmão, encontra-se internada em uma ala de cuidados paliativos para pacientes terminais. Assinale a alternativa que descreve sinais que podem ser usados para identificar o paciente em processo de morte – aquele que se encontra nos últimos dias de vida.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Alteração do nível de consciência e convulsões.",
+        "correta": false,
+        "explicacao": "Convulsões não são sinais clássicos universais do processo ativo de morte."
+      },
+      {
+        "letra": "B",
+        "texto": "Mudança no ritmo respiratório e aumento do débito urinário.",
+        "correta": false,
+        "explicacao": "O débito urinário diminui (oligúria/anúria), e não aumenta, nos últimos dias de vida."
+      },
+      {
+        "letra": "C",
+        "texto": "Débito urinário reduzido e melhora súbita.",
+        "correta": false,
+        "explicacao": "Melhora súbita não é achado padrão do processo ativo de morte."
+      },
+      {
+        "letra": "D",
+        "texto": "Ineficácia de drogas analgésicas e redução do débito urinário.",
+        "correta": false,
+        "explicacao": "Analgésicos continuam fazendo efeito se titulados corretamente."
+      },
+      {
+        "letra": "E",
+        "texto": "Alteração no ritmo respiratório e diminuição do débito urinário.",
+        "correta": true,
+        "explicacao": "Os sinais clínicos clássicos da fase ativa de morte (últimos dias/horas) incluem alterações no padrão respiratório (respiração de Cheyne-Stokes, períodos de apneia), redução acentuada do débito urinário, extremidades frias e rebaixamento do nível de consciência."
+      }
+    ],
+    "id": "q_1796768954084_43"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Para realizar uma boa avaliação da dor, torna-se essencial o conhecimento de suas principais características. Com relação à classificação da dor por seu mecanismo fisiopatológico, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Dor nociceptiva: ocorre como consequência direta de uma doença ou de lesão que afete o sistema somatosensorial. Um bom exemplo é a dor do membro fantasma, quando alguém, depois de ter perdido um braço ou uma perna, sente dor na extremidade que lhe falta.",
+        "correta": false,
+        "explicacao": "Dor do membro fantasma é um clássico exemplo de dor neuropática, e não nociceptiva."
+      },
+      {
+        "letra": "B",
+        "texto": "Dor neuropática: diferenciada pelo relato de irradiação arterial, normalmente necessitando de diagnóstico diferencial por bloqueio anestésico.",
+        "correta": false,
+        "explicacao": "Conceito incorreto sobre dor neuropática."
+      },
+      {
+        "letra": "C",
+        "texto": "Dor simpaticomimética: resulta de injúria a um nervo ou a uma função nervosa anormal em qualquer ponto ao longo das linhas de transmissão neuronal, dos tecidos mais periféricos ao sistema nervoso central.",
+        "correta": false,
+        "explicacao": "Definição imprecisa."
+      },
+      {
+        "letra": "D",
+        "texto": "Dor nociceptiva somática: resultante exclusivamente do comprometimento dos nervos cerebroespinhais. A sua localização topográfica corresponde à distribuição anatômica dos nervos cerebroespinhais envolvidos no processo. Por essa razão, é chamada de somática, pois é percebida na superfície corporal.",
+        "correta": false,
+        "explicacao": "A descrição confunde dor somática com dor neuropática."
+      },
+      {
+        "letra": "E",
+        "texto": "Dor neuropática: compreende dor somática e visceral e ocorre diretamente por estimulação química ou física de terminações nervosas normais. É o resultado de danos teciduais mais comuns e frequentes nas situações inflamatórias, traumáticas e invasivas ou isquêmicas.",
+        "correta": false,
+        "explicacao": "A descrição apresentada na alternativa refere-se à dor nociceptiva, e não à dor neuropática."
+      }
+    ],
+    "id": "q_1796768954084_44"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 89 anos, portador de insuficiência cardíaca avançada (fração de ejeção de 15%), doença renal crônica estágio terminal e demência moderada, encontra-se internado em UTI há 20 dias. Está intubado, sob ventilação mecânica, em uso de altas doses de drogas vasoativas (noradrenalina 0,6 mcg/kg/min associada a vasopressina), com anasarca, disfunção de múltiplos órgãos e prognóstico considerado irrecuperável pela equipe multiprofissional. Durante a evolução, apresenta sinais de iminência de parada cardiorrespiratória. A família insiste que sejam realizadas todas as medidas possíveis de reanimação, ainda que previamente tenha sido discutido o caráter fútil e desproporcional dessas intervenções. Segundo o Código de Ética Médica, qual deve ser a conduta do médico se este paciente evoluir para uma parada cardiorrespiratória?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Atender integralmente ao pedido da família, realizando RCP completa, pois o princípio da autonomia dos familiares deve prevalecer.",
+        "correta": false,
+        "explicacao": "A autonomia da família não confere o direito de exigir tratamentos fúteis ou obstinados (distanásia)."
+      },
+      {
+        "letra": "B",
+        "texto": "Interromper todos os cuidados, inclusive medidas de conforto, uma vez que o paciente em parada não apresenta chance de reversão clínica.",
+        "correta": false,
+        "explicacao": "As medidas de conforto e paliativas jamais devem ser interrompidas."
+      },
+      {
+        "letra": "C",
+        "texto": "Suspender a assistência, justificando que os recursos da UTI devem ser priorizados para pacientes com maior possibilidade de recuperação (princípio da justiça).",
+        "correta": false,
+        "explicacao": "Suspender a assistência integral ao paciente é antiético; o foco passa a ser o cuidado paliativo exclusivo."
+      },
+      {
+        "letra": "D",
+        "texto": "Não realizar manobras de reanimação, não empregando procedimentos fúteis ou obstinados em situações irreversíveis, informando a família do ocorrido.",
+        "correta": true,
+        "explicacao": "Segundo o Código de Ética Médica (vedando ao médico empregar meios inútil ou obstinados em pacientes com terminalidade irreversível), o médico não deve realizar RCP fútil, devendo garantir o conforto e comunicar a família com empatia."
+      },
+      {
+        "letra": "E",
+        "texto": "Não realizar RCP, mas informar aos familiares que a reanimação foi feita, como forma de proporcionar conforto emocional à família diante da perda.",
+        "correta": false,
+        "explicacao": "Mentir aos familiares viola princípios éticos fundamentais."
+      }
+    ],
+    "id": "q_1796768954084_45"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 28 anos, dá entrada em sala de emergência com dispneia. Acompanhado por osteossarcoma com metástases pulmonares há 3 anos, realizou 3 linhas de quimioterapia, suspensa há 2 meses por progressão de doença. Refere dispneia e tosse progressivas há alguns meses, com piora importante há 3 semanas; ECOG atual: 3. Exame físico: REG, taquidispneico, afebril, sonolento, saturação O2 85% (com O² nasal), FR: 30 ipm, PA: 80 x 50 mmHg. Ausculta respiratória: murmúrio vesicular reduzido globalmente e abolido em base direita. Radiografia de tórax (figura). Qual a conduta mais adequada neste momento?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Toracocentese de alívio.",
+        "correta": true,
+        "explicacao": "O paciente apresenta derrame pleural volumoso (murmúrio abolido em base direita) com insuficiência respiratória grave e hipoperfusão. A toracocentese de alívio é a conduta imediata para descompressão e alívio do sofrimento agudo."
+      },
+      {
+        "letra": "B",
+        "texto": "Administração de opioide.",
+        "correta": false,
+        "explicacao": "Embora o opioide possa ser adjuvante, a causa mecânica aguda obstrutiva/compressive pleural precisa ser drenada."
+      },
+      {
+        "letra": "C",
+        "texto": "Antibioticoterapia.",
+        "correta": false,
+        "explicacao": "Não há sinais primários de infecção justificando antibioticoterapia empírica como foco prioritário frente ao derrame pleural neoplásico."
+      },
+      {
+        "letra": "D",
+        "texto": "Intubação orotraqueal.",
+        "correta": false,
+        "explicacao": "Intubação em paciente com osteossarcoma metastático em cuidados paliativos com causa reversível simples (derrame pleural) é desproporcional; deve-se drenar o tórax."
+      }
+    ],
+    "id": "q_1796768954084_46"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "A Avaliação Geriátrica Ampla (AGA) é um processo diagnóstico e terapêutico que visa identificar e intervir sobre limitações diversas de um idoso frágil no intuito de desenvolver um plano de cuidados que promova e preserve sua saúde. Sobre a AGA, assinale a alternativa CORRETA:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Todo paciente idoso deve ser submetido à AGA em toda consulta geriátrica, visto que os benefícios da AGA são similares para todos os idosos.",
+        "correta": false,
+        "explicacao": "A AGA é direcionada a idosos frágeis ou com múltiplas comorbidades/síndromes geriátricas, não sendo necessária em toda e qualquer consulta de idosos hígidos."
+      },
+      {
+        "letra": "B",
+        "texto": "A avaliação das limitações do paciente é de competência exclusiva do médico - demais profissionais da saúde participam apenas da execução do plano de cuidados.",
+        "correta": false,
+        "explicacao": "A AGA é essencialmente multidisciplinar em todas as suas fases (avaliação e intervenção)."
+      },
+      {
+        "letra": "C",
+        "texto": "Do ponto de vista de suporte social, deve ser avaliada a possibilidade de benefícios assistenciais em caso de doença mesmo que o idoso não tenha contribuído para o INSS.",
+        "correta": true,
+        "explicacao": "A avaliação social na AGA engloba a identificação de vulnerabilidades e o acesso a direitos de assistência social (como o BPC/LOAS), que independem de contribuição prévia ao INSS."
+      },
+      {
+        "letra": "D",
+        "texto": "As metas de tratamento deverão ser similares para todos os pacientes, sempre visando a recuperação funcional.",
+        "correta": false,
+        "explicacao": "As metas na AGA são altamente individualizadas de acordo com o perfil de fragilidade e autonomia do idoso."
+      }
+    ],
+    "id": "q_1796768954084_47"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente de 39 anos, feminina, portadora de câncer mucinoso de ovário metastático. Atualmente encontra-se predominantemente acamada, ingesta oral reduzida, lúcida, edemaciada, referindo dispneia mesmo em repouso. Avaliar PPS e PPI desta paciente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "PPS: 20%; PPI< 4",
+        "correta": false,
+        "explicacao": "Incompatível com os critérios da questão."
+      },
+      {
+        "letra": "B",
+        "texto": "PPS: 30%; PPI > 6",
+        "correta": true,
+        "explicacao": "A paciente está acamada a maior parte do tempo/totalmente dependente (PPS em torno de 30%) e apresenta sintomas de gravidade como dispneia em repouso, edema e ingesta reduzida, elevando o índice prognóstico (PPI > 6)."
+      },
+      {
+        "letra": "C",
+        "texto": "PPS: 50%; PPI > 6",
+        "correta": false,
+        "explicacao": "PPS 50% significa que o paciente senta ou caminha com muita ajuda, o que não condiz com estar predominantemente acamado."
+      },
+      {
+        "letra": "D",
+        "texto": "PPS: 70%; PPI> 4",
+        "correta": false,
+        "explicacao": "PPS 70% indica autonomia para cuidados pessoais, incompatível com o quadro."
+      }
+    ],
+    "id": "q_1796768954084_48"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente com neoplasia de pâncreas em fase final de vida apresenta dor abdominal moderada em uso de tramadol 50mg 6/6h com alivio parcial da dor. Há 24 horas relata início de câimbras e sensação de formigamento e \"agulhadas\" na região superior do abdome associada a dor. Neste momento a melhor conduta é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "associar acetominofeno ou anti-inflamatório não hormonal",
+        "correta": false,
+        "explicacao": "AINES são contraindicados na fase final de vida com risco renal e não tratam dor neuropática."
+      },
+      {
+        "letra": "B",
+        "texto": "trocar o tramadol por morfina",
+        "correta": false,
+        "explicacao": "A morfina é opioide forte, mas o quadro descrito (agulhadas, formigamento, câimbras) sugere forte componente de dor neuropática que se beneficiaria de adjuvante."
+      },
+      {
+        "letra": "C",
+        "texto": "associar codeína",
+        "correta": false,
+        "explicacao": "Codeína é opioide mais fraco que o tramadol em dose equivalente, não sendo adequada."
+      },
+      {
+        "letra": "D",
+        "texto": "trocar o tramadol por gabapentina",
+        "correta": true,
+        "explicacao": "A associação de sintomas como formigamento, agulhadas e dor neuropática sugere envolvimento neural (ex: plexo celíaco), sendo indicada a adição de gabapentinoides (como gabapentina ou pregabalina) ao esquema analgésico."
+      }
+    ],
+    "id": "q_1796768954084_49"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Com relação às pesquisas em seres humanos, é CORRETO afirmar que:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O termo de assentimento não tem valor ético ou legal porque é assinado pelas pessoas vulneráveis que participam da pesquisa.",
+        "correta": false,
+        "explicacao": "O termo de assentimento possui enorme valor ético e legal, respeitando a autonomia de menores e incapazes."
+      },
+      {
+        "letra": "B",
+        "texto": "O Termo de Consentimento Livre e Esclarecido (TCLE) não pode ser dispensado, mesmo em relatos de caso para apresentação em congressos, além disso, deve ser preservado o anonimato do paciente.",
+        "correta": true,
+        "explicacao": "O TCLE é obrigatório em pesquisas, e em relatos de caso clínicos exige-se o consentimento ou a garantia absoluta do anonimato e proteção de dados do paciente."
+      },
+      {
+        "letra": "C",
+        "texto": "Todos os projetos que envolvem qualquer tipo de intervenção medicamentosa que se compare com placebo devem ser encaminhados para a Comissão Nacional de Ética em Pesquisa (COΝΕΡ).",
+        "correta": false,
+        "explicacao": "Nem todos os estudos com placebo vão obrigatoriamente para a CONEP central; muitos são aprovados nos CEPs institucionais, salvo áreas temáticas específicas."
+      },
+      {
+        "letra": "D",
+        "texto": "Os Comitês de Ética em Pesquisa (CEP) não podem ter profissionais das áreas de ciências exatas porque avaliam questões da área da saúde, mas têm pelo menos um membro da sociedade representando os usuários da instituição.",
+        "correta": false,
+        "explicacao": "Os CEPs devem ser multidisciplinares e podem (e devem) incluir representantes de várias áreas, além de membros da comunidade."
+      }
+    ],
+    "id": "q_1796768954084_50"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um paciente de 78 anos, com histórico de insuficiência cardíaca avançada (classe funcional IV pela NYHA), é admitido no hospital devido a dispneia progressiva e edema de membros inferiores. Ele apresenta múltiplas internações nos últimos seis meses por descompensação cardíaca. Durante a avaliação, observa-se que o paciente está em uso de doses máximas de terapia otimizada para insuficiência cardíaca, mas continua sintomático. Além disso, ele relata fadiga intensa, perda de peso não intencional de 5 kg nos últimos três meses e dependência para atividades básicas da vida diária. A equipe médica considera a possibilidade de elegibilidade para cuidados paliativos. Com base nos critérios do SPICT (Supportive and Palliative Care Indicators Tool), qual das alternativas abaixo melhor justifica a elegibilidade deste paciente para cuidados paliativos?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O paciente apresenta insuficiência cardíaca avançada, mas não há sinais de descompensação recente ou perda funcional significativa.",
+        "correta": false,
+        "explicacao": "O enunciado relata múltiplas internações e perda funcional, contradizendo esta alternativa."
+      },
+      {
+        "letra": "B",
+        "texto": "O paciente apresenta múltiplas internações por descompensação cardíaca, perda de peso não intencional e dependência funcional, que são critérios para cuidados paliativos.",
+        "correta": true,
+        "explicacao": "Pelos critérios SPICT, múltiplos internamentos, sintomas refratários em tratamento otimizado, caquexia/perda de peso e declínio funcional são indicadores claros de necessidade de cuidados paliativos."
+      },
+      {
+        "letra": "C",
+        "texto": "O paciente está em uso de terapia otimizada para insuficiência cardíaca, mas não apresenta sinais de piora clínica ou necessidade de suporte adicional.",
+        "correta": false,
+        "explicacao": "O paciente apresenta piora clínica evidente e refratariedade."
+      },
+      {
+        "letra": "D",
+        "texto": "O paciente apresenta insuficiência cardíaca avançada, mas a ausência de sintomas refratários exclui a necessidade de cuidados paliativos.",
+        "correta": false,
+        "explicacao": "Os sintomas e internações frequentes caracterizam o perfil de elegibilidade."
+      }
+    ],
+    "id": "q_1796768954084_51"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "No cotidiano da profissão, é frequente que médicos emitam receituário de controle especial sem que o paciente tenha passado por consulta, efetuando simplesmente a troca de receita, de parentes (em especial de funcionários) do local onde atuam, sem que sequer conheçam o caso. No entanto, do ponto de vista ético, a situação descrita ilustra:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ato humanitário em benefício do paciente.",
+        "correta": false,
+        "explicacao": "Emitir receita sem consulta e sem examinar o paciente constitui infração ética grave, não sendo justificado como ato humanitário."
+      },
+      {
+        "letra": "B",
+        "texto": "Prescrição, sem anamnese e exame físico do paciente.",
+        "correta": true,
+        "explicacao": "A conduta descrita viola diretamente o Código de Ética Médica, que proíbe prescrever medicamentos sem realizar exame direto do paciente (anamnese e exame físico)."
+      },
+      {
+        "letra": "C",
+        "texto": "Ato irresponsável não configurado no Código de Ética Médica.",
+        "correta": false,
+        "explicacao": "Está expressamente vedado no Código de Ética Médica brasileiro."
+      },
+      {
+        "letra": "D",
+        "texto": "Prescrição de medicamento controlado, sem qualificação para tal.",
+        "correta": false,
+        "explicacao": "O problema principal não é a qualificação, mas sim a ausência de consulta e exame físico do paciente."
+      }
+    ],
+    "id": "q_1796768954084_52"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "A Diretiva Antecipada de Vontade (DAV) é um documento frequentemente usado no cuidado paliativo. Apesar de questões legais diversas pelo mundo, a DAV é recomendada por muitos órgãos e sociedades médicas, por entender que seu preenchimento e cumprimento resulta em cuidado mais humano e individualizado para os pacientes. Sobre a DAV e a postura do profissional de saúde diante dessa diretiva, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "É importante, ao criar uma DAV, que o médico explicite e descubra as preferências do paciente sobre todos os cenários possíveis nos quais o paciente perca a capacidade de decidir, independentemente da probabilidade desses eventos ocorrerem.",
+        "correta": false,
+        "explicacao": "Não é produtivo nem realista tentar prever todos os cenários hipotéticos possíveis."
+      },
+      {
+        "letra": "B",
+        "texto": "Na maior parte das vezes, não é necessário identificar um procurador (\"proxy\") em saúde, uma vez que ele não faz parte das decisões do paciente e pode influenciar negativamente nas decisões terapêuticas.",
+        "correta": false,
+        "explicacao": "A nomeação de um procurador em cuidados de saúde é altamente recomendada."
+      },
+      {
+        "letra": "C",
+        "texto": "Orientar ao paciente que, uma vez preenchida a DAV, ela não pode ser modificada e será a guia para o tratamento do paciente ao longo de todo o adoecimento.",
+        "correta": false,
+        "explicacao": "A DAV pode ser modificada ou revogada pelo paciente a qualquer momento enquanto ele mantiver capacidade civil e mental."
+      },
+      {
+        "letra": "D",
+        "texto": "Durante a elaboração da DAV, deve-se perguntar ao paciente sobre intervenções especificas - especialmente aquelas que sustentem a vida, como RCP ou realização de diálise.",
+        "correta": true,
+        "explicacao": "A DAV serve primariamente para registrar os desejos do paciente sobre tratamentos de suporte de vida (como entubação, RCP e diálise) em cenários de incapacidade futura."
+      },
+      {
+        "letra": "E",
+        "texto": "Durante a elaboração da DAV, deve-se deixar claro ao paciente que ela só é realizada com pessoas de prognóstico reservado e que em breve podem necessitar dessas orientações.",
+        "correta": false,
+        "explicacao": "Qualquer adulto hígido pode elaborar suas diretivas antecipadas a qualquer momento."
+      }
+    ],
+    "id": "q_1796768954084_53"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "No cotidiano da profissão, é frequente que médicos emitam receituário de controle especial sem que o paciente tenha passado por consulta, efetuando a troca de receita, de parentes e de funcionários do local onde atuam, sem conhecer o caso, em receituário da instituição. Do ponto de vista ético, a situação descrita configura-se como:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "a) Ato humanitário em benefício do paciente para que não fique sem medicação, seguindo o princípio bioético da beneficência.",
+        "correta": false,
+        "explicacao": "Conduta antiética e ilegal."
+      },
+      {
+        "letra": "B",
+        "texto": "b) Atitude antiética, pois prescrever, sem exame direto do paciente, usando receituário institucional são atitudes vedadas ao médico.",
+        "correta": true,
+        "explicacao": "Prescrever sem examinar o paciente e utilizar receituário de instituição para fins particulares ou de troca sem avaliação configura infração ao Código de Ética Médica."
+      },
+      {
+        "letra": "C",
+        "texto": "c) Ato de negligência por não ser o médico do assistente, mas não previsto no Código de Ética, podendo ser utilizado o receituário institucional.",
+        "correta": false,
+        "explicacao": "Está expressamente previsto e vedado pelo Código de Ética Médica."
+      },
+      {
+        "letra": "D",
+        "texto": "d) Ato de benevolência, desde que o carimbo com CRM na prescrição esteja aposto obrigatoriamente, mesmo em receituário institucional.",
+        "correta": false,
+        "explicacao": "O carimbo não convalida a prescrição realizada sem consulta e sem exame clínico."
+      }
+    ],
+    "id": "q_1796768954084_54"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 58 anos, diagnóstico de adenocarcinoma de pulmão com metástase óssea e hepática, apresenta progressão da doença, mesmo em tratamento quimioterápico. Internou-se for tratamento de pneumonia com cefepime e azitromicina e, após 72 horas do início da antiobioticoterapia, apresenta-se com FR = 36 irpm, tiragem, respiração ruidosa e SatO2 = 85% com máscara Venturi 50%. A melhor conduta para esse paciente é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ampliar antibioticoterapia e proceder intubação orotraqueal.",
+        "correta": false,
+        "explicacao": "Intubação em paciente oncológico terminal com progressão e falência respiratória é desproporcional."
+      },
+      {
+        "letra": "B",
+        "texto": "Manter antibioticoterapia e iniciar sedação com midazolam.",
+        "correta": false,
+        "explicacao": "Falta o opioide para tratar a dispneia e o sofrimento respiratório agudo."
+      },
+      {
+        "letra": "C",
+        "texto": "Manter antibioticoterapia e iniciar morfina endovenosa.",
+        "correta": false,
+        "explicacao": "A morfina é essencial para a dispneia refratária, mas a suspensão de medidas fúteis em terminalidade avançada (como antibióticos de amplo espectro) também deve ser considerada."
+      },
+      {
+        "letra": "D",
+        "texto": "Suspender antibioticoterapia e iniciar morfina endovenosa.",
+        "correta": true,
+        "explicacao": "Paciente com câncer avançado em progressão, refratário a tratamento, cursando com insuficiência respiratória grave refratária (terminalidade). A conduta correta é focar no conforto, suspendendo tratamentos modificadores fúteis (antibióticos) e iniciando opioide (morfina) para alívio da dispneia."
+      }
+    ],
+    "id": "q_1796768954084_55"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente feminina 62 anos, portadora de câncer de ovário metastático, há 1 ano, atualmente permanecia maior parte do tempo sentada ou deitada, já não conseguia mais trabalhar, precisava de ajuda para tomar banho pois se cansava muito. Apresentou perda ponderal involuntária nos últimos 3 meses. Há dois dias iniciou com quadro de dor abdominal (Edmonton Symptom Assesment System - ESAS de 9), náuseas e vômitos (ESAS 8), diarreia liquida (ESAS 4), distensão abdominal. Ao exame físico abdominal, apresentava timpanismo, ruídos hidroaéreos metálicos, dor difusa a palpação. Ao exame de Tomografia Computadorizada de abdome apresentava vários pontos de redução do lúmen intestinal por compressão extrínseca. Albumina sérica: 1.8 g/dL Considerando hipótese mais plausível, qual a conduta neste momento?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Conversar com a paciente e seus familiares sobre o quadro atual, seus riscos, a possibilidade de óbito, e iniciar morfina, metoclopramida, octreotide, dexametasona.",
+        "correta": true,
+        "explicacao": "O quadro é de obstrução intestinal maligna (OIM) em paciente com câncer avançado. O manejo clínico com opioide para dor, antieméticos/antissecretores (octreotide, dexametasona, metoclopramida se suboclusão) e alinhamento prognóstico com família é a conduta de escolha, evitando cirurgias fúteis."
+      },
+      {
+        "letra": "B",
+        "texto": "Chamar a cirurgia geral para avaliação e realização de laparotomia exploradora com colocação de uma bolsa de colostomia.",
+        "correta": false,
+        "explicacao": "Cirurgia exploradora em carcinomatose com múltiplos pontos de obstrução e albumina de 1.8 tem morbimortalidade inaceitável e geralmente é contraindicada."
+      },
+      {
+        "letra": "C",
+        "texto": "Pedir um RX de abdômen, colocar uma SNG em drenagem, dieta zero, iniciar com dipirona e aguardar 48hrs, se não responder chamar a cirurgia geral.",
+        "correta": false,
+        "explicacao": "Dipirona é insuficiente para dor cólica obstrutiva grave (ESAS 9), exigindo opioide potente."
+      },
+      {
+        "letra": "D",
+        "texto": "Realizar gastrostomia endoscópica para descompressão momentânea e solicitar interconsulta para nutrologia iniciar nutrição parenteral exclusiva.",
+        "correta": false,
+        "explicacao": "Nutrição parenteral exclusiva em paciente terminal com obstrução avançada e caquexia grave não é recomendada pelas diretrizes paliativas."
+      }
+    ],
+    "id": "q_1796768954084_56"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Assinale a assertiva correta a respeito da divulgação de imagens e informações de paciente nas redes sociais, tendo como base o Código de Ética Médica.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "É permitido realizar comentários sobre dados clínicos de paciente para outros pacientes desde que seja com intuito educativo, com consentimento por escrito do próprio paciente.",
+        "correta": false,
+        "explicacao": "O sigilo médico é inviolável e expor casos clínicos com identificação, mesmo com consentimento, requer critérios rigorosos éticos e normativos."
+      },
+      {
+        "letra": "B",
+        "texto": "É permitido exibir fotos de resultados de procedimentos desde que o paciente não possa ser identificado.",
+        "correta": false,
+        "explicacao": "A regulamentação do CFM (como a Resolução 2336/2023) proíbe a exposição de 'antes e depois' ou imagens sensacionalistas, mesmo com anonimato."
+      },
+      {
+        "letra": "C",
+        "texto": "É vedado divulgar imagens que tornem o paciente identificável em anúncios profissionais mesmo que se tenha obtido autorização para seu uso.",
+        "correta": true,
+        "explicacao": "Segundo o Código de Ética Médica e resoluções do CFM, é expressamente vedado expor a imagem de pacientes em anúncios profissionais ou redes sociais de forma a torná-los identificáveis, resguardando o sigilo."
+      },
+      {
+        "letra": "D",
+        "texto": "É vedado exibir fotos de crianças em atendimento, constituindo exceção a essa regra a autorização dada por escrito por ambos os pais.",
+        "correta": false,
+        "explicacao": "A exibição de imagens de menores em atendimento médico é vedada de forma ampla."
+      }
+    ],
+    "id": "q_1796768954084_57"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "A Declaração de Óbito (DO) é um documento completo fornecido pelo médico contendo o atestado de óbito. Acerca do tema, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A declaração de óbito é constituída por três folhas carbonadas e sequenciais, que podem ser preenchidas por qualquer profissional de saúde, assim como é feita a notificação compulsória.",
+        "correta": false,
+        "explicacao": "A Declaração de Óbito é um documento médico exclusivo (com exceções muito específicas de locais sem médicos)."
+      },
+      {
+        "letra": "B",
+        "texto": "A primeira via é arquivada no Cartório de Registro Civil; a segunda via, arquivada no prontuário médico; e a terceira via, encaminhada à Secretaria de Saúde para fins de controle demográfico-sanitário.",
+        "correta": false,
+        "explicacao": "A via branca (primeira via) vai para a Secretaria de Saúde, e não para o cartório (o cartório fica com a via amarela/original do registro)."
+      },
+      {
+        "letra": "C",
+        "texto": "Os óbitos de pessoas sem assistência médica deverão ser atestados por médicos do Serviço de Verificação de Óbitos (SVO), caso disponível; por médicos do serviço público de saúde mais próximo; ou por qualquer médico, devendo constar no atestado que o óbito ocorreu sem assistência médica.",
+        "correta": true,
+        "explicacao": "Esta é a regra preconizada pelo Ministério da Saúde e CFM para atestação de óbitos sem assistência médica (em locais com SVO ou médico designado)."
+      },
+      {
+        "letra": "D",
+        "texto": "Caso um paciente faleça por pneumonia, mas a causa básica da morte tenha sido uma queda da própria altura, o médico assistente poderá assinar a DO, pois a causa terminal não foi externa.",
+        "correta": false,
+        "explicacao": "Morte com qualquer antecedente de causa externa (como queda) deve ser encaminhada ao IML, mesmo que a causa imediata tenha sido clínica (pneumonia)."
+      }
+    ],
+    "id": "q_1796768954084_58"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente feminina, 62 anos, portadora de Doença pulmonar obstrutiva crônica de diagnóstico recente, apresentando boa resposta ao tratamento convencional otimizado, sem exacerbações e sem história de internação relacionada a doença. Apresentando capacidade laboral preservada (trabalha como faxineira) PPS: 90%. Ainda sobre a paciente da questão anterior, passaram-se alguns anos e a mesma vem apresentando exacerbações recorrentes da DPOC e internações por pneumonia (mais de três em 6 meses) sendo a última há 15 dias. Encontra-se predominantemente restrita ao leito por dispneia com necessidade de oxigenioterapia suplementar contínua e edema de membros inferiores proporcionais e sem sinais de trombose venosa. Neste cenário, está indicada Abordagem Paliativa?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Não, pois trata-se apenas de novo quadro de exacerbação de DPOC por pneumonia, sendo indicado novo trial de antibioticoterapia",
+        "correta": false,
+        "explicacao": "A paciente evoluiu com doença avançada, refratária e declínio funcional."
+      },
+      {
+        "letra": "B",
+        "texto": "Sim, paciente com doença crônica em franca progressão, apresentando perda de estatus performance e procuras frequentes ao pronto socorro",
+        "correta": true,
+        "explicacao": "A evolução com exacerbações frequentes, restrição ao leito, necessidade de O2 contínuo e perda funcional significativa caracteriza doença crônica avançada com indicação clara de introdução de cuidados paliativos."
+      },
+      {
+        "letra": "C",
+        "texto": "Sim, pois agora a paciente não é mais candidata a medidas invasivas",
+        "correta": false,
+        "explicacao": "A indicação de cuidados paliativos não se baseia apenas na exclusão de medidas invasivas, mas na necessidade de controle de sintomas e qualidade de vida."
+      },
+      {
+        "letra": "D",
+        "texto": "Não pois a família deseja que seja feito \"tudo\" pela paciente",
+        "correta": false,
+        "explicacao": "O desejo da família por tratamentos não anula a indicação clínica de cuidados paliativos, que deve ser discutida."
+      }
+    ],
+    "id": "q_1796768954084_59"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 36 anos com rabdomiossarcoma embrionário de membro inferior direito, metastático para pulmão, fígado e ossos, procura atendimento de emergência por dispneia progressiva há duas semanas e sonolência há duas horas. Já recebeu múltiplos tratamentos sem resposta. Há dois meses encontra-se sem tratamento por opção própria. Exame clínico: sonolenta, FR: 37 ipm; FC: 122 bpm; Sat. O2 78%; PA: 80x60 mmHg e com respiração ruidosa. O marido quer que seja “tentado de tudo”. Assinale a próxima conduta mais adequada",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Intubação e antibiótico de amplo espectro.",
+        "correta": false,
+        "explicacao": "Conduta fútil e desproporcional em paciente terminal."
+      },
+      {
+        "letra": "B",
+        "texto": "Oxigenoterapia e antibiótico de amplo espectro.",
+        "correta": false,
+        "explicacao": "Incompatível com o quadro de terminalidade e falência orgânica."
+      },
+      {
+        "letra": "C",
+        "texto": "Morfina e oxigenoterapia.",
+        "correta": true,
+        "explicacao": "A paciente encontra-se em fase final de vida com dispneia grave, hipoxemia e sofrimento. A conduta adequada é o alívio sintomático com morfina e oxigênio para conforto, acolhendo os familiares sem realizar manobras invasivas fúteis."
+      },
+      {
+        "letra": "D",
+        "texto": "Intubação e morfina.",
+        "correta": false,
+        "explicacao": "A intubação não é indicada."
+      }
+    ],
+    "id": "q_1796768954084_60"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Segundo o Código de Ética Médica, é VEDADO ao médico:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Desrespeitar o direito do paciente ou de seu representante legal de decidir livremente sobre a execução de práticas diagnósticas ou terapêuticas, salvo em caso de iminente risco de morte;",
+        "correta": false,
+        "explicacao": "Isso é vedado (ou seja, é proibido desrespeitar a autonomia, logo a alternativa descreve uma infração ética)."
+      },
+      {
+        "letra": "B",
+        "texto": "Requerer desagravo público ao Conselho Regional de Medicina, quando atingido no exercício de sua profissão;",
+        "correta": false,
+        "explicacao": "É direito do médico requerer desagravo, portanto não é vedado."
+      },
+      {
+        "letra": "C",
+        "texto": "Internar e assistir seus pacientes em hospitais privados e públicos, com caráter filantrópico ou não, sem estar no corpo clínico;",
+        "correta": true,
+        "explicacao": "Segundo o Código de Ética Médica (Capítulo sobre Relação com os Hospitais), é vedado ao médico internar ou assistir pacientes em estabelecimentos de saúde sem pertencer ao seu corpo clínico (salvo em casos de urgência)."
+      },
+      {
+        "letra": "D",
+        "texto": "Propor a realização de junta médica ou segunda opinião, solicitada pelo paciente ou por seu representante legal, porque estaria se desfazendo de sua prerrogativa como médico assistente.",
+        "correta": false,
+        "explicacao": "É direito do paciente solicitar junta médica, e o médico não pode recusar por vaidade."
+      }
+    ],
+    "id": "q_1796768954084_61"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente masculino, 70 anos, compareceu ao ambulatório de cuidados paliativos acompanhado de seu filho em cadeira de rodas para avaliação de falta de ar progressiva. Foi diagnosticado há 10 meses com fibrose pulmonar idiopática (FPI) depois de longa investigação com outros colegas que o haviam diagnosticado erroneamente com DPOC, e somente após biópsia pulmonar cirúrgica teve o diagnóstico definitivo. Desde o diagnóstico, a dispneia vem piorando progressivamente. Houve tentativa de uso de antifibrinolítico para retardar a progressão da doença, mas não tolerou por efeitos colaterais (sangramento intestinal). O filho conta que tem notado o pai mais cansado nos últimos dias, e precisou aumentar o fluxo de oxigênio, que já usava há 01 ano, de 2 para 3L/min para que conseguisse respirar melhor. Embora descreva que está confortável no repouso, o paciente usa musculatura acessória para auxilio da respiração. Seu exame físico, evidenciou: caquexia, estertores finos bibasais, FR 30ipm, SatO2 89% (CN 3L/min). PPS prévio há 2 meses de 50% atual de 30%. Qual é o melhor próximo passo no manejo do paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Reiniciar a terapia antibrinolítica",
+        "correta": false,
+        "explicacao": "O paciente não tolerou a medicação e apresenta doença em estágio avançado com declínio funcional."
+      },
+      {
+        "letra": "B",
+        "texto": "Encaminhar o paciente para avaliação de transplante de pulmão imediatamente.",
+        "correta": false,
+        "explicacao": "Com PPS de 30%, caquexia e idade avançada, o paciente perdeu elegibilidade para transplante pulmonar."
+      },
+      {
+        "letra": "C",
+        "texto": "Abordar as metas de cuidados no final da vida e planejamento de cuidados avançados.",
+        "correta": true,
+        "explicacao": "Diante da progressão da FPI, queda drástica do PPS (para 30%) e dispneia com uso de musculatura acessória, a conduta prioritária é discutir metas de cuidado e planejamento avançado, focando no conforto."
+      },
+      {
+        "letra": "D",
+        "texto": "Encaminhar o paciente para internação hospitalar e UTI, uma vez que estamos diante de exacerbação da doença pulmonar intersticial e possível infecção.",
+        "correta": false,
+        "explicacao": "Internação em UTI para FPI avançada não é recomendada devido à futilidade e alta mortalidade, priorizando o manejo sintomático."
+      }
+    ],
+    "id": "q_1796768954084_62"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 72 anos, com hipotireoidismo e carcinoma de células claras metastático para pulmão em uso de imunoterapia (ECOG 1), com rebaixamento progressivo do nível de consciência nas últimas 72h. Não tem diretivas antecipadas de vontade descritas. Exame clínico: escala de coma de Glasgow 6 (AO 1 MRM 4 MRV 1), sem proteção de vias aéreas. PA 140 x 100 mmHg, FC 40 bpm, T 32oC, FR 8 ipm. Ausculta cardiopulmonar normal. Abdome flácido. Qual a(s) conduta(s) mais adequada(s)?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Conferência familiar para decidir sobre limitação de suporte.",
+        "correta": false,
+        "explicacao": "Embora a família participe, o paciente apresenta instabilidade crítica aguda e necessidade de suporte imediato."
+      },
+      {
+        "letra": "B",
+        "texto": "Morfina endovenosa e informar familiares sobre terminalidade.",
+        "correta": false,
+        "explicacao": "O paciente apresenta sinais vitais críticos de emergência (FC 40 bpm, T 32ºC, FR 8 ipm, Glasgow 6) que podem indicar causa potencialmente reversível (como mixedema grave pelo hipotireoidismo não tratado, dada a hipotermia e bradicardia severas)."
+      },
+      {
+        "letra": "C",
+        "texto": "Entubação orotraqueal, tomografia de crânio, aquecimento ativo e levotiroxina.",
+        "correta": false,
+        "explicacao": "Falta corticoide (hidrocortisona) obrigatório antes de repor hormônio tireoidiano em crise myxedematosa."
+      },
+      {
+        "letra": "D",
+        "texto": "Entubação orotraqueal, aquecimento passivo, levotiroxina e hidrocortisona.",
+        "correta": true,
+        "explicacao": "O quadro de rebaixamento com hipotermia grave (32ºC), bradicardia (40 bpm), bradipneia (8 ipm) em paciente com hipotireoidismo sugere coma mixedematoso, uma emergência endocrinológica grave que exige proteção de via aérea (intubação), suporte, hidrocortisona e reposição hormonal."
+      }
+    ],
+    "id": "q_1796768954084_63"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "No ambulatório de cuidados paliativos, um paciente do sexo masculino de 72 anos, aposentado, que recebeu alta hospitalar há 10 dias, diagnosticado com adenocarcinoma de pulmão com metástases ósseas há 8 meses, completou ciclos de quimioterapia paliativa, sem resposta ao tratamento. O quadro clínico atual é avançado e progressivo, sem perspectiva de cura. Ele está em uso de codeína 240 mg/dia e dipirona 1g a cada 6 horas, ambas por via oral. Na consulta, o filho menciona que o paciente está reclamando de dor (EVN = 8), apresenta constipação severa e relata fadiga constante. Seu PPS atual é de 40%. Com base no caso, qual é a conduta mais adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O uso de opioides fortes está contraindicado, pois pode piorar a constipação e o nível de consciência. A codeína deve ser mantida como principal analgésico.",
+        "correta": false,
+        "explicacao": "A codeína não está controlando a dor (EVN 8), sendo necessária a rotação para opioide forte."
+      },
+      {
+        "letra": "B",
+        "texto": "O tratamento da dor deve continuar com codeína, mas aumentar a dose de dipirona para aliviar a dor.",
+        "correta": false,
+        "explicacao": "A dor é forte e a codeína já está em dose máxima, não sendo resolvida com aumento de dipirona."
+      },
+      {
+        "letra": "C",
+        "texto": "Deve-se considerar a troca para um opioide forte, como morfina ou metadona, associando-se adjuvantes para dor neurogênica e sintomáticos para controlar os efeitos adversos.",
+        "correta": true,
+        "explicacao": "Diante da falha da codeína para dor moderada/intensa, deve-se progredir na Escada Analgésica da OMS para um opioide forte (morfina ou metadona), associando tratamento para constipação e adjuvantes."
+      },
+      {
+        "letra": "D",
+        "texto": "O aumento da dose de codeína é a melhor opção, e o uso de medicações adjuvantes, como amitriptilina ou gabapentina, não trará benefícios no controle da dor.",
+        "correta": false,
+        "explicacao": "Codeína possui teto terapêutico e seus metabólitos se acumulam."
+      },
+      {
+        "letra": "E",
+        "texto": "A suspensão dos opioides é a melhor estratégia, e o foco do tratamento deve ser apenas em medidas não farmacológicas, como fisioterapia e terapia ocupacional.",
+        "correta": false,
+        "explicacao": "Suspender analgésicos em dor oncológica severa é inaceitável."
+      }
+    ],
+    "id": "q_1796768954084_64"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente feminina, 62 anos, portadora de Doença pulmonar obstrutiva crônica de diagnóstico recente, apresentando boa resposta ao tratamento convencional otimizado, sem exacerbações e sem história de internação relacionada a doença. Apresentando capacidade laboral preservada (trabalha como faxineira) PPS: 90%. Esta paciente tem indicação de Abordagem Paliativa de Cuidados?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Não, pois a paciente ainda tem indicação de terapia modificadora da doença",
+        "correta": false,
+        "explicacao": "Mesmo com terapia modificadora, os cuidados paliativos podem ser iniciados precocemente."
+      },
+      {
+        "letra": "B",
+        "texto": "Sim, com o objetivo de ter acolhimento psicossocial e emocional, receber esclarecimentos pertinentes a progressão da doença e estabelecer as Diretivas antecipadas de Vontade",
+        "correta": true,
+        "explicacao": "O cuidado paliativo precoce é indicado para qualquer paciente com diagnóstico de doença crônica ameaçadora da vida, visando suporte, planejamento e qualidade de vida, independentemente do PPS alto."
+      },
+      {
+        "letra": "C",
+        "texto": "Sim, pois trata-se de doença incurável porem não neste momento, apenas quando começar a ter perda de funcionalidade (PPS<50%), perda ponderal ou procuras frequentes ao pronto atendimento",
+        "correta": false,
+        "explicacao": "O cuidado paliativo não deve aguardar a fase avançada/perda funcional para ser introduzido."
+      },
+      {
+        "letra": "D",
+        "texto": "Não, pois a paciente é candidata a terapias invasivas tais como: intubação orotraqueal, uso de ventilação mecânica, internação em Unidade de Terapia Intensiva",
+        "correta": false,
+        "explicacao": "A elegibilidade para cuidados paliativos não impede terapias de suporte em fases iniciais."
+      }
+    ],
+    "id": "q_1796768954084_65"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 91 anos, diagnosticado com câncer de cólon avançado com metástase hepática e em sistema nervoso central, encontra-se em tratamento paliativo e dá entrada em pronto atendimento devido a rebaixamento do nível de consciência associado a aparente desconforto abdominal. Em abordagem médica com familiares, eles expressam conhecimento sobre o quadro clínico atual e desejo por medidas de conforto. Sobre o atendimento desse paciente, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O controle da dor não será necessário, pois o paciente encontra-se em estado terminal.",
+        "correta": false,
+        "explicacao": "O alívio da dor e do desconforto é prioridade absoluta em qualquer fase, especialmente na terminalidade."
+      },
+      {
+        "letra": "B",
+        "texto": "O médico deverá abordar o caso com medidas obstinadas visando à cura do paciente.",
+        "correta": false,
+        "explicacao": "Medidas obstinadas (distanásia) são contrárias aos cuidados paliativos e ao desejo de conforto manifestado pela família."
+      },
+      {
+        "letra": "C",
+        "texto": "Os aspectos psicológicos e espirituais de cuidados do paciente não possuem relevância no momento do atendimento, tendo em vista o quadro de dor abdominal e a possibilidade de abordagem cirúrgica para resolução do quadro.",
+        "correta": false,
+        "explicacao": "A abordagem integral é sempre relevante."
+      },
+      {
+        "letra": "D",
+        "texto": "Deve-se promover o alívio da dor e de outros sintomas desconfortáveis.",
+        "correta": true,
+        "explicacao": "O objetivo principal no fim de vida é garantir medidas de conforto, controle de sintomas (dor e desconforto abdominal) e suporte à família."
+      },
+      {
+        "letra": "E",
+        "texto": "Medidas para acelerar o processo de óbito devem ser instituídas, visto o sofrimento do paciente.",
+        "correta": false,
+        "explicacao": "Acelerar a morte constitui eutanásia, que é ilegal e antiética."
+      }
+    ],
+    "id": "q_1796768954084_66"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 47 anos, está internado em enfermaria de cuidados paliativos há dois dias por neoplasia gástrica metastática, com critérios de terminalidade por doença oncológica e dificuldade de manejo de sintoma no domicilio. Queixa-se de náusea constante, intensa, pior à alimentação, com vômitos pós-alimentares a depender da quantidade de comida ingerida. Nega sangramentos altos ou baixos, refere hábito evacuatório preservado. No exame físico, apresenta abdome escavado, ruídos hidroaéreos presentes e dor à palpação de epigástrio, sem sinais de peritonismo. Para a náusea, está em uso de metoclopramida 10 mg 6/6h, ondansetrona 8 mg de 8/8h e dimenidrinato 50 mg de 6/6h. A melhor conduta subsequente para o manejo da náusea do paciente, dentre as apresentadas abaixo é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Midazolam em bomba de infusão.",
+        "correta": false,
+        "explicacao": "Midazolam é sedativo, não antiemético específico."
+      },
+      {
+        "letra": "B",
+        "texto": "Haloperidol de horário.",
+        "correta": true,
+        "explicacao": "O paciente apresenta náusea persistente com múltiplos antieméticos sem sucesso. O haloperidol (bloqueador dopaminérgico central na zona gatilho e estase) é o antiemético de ampla eficácia em cuidados paliativos para náusea oncológica refratária."
+      },
+      {
+        "letra": "C",
+        "texto": "Jejum e passagem de sonda nasoenteral.",
+        "correta": false,
+        "explicacao": "Sonda nasoenteral em terminalidade oncológica avançada causa desconforto e é desnecessária se o controle sintomático for otimizado."
+      },
+      {
+        "letra": "D",
+        "texto": "Jejum e metilfenidato.",
+        "correta": false,
+        "explicacao": "Metilfenidato é psicoestimulante, não indicado para náusea."
+      },
+      {
+        "letra": "E",
+        "texto": "Octreotide em bomba de infusão.",
+        "correta": false,
+        "explicacao": "Octreotide é indicado em obstrução intestinal alta com vômitos volumosos, o que não é o caso principal (abdome escavado, sem oclusão mecânica franca)."
+      }
+    ],
+    "id": "q_1796768954084_67"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Maria, 82 anos, ex-tabagista, revascularizada com 1 ponte de mamária para descendente anterior e 1 ponte de safena para ramo marginal há 8 anos, recentemente submetida a cateterismo cardíaco, no qual concluiu-se que não havia vasos passíveis de angioplastia, interna pela terceira vez nos últimos 2 meses por piora da dispneia de base. Manejo do caso com restrição sódica, diureticoterapia de alça e ajuste nos anti-HAS. Após melhora sintomática, realizado ecocardiografia, que evidenciou fração de ejeção de 19%, além de áreas difusas de hipocinesia. Geriatra que acompanhou o caso abordou a paciente e familiares sobre cuidados paliativos antes da alta e, após esclarecimentos, definiram em conjunto que em nova internação, caso paciente evolua com piora progressiva refratária a manejo clínico, não sejam tomadas medidas invasivas, como intubação orotraqueal, ventilação mecânica ou hemodiálise. Acerca do caso e sua condução, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A abordagem do geriatria sobre cuidados paliativos foi em momento inadequado, pois a paciente não apresentava-se em terminalidade, visto que teria alta hospitalar.",
+        "correta": false,
+        "explicacao": "O planejamento antecipado de cuidados em insuficiência cardíaca avançada (FE 19%) deve ser feito justamente nos momentos de estabilidade antes das crises graves."
+      },
+      {
+        "letra": "B",
+        "texto": "Caso paciente evolua com dores intratáveis, é permitido no Brasil, mediante documento assinado pelo paciente em sã consciência, ou por responsável legal, a instituição de eutanásia ativa.",
+        "correta": false,
+        "explicacao": "Eutanásia é crime e proibida no Brasil."
+      },
+      {
+        "letra": "C",
+        "texto": "Caso familiares e paciente se mostrassem avessos a discussão sobre cuidados paliativos e terminalidade, o assunto deveria ser definitivamente suspenso, pois o estresse oriundo de temas difíceis e más notícias é danoso para a condução do caso a longo prazo.",
+        "correta": false,
+        "explicacao": "O tema deve ser abordado com sensibilidade e reintroduzido no tempo adequado, pois é vital para o manejo."
+      },
+      {
+        "letra": "D",
+        "texto": "Em caso de descompensação da condição cardíaca, caso os sintomas do paciente sejam passíveis de manejo em domicílio, não necessariamente é indicado internamento hospitalar.",
+        "correta": true,
+        "explicacao": "Com o alinhamento de objetivos de cuidado e diretrizes estabelecidas, o manejo pode ser focado no conforto, evitando internações hospitalares fúteis quando os sintomas puderem ser manejados em domicílio ou suporte paliativo."
+      },
+      {
+        "letra": "E",
+        "texto": "É importante nesta situação esclarecer aos familiares e paciente que uma vez instituídos cuidados paliativos, deve-se haver foco no controle de sintomas, abdicando de qualquer terapêutica para a doença em si.",
+        "correta": false,
+        "explicacao": "O tratamento modificador da doença (cardiológico otimizado) continua em paralelo com os cuidados paliativos em fases crônicas estáveis."
+      }
+    ],
+    "id": "q_1796768954084_68"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Habitualmente, o protocolo SPIKES é utilizado em que situação da medicina?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Diagnostico de síndrome torácica aguda.",
+        "correta": false,
+        "explicacao": "Não é um protocolo de diagnóstico clínico de patologias."
+      },
+      {
+        "letra": "B",
+        "texto": "Diagnóstico de neutropenia febril.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "Dar comunicação de más notícias.",
+        "correta": true,
+        "explicacao": "O protocolo SPIKES é mundialmente reconhecido e utilizado para a comunicação de más notícias (bad news) aos pacientes e familiares."
+      },
+      {
+        "letra": "D",
+        "texto": "Indicação de angiotomografia para tep.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796768954084_69"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Quanto à comunicação eficiente no ambiente de terapia intensiva, assinale a alternativa CORRETA.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A comunicação não verbal é uma forma pouco utilizada e ineficaz de comunicação entre os membros da equipe multiprofissional.",
+        "correta": false,
+        "explicacao": "A comunicação não verbal é extremamente relevante na UTI."
+      },
+      {
+        "letra": "B",
+        "texto": "Por se tratar de um ambiente de trabalho fechado, são raros os erros decorrentes da interpretação da mensagem passada.",
+        "correta": false,
+        "explicacao": "Erros de comunicação são frequentes em UTIs devido ao estresse e à complexidade."
+      },
+      {
+        "letra": "C",
+        "texto": "A comunicação com o paciente intubado é ineficaz para interpretar as necessidades relacionadas ao cuidado desse indivíduo.",
+        "correta": false,
+        "explicacao": "Pacientes intubados podem se comunicar por métodos alternativos (gestos, escrita, leitura labial)."
+      },
+      {
+        "letra": "D",
+        "texto": "Para que haja uma abordagem adequada da família, o fator ambiental e a verificação da correta interpretação da mensagem a ser transmitida são importantes.",
+        "correta": true,
+        "explicacao": "Na comunicação com familiares em ambiente crítico (UTI), o ambiente adequado (privacidade, conforto) e a checagem da compreensão da mensagem (técnica do teach-back) são fundamentais."
+      },
+      {
+        "letra": "E",
+        "texto": "Na comunicação de más notícias, um único encontro é suficiente para discorrer sobre toda a situação e esclarecer dúvidas.",
+        "correta": false,
+        "explicacao": "Más notícias em UTI exigem frequentemente encontros seriados devido à complexidade e ao impacto emocional."
+      }
+    ],
+    "id": "q_1796768954084_70"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 64 anos, com diagnóstico de carcinoma escamoso avançado de pulmão (metastático para pleura e pulmão contralateral) já refratário a duas linhas de quimioterapia paliativa, vem ao Pronto Socorro com piora da dispneia nas últimas duas semanas. Há dois meses apresenta dispneia aos mínimos esforços, com agravamento recente. Há três semanas foi prescrito morfina 10mg 4/4h e dexametasona 8mg/dia, com bom controle da dor, mas sem melhora da dispneia. Exame físico: consciente; agitado; PA 98/62mmHg; FC 122bpm; oximetria de pulso 84% (ar ambiente). O paciente está ciente da terminalidade do quadro, e concorda com sedação para alívio. A CONDUTA É PRESCREVER:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Morfina intravenosa em alta dose, em bomba de infusão.",
+        "correta": false,
+        "explicacao": "Aumentar a dose de morfina para sedação causa toxicidade sem atingir o objetivo ansiolítico/sedativo adequado."
+      },
+      {
+        "letra": "B",
+        "texto": "Midazolam intravenoso em dose baixa, associado a opioide.",
+        "correta": true,
+        "explicacao": "Diante de dispneia refratária com agitação e sofrimento em fim de vida, com concordância do paciente para sedação, a droga de escolha para sedação paliativa é o midazolam em doses tituladas, associado ao opioide (morfina)."
+      },
+      {
+        "letra": "C",
+        "texto": "Associação de clorpromazina, prometazina e meperidina.",
+        "correta": false,
+        "explicacao": "Associação inadequada e obsoleta (lítica) com risco elevado de efeitos colaterais graves."
+      },
+      {
+        "letra": "D",
+        "texto": "Dexmetomedina em bomba de infusão.",
+        "correta": false,
+        "explicacao": "Dexmedetomidina não é o agente de primeira linha padrão para sedação paliativa de urgência no fim de vida comparado aos benzodiazepínicos (midazolam)."
+      }
+    ],
+    "id": "q_1796768954084_71"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 83 anos apresenta quadro de insuﬁciên-respi-ratória aguda e é submetido à intubação orotraqueal e ventilação mecânica invasiva. AP: demência na doença de Alzheimer em fase avançada (acamado há cerca de dois anos, sem conseguir manter o controle de tronco ou sorrir). Familiar (filha) relata ao médico plantonista ter certeza de que seu pai não desejaria ter sido intubado e que gostaria que essa intervenção fosse suspensa. Assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O paciente jamais deveria ter sido submetido a ventilação mecânica invasiva, por se tratar de procedimento fútil em senso estrito nessa situação. Frente às novas informações trazidas pela filha, a equipe deveria proceder à extubação paliativa.",
+        "correta": true,
+        "explicacao": "Em paciente com demência avançada, a intubação representa medida desproporcional/potencialmente inapropriada. Trazendo a família a certeza dos desejos prévios do paciente de não se submeter a tais medidas, a equipe deve realizar a extubação paliativa com suporte de conforto."
+      },
+      {
+        "letra": "B",
+        "texto": "A intubação desse paciente desde o início representava uma intervenção potencialmente inapropriada. Frente às novas informações trazidas pela filha, a equipe deveria proceder à extubação paliativa.",
+        "correta": false,
+        "explicacao": "Embora a conduta seja a extubação paliativa, a alternativa A detalha de forma mais completa o conceito."
+      },
+      {
+        "letra": "C",
+        "texto": "A intubação desse paciente desde o início representava uma intervenção potencialmente inapropriada. Frente às novas informações trazidas pela filha, a equipe deve manter o suporte ventilatório, todavia, em caso de piora clínica, não deve aumentar os parâmetros de FiO₂ ou de suporte pressórico.",
+        "correta": false,
+        "explicacao": "Manter ventilação mecânica indesejada e fútil prolongando o sofrimento é incorreto."
+      },
+      {
+        "letra": "D",
+        "texto": "A extubação nesse caso representaria uma forma de eutanásia passiva, a qual não é permitida pelo código de ética médica do Brasil.",
+        "correta": false,
+        "explicacao": "A retirada de suporte fútil (como ventilação mecânica em paciente terminal sem benefício) constitui ortotanásia ética, e não eutanásia."
+      }
+    ],
+    "id": "q_1796768954084_72"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 52 anos, com antecedente de adenocarcinoma de pâncreas avançado, sem proposta de tratamento quimioterápico ou cirúrgico, é internada na enfermaria de clínica médica devido à dor constante em abdome, intensidade 8/10, irradiada para o dorso. Fazia uso ambulatorial de dipirona e morfina 30 mg 4/4h. Aumentou espontaneamente as doses de morfina para controle da dor, porém não obteve melhora, além de referir sonolência e náuseas. Exame clínico: ictérica ++/4+; emagrecida; sem outras alterações. A conduta mais apropriada para o controle da dor é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Morfina endovenosa, 5 mg a cada quatro horas.",
+        "correta": false,
+        "explicacao": "A dose proposta é menor do que a paciente já usava por via oral (30 mg 4/4h), o que causaria piora da dor."
+      },
+      {
+        "letra": "B",
+        "texto": "Metadona oral, 5mg a cada oito horas.",
+        "correta": true,
+        "explicacao": "A paciente apresenta dor descontrolada apesar de doses altas de morfina, associada a efeitos colaterais (sonolência, náuseas) que sugerem acúmulo de metabólitos ou tolerância cruzada incompleta. A rotação para metadona é a estratégia de escolha."
+      },
+      {
+        "letra": "C",
+        "texto": "Adesivo transdérmico de fentanil de 50 mcg/h.",
+        "correta": false,
+        "explicacao": "Fentanil transdérmico não é adequado para titulação rápida em crise álgica instável."
+      },
+      {
+        "letra": "D",
+        "texto": "Oxicodona oral, 10mg a cada 12 horas.",
+        "correta": false,
+        "explicacao": "Dose insuficiente comparada à morfina prévia da paciente."
+      }
+    ],
+    "id": "q_1796768954084_73"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "O controle impecável de sintomas é um dos princípios centrais dos cuidados paliativos. Assinale a alternativa correta em relação ao assunto.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A fadiga é o sintoma mais comum em cuidados paliativos.",
+        "correta": true,
+        "explicacao": "A fadiga é amplamente reconhecida na literatura como o sintoma mais frequente e prevalente em pacientes sob cuidados paliativos, superando muitas vezes a dor."
+      },
+      {
+        "letra": "B",
+        "texto": "A dor é sintoma comum em pacientes portadores de doenças terminais e apresenta má resposta aos opioides.",
+        "correta": false,
+        "explicacao": "A dor oncológica apresenta excelente resposta aos opioides quando titulada adequadamente."
+      },
+      {
+        "letra": "C",
+        "texto": "Pró-cinéticos e dexametasona são os medicamentos de escolha para tratamento de náuseas e vômitos associados à obstrução intestinal maligna.",
+        "correta": false,
+        "explicacao": "Na obstrução intestinal maligna, evitam-se pró-cinéticos (que aumentam cólicas); usam-se antissecretores (octreotide), antieméticos centrais (haloperidol) e corticoide."
+      },
+      {
+        "letra": "D",
+        "texto": "Os laxativos osmóticos são considerados a terapia padrão no tratamento da constipação associada ao uso de opioides.",
+        "correta": false,
+        "explicacao": "O padrão para constipação por opioides é a associação de laxativos estimulantes (como bisacodil ou picossulfato) com amolecedores/osmóticos."
+      },
+      {
+        "letra": "E",
+        "texto": "Compõem a tríade de medicamentos para o tratamento do delirium do final de vida: neurolépticos, corticoesteroides e anticolinérgicos.",
+        "correta": false,
+        "explicacao": "Incorreto."
+      }
+    ],
+    "id": "q_1796768954084_74"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente masculino de 47 anos apresenta carcinoma escamoso de laringe, estágio IV, sem capacidade de ingesta e recebendo cuidados com a cavidade oral, totalmente acamado e dependente, com nível de consciência completo. De acordo com a descrição do caso, a pontuação, considerando a Escala de Performance Paliativa (Palliative Performance Scale - PPS), é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "0%.",
+        "correta": false,
+        "explicacao": "0% significa óbito."
+      },
+      {
+        "letra": "B",
+        "texto": "10%.",
+        "correta": false,
+        "explicacao": "10% significa totalmente acamado, com ingesta apenas de pequenos goles (sips)."
+      },
+      {
+        "letra": "C",
+        "texto": "20%.",
+        "correta": false,
+        "explicacao": "20% refere-se a paciente totalmente acamado, dependência total, ingesta oral mínima."
+      },
+      {
+        "letra": "D",
+        "texto": "30%.",
+        "correta": true,
+        "explicacao": "O paciente está totalmente acamado, dependente, sem capacidade de ingesta (apenas cuidados de cavidade oral) e consciente, o que pontua 30% na escala PPS."
+      },
+      {
+        "letra": "E",
+        "texto": "40%.",
+        "correta": false,
+        "explicacao": "40% indica paciente principalmente acamado, com alguma assistência necessária."
+      }
+    ],
+    "id": "q_1796768954084_75"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 72 anos portadora de câncer de pâncreas localmente avançado. Queixa-se de dor em faixa no andar superior do abdômen, em piora progressiva e sem melhora com quimioterapia. Encontra-se em ECOG 2. Está em uso de dipirona 1g e tramadol 50 mg 6/6h. A próxima conduta mais adequada para controle álgico é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "trocar tramadol por fentanil transdérmico e associar clorpromazina.",
+        "correta": false,
+        "explicacao": "Clorpromazina não é adjuvante analgésico padrão."
+      },
+      {
+        "letra": "B",
+        "texto": "trocar dipirona por ibuprofeno e indicar radioterapia.",
+        "correta": false,
+        "explicacao": "AINEs são contraindicados em muitos pacientes oncológicos com risco renal, e radioterapia não é o tratamento principal para dor visceral pancreática."
+      },
+      {
+        "letra": "C",
+        "texto": "trocar tramadol por morfina e associar gabapentina.",
+        "correta": true,
+        "explicacao": "Como o tramadol (opioide fraco) falhou em dose regular, a conduta correta na Escada Analgésica da OMS é progredir para um opioide forte (morfina), podendo associar adjuvante para dor neuropática/visceral (como gabapentinoides ou bloqueio)."
+      },
+      {
+        "letra": "D",
+        "texto": "associar gabapentina e indicar alcoolização do plexo celíaco.",
+        "correta": false,
+        "explicacao": "A alcoolização do plexo celíaco é excelente, mas o primeiro passo imediato na falha de opioide fraco é a rotação para opioide forte (morfina)."
+      }
+    ],
+    "id": "q_1796768954084_76"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Em relação ao uso de sondas de alimentação artificial (ex. sonda nasogástrica e gastrostomia) em pacientes com demência em fase avançada e disfagia, é correto afirmar que",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "sempre que houver confirmação por fonoaudiólogo quanto à presença de disfagia com risco substancial de broncoaspiração em paciente com demência em fase avançada, há indicação para passagem de sonda de alimentação artificial.",
+        "correta": false,
+        "explicacao": "A disfagia em demência avançada não é indicação de sonda, pois esta não reduz aspiração."
+      },
+      {
+        "letra": "B",
+        "texto": "apenas após a confirmação da presença de disfagia por um fonoaudiólogo ou por exame de imagem (ex. videodeglutograma) pode ser indicada a passagem de uma sonda de alimentação artificial em um paciente com demência em fase avançada.",
+        "correta": false,
+        "explicacao": "A diretriz médica contraindica o uso de sondas em demência avançada independentemente de exames."
+      },
+      {
+        "letra": "C",
+        "texto": "de forma geral, o uso de sondas de alimentação artificial não é recomendado para pacientes com demência em fase avançada. Ao invés da alimentação por sonda, deve-se dar preferência à alimentação de conforto por via oral mesmo quando na presença de interna",
+        "correta": true,
+        "explicacao": "Diretrizes internacionais de geriatria e cuidados paliativos contraindicam o uso de sondas enterais em demência avançada, pois não aumentam sobrevida, não reduzem aspiração e aumentam desconforto, priorizando-se a alimentação de conforto por via oral."
+      },
+      {
+        "letra": "D",
+        "texto": "deixar de utilizar alimentação por sonda em um paciente com demência avançada que não seja capaz de ingerir um volume suficiente de calorias por meio da alimentação por via oral representa uma forma de eutanásia.",
+        "correta": false,
+        "explicacao": "A recusa ou suspensão de suporte artificial nutricional em pacientes terminais é ortotanásia ética e legal."
+      }
+    ],
+    "id": "q_1796768954084_77"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Dentro dos cuidados paliativos, alguns termos surgem para guiar a equipe assistente na melhor conduta a ser tomada, para que se respeite a vontade do paciente e que se consiga fornecer conforto e alívio. Tais termos como distanásia, eutanásia, mistanásia e ortotanásia, surgiram, e o médico deve estar ciente de suas definições. Assinale a alternativa que relacione corretamente o termo e o seu significado.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Eutanásia: termo utilizado para definir a morte natural, sem interferência da ciência, permitindo ao paciente a morte digna, sem sofrimento, deixando a evolução da doença seguir seu rumo natural.",
+        "correta": false,
+        "explicacao": "Morte natural sem interferência é a definição de ortotanásia, e não eutanásia."
+      },
+      {
+        "letra": "B",
+        "texto": "Distanásia: prática pela qual se prolonga, através de meios artificiais e desproporcionais, a vida de um enfermo incurável. Também pode ser conhecida como \"obstinação terapêutica\".",
+        "correta": true,
+        "explicacao": "A distanásia caracteriza-se pelo prolongamento artificial e inútil da vida (obstinação terapêutica) em pacientes sem prognóstico de recuperação."
+      },
+      {
+        "letra": "C",
+        "texto": "Mistanásia: é a morte justa, precoce e com sofrimento devido à falta de assistência.",
+        "correta": false,
+        "explicacao": "Mistanásia é a morte miserável, precoce e evitável decorrente de condições sociais, políticas ou falta de acesso à saúde (morte fora de hora)."
+      },
+      {
+        "letra": "D",
+        "texto": "Ortotanásia: ato intencional de proporcionar a morte a alguém visando ao alívio dos sintomas e é provocado por uma doença incurável ou dolorosa.",
+        "correta": false,
+        "explicacao": "Ato intencional de provocar a morte é eutanásia."
+      }
+    ],
+    "id": "q_1796768954084_78"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 60 anos é internada por dor abdominal importante devido a câncer de pâncreas disseminado, sem resposta a tratamento quimioterápico realizado há seis meses. Exame clínico: mau estado geral, desnutrida, gemente, consciente e orientada. PA = 100 x 70 mmHg; FC = 100 bpm. Em reunião com a paciente e familiares, optou-se por cuidados paliativos exclusivos. A conduta a ser adotada é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Dieta voluntária, sem soro de manutenção ou coleta de exames, analgesia com morfina.",
+        "correta": true,
+        "explicacao": "Em cuidados paliativos exclusivos com foco no conforto, evitam-se exames desnecessários e soroterapia excessiva, mantendo dieta voluntária conforme desejo e controle rigoroso de sintomas com analgésicos potentes como a morfina."
+      },
+      {
+        "letra": "B",
+        "texto": "Retirada de soro e dieta, analgesia com fentanila e sedação com midazolam.",
+        "correta": false,
+        "explicacao": "A paciente está consciente e orientada, sem indicação de sedação paliativa imediata."
+      },
+      {
+        "letra": "C",
+        "texto": "Nutrição enteral, corrigir distúrbios hidroeletrolíticos, analgesia com fentanila.",
+        "correta": false,
+        "explicacao": "Condutas invasivas e correções laboratoriais agressivas fogem do escopo de cuidados paliativos exclusivos."
+      },
+      {
+        "letra": "D",
+        "texto": "Nutrição parenteral, correção de distúrbios hidroeletrolíticos, analgesia com morfina.",
+        "correta": false,
+        "explicacao": "Nutrição parenteral é indesejada e desproporcional neste cenário de terminalidade."
+      }
+    ],
+    "id": "q_1796768954084_79"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 87 anos está internado em fase terminal de sua vida devido à DPOC. Apresenta-se com falta de ar e secreção em via aérea superior. Qual das combinações farmacológicas a seguir é a mais indicada para alívio destes sintomas, respectivamente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Meperidina e hioscina.",
+        "correta": false,
+        "explicacao": "Meperidina não é o opioide de escolha."
+      },
+      {
+        "letra": "B",
+        "texto": "Morfina e hioscina.",
+        "correta": true,
+        "explicacao": "Morfina é o opioide padrão para alívio da dispneia, e a hioscina (escopolamina) é o anticolinérgico indicado para reduzir as secreções das vias aéreas superiores (estertores)."
+      },
+      {
+        "letra": "C",
+        "texto": "Morfina e cetoprofeno.",
+        "correta": false,
+        "explicacao": "AINEs não controlam secreções brônquicas."
+      },
+      {
+        "letra": "D",
+        "texto": "Clonazepam e salbutamol.",
+        "correta": false,
+        "explicacao": "Associação inadequada para o quadro."
+      }
+    ],
+    "id": "q_1796768954084_80"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Em relação ao manejo de pacientes em cuidados paliativos, considere as seguintes afirmativas: 1. Hipoxemia não é marcador fidedigno de dispneia em pacientes terminais. 2. Os opioides devem ser evitados para aliviar a dispneia, pois diminuem a frequência respiratória, causando hipercapnia ou hipóxia iatrogênica. 3. Não se deve utilizar hioscina na tentativa de diminuir a secretividade brônquica de pacientes em fim de vida. Assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Somente a afirmativa 1 é verdadeira.",
+        "correta": true,
+        "explicacao": "A afirmativa 1 está correta (a dispneia é uma experiência subjetiva e a saturação de O2 nem sempre correla-se diretamente com a sensação de falta de ar). A afirmativa 2 é falsa (opioides em baixas doses são seguros e padrão para dispneia). A afirmativa 3 é falsa (hioscina é amplamente utilizada e recomendada para secreções)."
+      },
+      {
+        "letra": "B",
+        "texto": "Somente a afirmativa 3 é verdadeira.",
+        "correta": false,
+        "explicacao": "A afirmativa 1 também é verdadeira."
+      },
+      {
+        "letra": "C",
+        "texto": "Somente as afirmativas 1 e 2 são verdadeiras.",
+        "correta": false,
+        "explicacao": "A afirmativa 2 é falsa, pois opioides titulados adequadamente não causam hipóxia iatrogênica catastrófica e são fundamentais para dispneia."
+      },
+      {
+        "letra": "D",
+        "texto": "Somente as afirmativas 2 e 3 são verdadeiras.",
+        "correta": false,
+        "explicacao": "A afirmativa 2 e a afirmativa 3 estão incorretas."
+      },
+      {
+        "letra": "E",
+        "texto": "As afirmativas 1, 2 e 3 são verdadeiras.",
+        "correta": false,
+        "explicacao": "Apenas a 1 é verdadeira."
+      }
+    ],
+    "id": "q_1796768954084_81"
+  }
+]
