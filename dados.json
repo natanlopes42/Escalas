@@ -21,48 +21,6 @@
     ]
   },
   {
-    "id": "cat-cardio",
-    "nome": "Cardiologia",
-    "icone": "❤️",
-    "escalas": [
-      {
-        "id": "esc-chads",
-        "nome": "CHA₂DS₂-VASc",
-        "desc": "Risco de AVC na Fibrilação Atrial",
-        "url": "https://www.mdcalc.com/calc/801/cha2ds2-vasc-score-atrial-fibrillation-stroke-risk",
-        "imagem": ""
-      },
-      {
-        "id": "esc-hasbled",
-        "nome": "HAS-BLED",
-        "desc": "Risco de sangramento em anticoagulação",
-        "url": "https://www.mdcalc.com/calc/807/has-bled-score-major-bleeding-risk",
-        "imagem": ""
-      }
-    ]
-  },
-  {
-    "id": "cat-pneumo",
-    "nome": "Pneumologia",
-    "icone": "🫁",
-    "escalas": [
-      {
-        "id": "esc-curb65",
-        "nome": "CURB-65",
-        "desc": "Gravidade na Pneumonia Adquirida na Comunidade",
-        "url": "https://www.mdcalc.com/calc/324/curb-65-score-pneumonia-severity",
-        "imagem": ""
-      },
-      {
-        "id": "esc-wells-tep",
-        "nome": "Escore de Wells (TEP)",
-        "desc": "Probabilidade clínica de Tromboembolismo Pulmonar",
-        "url": "https://www.mdcalc.com/calc/115/wells-criteria-pulmonary-embolism",
-        "imagem": ""
-      }
-    ]
-  },
-  {
     "id": "cat-1796760810478",
     "nome": "aa",
     "icone": "📋",
