@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escalas Médicas</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --primary: #0f766e;
+      --primary-hover: #115e59;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --danger: #dc2626;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); min-height: 100vh; padding-bottom: 40px; }
+
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 20px 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .header-content {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { font-size: 1.4rem; cursor: pointer; }
+    .header-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .container { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+
+    .search-bar {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 1rem;
+      margin-bottom: 20px;
+      outline: none;
+      background: white;
+    }
+    .search-bar:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15); }
+
+    /* Grade de Quadrados (Categorias) */
+    .grid-categorias {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 16px;
+    }
+    .card-categoria {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 16px;
+      aspect-ratio: 1 / 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+      position: relative;
+    }
+    .card-categoria:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+      border-color: var(--primary);
+    }
+    .card-icon { font-size: 2.5rem; margin-bottom: 12px; }
+    .card-title { font-weight: 700; font-size: 1.05rem; margin-bottom: 6px; }
+    .card-count { font-size: 0.85rem; color: var(--muted); }
+    .btn-del-cat {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 1rem;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+    .btn-del-cat:hover { background: #fee2e2; color: var(--danger); }
+
+    /* Lista de Escalas */
+    .top-bar-interno {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .lista-escalas {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .card-escala {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .escala-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .escala-nome { font-weight: 700; font-size: 1.1rem; }
+    .escala-desc { font-size: 0.88rem; color: var(--muted); margin-top: 4px; }
+    .escala-botoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+
+    /* Botões */
+    .btn {
+      padding: 9px 14px;
+      border-radius: 8px;
+      border: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: opacity 0.15s;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-primary { background: var(--primary); color: white; }
+    .btn-light { background: rgba(255,255,255,0.2); color: white; }
+    .btn-outline { background: white; border: 1px solid var(--border); color: var(--text); }
+    .btn-blue { background: #2563eb; color: white; }
+    .btn-purple { background: #7c3aed; color: white; }
+    .btn-sm { padding: 6px 10px; font-size: 0.82rem; }
+
+    /* Modais */
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.65);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+      z-index: 1000;
+    }
+    .modal-bg.active { display: flex; }
+    .modal {
+      background: white;
+      border-radius: 14px;
+      width: 100%;
+      max-width: 460px;
+      padding: 22px;
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+    .modal h2 { margin-bottom: 16px; font-size: 1.2rem; }
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 5px; }
+    .form-group input, .form-group textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    .modal-footer { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px; }
+
+    /* Visualizador de Imagem */
+    .img-modal-content {
+      max-width: 95vw;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .img-modal-content img {
+      max-width: 100%;
+      max-height: 80vh;
+      border-radius: 10px;
+      background: white;
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <h1 onclick="voltarInicio()">🩺 Escalas Médicas</h1>
+      <div class="header-actions">
+        <button class="btn btn-light" onclick="abrirModalCategoria()">+ Categoria</button>
+        <button class="btn btn-light" onclick="abrirModalBackup()">💾 Backup</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <input type="text" id="busca" class="search-bar" placeholder="🔍 Buscar escala por nome (ex: PPS, KPS, CURB-65)..." oninput="renderizar()">
+
+    <!-- Tela Inicial: Quadrados -->
+    <section id="view-categorias">
+      <div id="grid-categorias" class="grid-categorias"></div>
+    </section>
+
+    <!-- Tela Interna: Escalas da Categoria -->
+    <section id="view-escalas" class="hidden">
+      <div class="top-bar-interno">
+        <div style="display:flex; align-items:center; gap:12px;">
+          <button class="btn btn-outline" onclick="voltarInicio()">← Voltar</button>
+          <h2 id="titulo-categoria"></h2>
+        </div>
+        <button class="btn btn-primary" onclick="abrirModalEscala()">+ Nova Escala</button>
+      </div>
+      <div id="lista-escalas" class="lista-escalas"></div>
+    </section>
+
+    <!-- Resultado da Busca -->
+    <section id="view-busca" class="hidden">
+      <h2 style="margin-bottom: 14px;">Resultados da busca</h2>
+      <div id="lista-busca" class="lista-escalas"></div>
+    </section>
+  </main>
+
+  <!-- Modal Nova Categoria -->
+  <div id="modal-categoria" class="modal-bg">
+    <div class="modal">
+      <h2>Nova Categoria</h2>
+      <div class="form-group">
+        <label>Nome da Categoria</label>
+        <input type="text" id="cat-nome" placeholder="Ex: Cuidados Paliativos">
+      </div>
+      <div class="form-group">
+        <label>Ícone (Emoji)</label>
+        <input type="text" id="cat-icone" placeholder="Ex: 🕊️, ❤️, 🧠, 🫁" value="📋">
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" onclick="fecharModais()">Cancelar</button>
+        <button class="btn btn-primary" onclick="salvarCategoria()">Salvar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Nova/Editar Escala -->
+  <div id="modal-escala" class="modal-bg">
+    <div class="modal">
+      <h2 id="modal-escala-titulo">Nova Escala</h2>
+      <input type="hidden" id="escala-id">
+      <div class="form-group">
+        <label>Nome da Escala *</label>
+        <input type="text" id="escala-nome" placeholder="Ex: PPS (Palliative Performance Scale)">
+      </div>
+      <div class="form-group">
+        <label>Descrição curta (opcional)</label>
+        <input type="text" id="escala-desc" placeholder="Ex: Avaliação funcional em cuidados paliativos">
+      </div>
+      <div class="form-group">
+        <label>Link do Site (opcional)</label>
+        <input type="url" id="escala-url" placeholder="https://www.mdcalc.com/...">
+      </div>
+      <div class="form-group">
+        <label>Imagem da Escala (opcional — envie um arquivo)</label>
+        <input type="file" id="escala-img-file" accept="image/*">
+      </div>
+      <div class="form-group">
+        <label>Ou cole o caminho/link de uma imagem (ex: imagens/pps.jpg)</label>
+        <input type="text" id="escala-img-url" placeholder="imagens/pps.jpg ou https://...">
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" onclick="fecharModais()">Cancelar</button>
+        <button class="btn btn-primary" onclick="salvarEscala()">Salvar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Visualizar Imagem -->
+  <div id="modal-imagem" class="modal-bg" onclick="fecharModais()">
+    <div class="img-modal-content" onclick="event.stopPropagation()">
+      <img id="img-preview" src="" alt="Escala">
+      <button class="btn btn-primary" onclick="fecharModais()">Fechar Imagem</button>
+    </div>
+  </div>
+
+  <!-- Modal Backup -->
+  <div id="modal-backup" class="modal-bg">
+    <div class="modal">
+      <h2>Backup dos Dados</h2>
+      <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 16px;">
+        As escalas adicionadas pelo site ficam salvas neste navegador. Use os botões abaixo para transferir para outro aparelho.
+      </p>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <button class="btn btn-primary" onclick="exportarDados()">⬇️ Baixar Backup (.json)</button>
+        <label class="btn btn-outline" style="justify-content:center;">
+          ⬆️ Restaurar Backup (.json)
+          <input type="file" accept=".json" style="display:none;" onchange="importarDados(event)">
+        </label>
+        <button class="btn btn-outline" style="color:var(--danger);" onclick="resetarDados()">🗑️ Restaurar padrão inicial</button>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" onclick="fecharModais()">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // DADOS INICIAIS (Você pode editar aqui direto no GitHub se quiser fixo)
+    // =========================================================================
+    const dadosPadrao = [
+      {
+        id: "cat-paliativos",
+        nome: "Cuidados Paliativos",
+        icone: "🕊️",
+        escalas: [
+          {
+            id: "esc-pps",
+            nome: "PPS (Palliative Performance Scale)",
+            desc: "Avaliação de funcionalidade e prognóstico",
+            url: "https://www.mdcalc.com/calc/10186/palliative-performance-scale-pps",
+            imagem: ""
+          },
+          {
+            id: "esc-kps",
+            nome: "KPS (Karnofsky Performance Status)",
+            desc: "Escala de desempenho funcional de 0 a 100%",
+            url: "https://www.mdcalc.com/calc/3168/karnofsky-performance-status-scale",
+            imagem: ""
+          }
+        ]
+      },
+      {
+        id: "cat-cardio",
+        nome: "Cardiologia",
+        icone: "❤️",
+        escalas: [
+          {
+            id: "esc-chads",
+            nome: "CHA₂DS₂-VASc",
+            desc: "Risco de AVC na Fibrilação Atrial",
+            url: "https://www.mdcalc.com/calc/801/cha2ds2-vasc-score-atrial-fibrillation-stroke-risk",
+            imagem: ""
+          },
+          {
+            id: "esc-hasbled",
+            nome: "HAS-BLED",
+            desc: "Risco de sangramento em anticoagulação",
+            url: "https://www.mdcalc.com/calc/807/has-bled-score-major-bleeding-risk",
+            imagem: ""
+          }
+        ]
+      },
+      {
+        id: "cat-pneumo",
+        nome: "Pneumologia",
+        icone: "🫁",
+        escalas: [
+          {
+            id: "esc-curb65",
+            nome: "CURB-65",
+            desc: "Gravidade na Pneumonia Adquirida na Comunidade",
+            url: "https://www.mdcalc.com/calc/324/curb-65-score-pneumonia-severity",
+            imagem: ""
+          },
+          {
+            id: "esc-wells-tep",
+            nome: "Escore de Wells (TEP)",
+            desc: "Probabilidade clínica de Tromboembolismo Pulmonar",
+            url: "https://www.mdcalc.com/calc/115/wells-criteria-pulmonary-embolism",
+            imagem: ""
+          }
+        ]
+      },
+      {
+        id: "cat-neuro",
+        nome: "Neurologia / UTI",
+        icone: "🧠",
+        escalas: [
+          {
+            id: "esc-glasgow",
+            nome: "Escala de Coma de Glasgow",
+            desc: "Avaliação do nível de consciência",
+            url: "https://www.mdcalc.com/calc/64/glasgow-coma-scale-score-gcs",
+            imagem: ""
+          },
+          {
+            id: "esc-nihss",
+            nome: "NIHSS",
+            desc: "Gravidade do AVC isquêmico",
+            url: "https://www.mdcalc.com/calc/715/nih-stroke-scale-score-nihss",
+            imagem: ""
+          }
+        ]
+      }
+    ];
+
+    let dados = JSON.parse(localStorage.getItem("escalas_medicas_v1")) || dadosPadrao;
+    let categoriaAtualId = null;
+
+    function salvarNoNavegador() {
+      try {
+        localStorage.setItem("escalas_medicas_v1", JSON.stringify(dados));
+      } catch (e) {
+        alert("Limite de armazenamento do navegador atingido (muitas imagens grandes). Considere hospedar as imagens na pasta 'imagens' do GitHub.");
+      }
+    }
+
+    function renderizar() {
+      const termo = document.getElementById("busca").value.trim().toLowerCase();
+      const viewCat = document.getElementById("view-categorias");
+      const viewEsc = document.getElementById("view-escalas");
+      const viewBusca = document.getElementById("view-busca");
+
+      if (termo) {
+        viewCat.classList.add("hidden");
+        viewEsc.classList.add("hidden");
+        viewBusca.classList.remove("hidden");
+        renderizarBusca(termo);
+        return;
+      }
+
+      viewBusca.classList.add("hidden");
+
+      if (!categoriaAtualId) {
+        viewCat.classList.remove("hidden");
+        viewEsc.classList.add("hidden");
+        renderizarCategorias();
+      } else {
+        viewCat.classList.add("hidden");
+        viewEsc.classList.remove("hidden");
+        renderizarEscalas();
+      }
+    }
+
+    function renderizarCategorias() {
+      const grid = document.getElementById("grid-categorias");
+      grid.innerHTML = "";
+      dados.forEach(cat => {
+        const div = document.createElement("div");
+        div.className = "card-categoria";
+        div.onclick = () => abrirCategoria(cat.id);
+        div.innerHTML = `
+          <button class="btn-del-cat" title="Excluir categoria" onclick="excluirCategoria(event, '${cat.id}')">✕</button>
+          <div class="card-icon">${cat.icone || "📋"}</div>
+          <div class="card-title">${cat.nome}</div>
+          <div class="card-count">${cat.escalas.length} escala(s)</div>
+        `;
+        grid.appendChild(div);
+      });
+    }
+
+    function criarCardEscala(escala, catId) {
+      const div = document.createElement("div");
+      div.className = "card-escala";
+
+      let botoesHtml = "";
+      if (escala.url) {
+        botoesHtml += `<a href="${escala.url}" target="_blank" rel="noopener" class="btn btn-blue btn-sm">🌐 Abrir Site</a>`;
+      }
+      if (escala.imagem) {
+        botoesHtml += `<button class="btn btn-purple btn-sm" onclick="verImagem('${catId}', '${escala.id}')">🖼️ Ver Imagem</button>`;
+      }
+      if (!escala.url && !escala.imagem) {
+        botoesHtml += `<span style="font-size:0.82rem; color:var(--muted);">Sem link ou imagem</span>`;
+      }
+
+      div.innerHTML = `
+        <div>
+          <div class="escala-header">
+            <div class="escala-nome">${escala.nome}</div>
+            <div style="display:flex; gap:4px;">
+              <button class="btn btn-outline btn-sm" onclick="editarEscala('${catId}', '${escala.id}')">✏️</button>
+              <button class="btn btn-outline btn-sm" onclick="excluirEscala('${catId}', '${escala.id}')">🗑️</button>
+            </div>
+          </div>
+          ${escala.desc ? `<div class="escala-desc">${escala.desc}</div>` : ""}
+        </div>
+        <div class="escala-botoes">${botoesHtml}</div>
+      `;
+      return div;
+    }
+
+    function renderizarEscalas() {
+      const cat = dados.find(c => c.id === categoriaAtualId);
+      if (!cat) return voltarInicio();
+
+      document.getElementById("titulo-categoria").textContent = `${cat.icone} ${cat.nome}`;
+      const lista = document.getElementById("lista-escalas");
+      lista.innerHTML = "";
+
+      if (cat.escalas.length === 0) {
+        lista.innerHTML = `<p style="color:var(--muted);">Nenhuma escala adicionada ainda. Clique em "+ Nova Escala".</p>`;
+        return;
+      }
+
+      cat.escalas.forEach(esc => lista.appendChild(criarCardEscala(esc, cat.id)));
+    }
+
+    function renderizarBusca(termo) {
+      const lista = document.getElementById("lista-busca");
+      lista.innerHTML = "";
+      let encontrou = false;
+
+      dados.forEach(cat => {
+        cat.escalas.forEach(esc => {
+          if (esc.nome.toLowerCase().includes(termo) || (esc.desc && esc.desc.toLowerCase().includes(termo))) {
+            encontrou = true;
+            lista.appendChild(criarCardEscala(esc, cat.id));
+          }
+        });
+      });
+
+      if (!encontrou) {
+        lista.innerHTML = `<p style="color:var(--muted);">Nenhuma escala encontrada para "${termo}".</p>`;
+      }
+    }
+
+    function abrirCategoria(id) {
+      categoriaAtualId = id;
+      renderizar();
+    }
+
+    function voltarInicio() {
+      categoriaAtualId = null;
+      document.getElementById("busca").value = "";
+      renderizar();
+    }
+
+    // Modais
+    function fecharModais() {
+      document.querySelectorAll(".modal-bg").forEach(m => m.classList.remove("active"));
+    }
+
+    function abrirModalCategoria() {
+      document.getElementById("cat-nome").value = "";
+      document.getElementById("cat-icone").value = "📋";
+      document.getElementById("modal-categoria").classList.add("active");
+    }
+
+    function salvarCategoria() {
+      const nome = document.getElementById("cat-nome").value.trim();
+      const icone = document.getElementById("cat-icone").value.trim() || "📋";
+      if (!nome) return alert("Digite o nome da categoria.");
+
+      dados.push({ id: "cat-" + Date.now(), nome, icone, escalas: [] });
+      salvarNoNavegador();
+      fecharModais();
+      renderizar();
+    }
+
+    function excluirCategoria(event, id) {
+      event.stopPropagation();
+      if (!confirm("Deseja excluir esta categoria e todas as escalas dentro dela?")) return;
+      dados = dados.filter(c => c.id !== id);
+      salvarNoNavegador();
+      renderizar();
+    }
+
+    function abrirModalEscala() {
+      document.getElementById("modal-escala-titulo").textContent = "Nova Escala";
+      document.getElementById("escala-id").value = "";
+      document.getElementById("escala-nome").value = "";
+      document.getElementById("escala-desc").value = "";
+      document.getElementById("escala-url").value = "";
+      document.getElementById("escala-img-file").value = "";
+      document.getElementById("escala-img-url").value = "";
+      document.getElementById("modal-escala").classList.add("active");
+    }
+
+    function editarEscala(catId, escalaId) {
+      categoriaAtualId = catId;
+      const cat = dados.find(c => c.id === catId);
+      const esc = cat.escalas.find(e => e.id === escalaId);
+
+      document.getElementById("modal-escala-titulo").textContent = "Editar Escala";
+      document.getElementById("escala-id").value = esc.id;
+      document.getElementById("escala-nome").value = esc.nome;
+      document.getElementById("escala-desc").value = esc.desc || "";
+      document.getElementById("escala-url").value = esc.url || "";
+      document.getElementById("escala-img-file").value = "";
+      document.getElementById("escala-img-url").value = esc.imagem && !esc.imagem.startsWith("data:") ? esc.imagem : "";
+      document.getElementById("modal-escala").classList.add("active");
+    }
+
+    function comprimirImagem(file, callback) {
+      const reader = new FileReader();
+      reader.onload = e => {
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement("canvas");
+          const maxW = 1200;
+          let w = img.width, h = img.height;
+          if (w > maxW) { h = Math.round((h * maxW) / w); w = maxW; }
+          canvas.width = w;
+          canvas.height = h;
+          canvas.getContext("2d").drawImage(img, 0, 0, w, h);
+          callback(canvas.toDataURL("image/jpeg", 0.82));
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function salvarEscala() {
+      const id = document.getElementById("escala-id").value;
+      const nome = document.getElementById("escala-nome").value.trim();
+      const desc = document.getElementById("escala-desc").value.trim();
+      const url = document.getElementById("escala-url").value.trim();
+      const imgUrl = document.getElementById("escala-img-url").value.trim();
+      const fileInput = document.getElementById("escala-img-file");
+
+      if (!nome) return alert("Digite o nome da escala.");
+
+      const finalizar = (imagemFinal) => {
+        const cat = dados.find(c => c.id === categoriaAtualId);
+        if (id) {
+          const esc = cat.escalas.find(e => e.id === id);
+          esc.nome = nome;
+          esc.desc = desc;
+          esc.url = url;
+          if (imagemFinal !== null) esc.imagem = imagemFinal;
+        } else {
+          cat.escalas.push({
+            id: "esc-" + Date.now(),
+            nome,
+            desc,
+            url,
+            imagem: imagemFinal || ""
+          });
+        }
+        salvarNoNavegador();
+        fecharModais();
+        renderizar();
+      };
+
+      if (fileInput.files && fileInput.files[0]) {
+        comprimirImagem(fileInput.files[0], base64 => finalizar(base64));
+      } else if (imgUrl) {
+        finalizar(imgUrl);
+      } else {
+        finalizar(id ? null : "");
+      }
+    }
+
+    function excluirEscala(catId, escalaId) {
+      if (!confirm("Deseja excluir esta escala?")) return;
+      const cat = dados.find(c => c.id === catId);
+      cat.escalas = cat.escalas.filter(e => e.id !== escalaId);
+      salvarNoNavegador();
+      renderizar();
+    }
+
+    function verImagem(catId, escalaId) {
+      const cat = dados.find(c => c.id === catId);
+      const esc = cat.escalas.find(e => e.id === escalaId);
+      document.getElementById("img-preview").src = esc.imagem;
+      document.getElementById("modal-imagem").classList.add("active");
+    }
+
+    // Backup
+    function abrirModalBackup() {
+      document.getElementById("modal-backup").classList.add("active");
+    }
+
+    function exportarDados() {
+      const blob = new Blob([JSON.stringify(dados, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "backup-escalas-medicas.json";
+      a.click();
+    }
+
+    function importarDados(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        try {
+          const novo = JSON.parse(e.target.result);
+          if (Array.isArray(novo)) {
+            dados = novo;
+            salvarNoNavegador();
+            fecharModais();
+            voltarInicio();
+            alert("Backup restaurado com sucesso!");
+          }
+        } catch {
+          alert("Arquivo inválido.");
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    function resetarDados() {
+      if (!confirm("Isso vai apagar suas alterações e voltar às escalas iniciais. Continuar?")) return;
+      localStorage.removeItem("escalas_medicas_v1");
+      dados = JSON.parse(JSON.stringify(dadosPadrao));
+      fecharModais();
+      voltarInicio();
+    }
+
+    renderizar();
+  </script>
+</body>
+</html>
