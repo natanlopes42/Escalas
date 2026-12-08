@@ -1,6 +1,334 @@
 [
   {
     "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 25 anos com sarcoma alveolar de partes moles em coxa esquerda há três anos, vem com piora do controle álgico nas últimas semanas. Refere dor de intensidade 8/10 na maior parte do tempo, com irradiação para terço distal de membro. Há uma semana foi aumentada a dose do opioide em 50% com melhora parcial (intensidade 5/10), mas com piora da náusea. Está em uso de dipirona 2 g VO a cada 6 h, morfina 30 mg VO 4/4h e gabapentina 300 mg 3x ao dia. A melhor hipótese diagnóstica e conduta são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hiperalgesia induzida por opioide. Manter doses de morfina e gabapentina e associar segunda droga adjuvante.",
+        "correta": false,
+        "explicacao": "Incorreta. O aumento recente da dose do opioide acompanhado de piora da dor (dor em espiral hiperalgésica) sugere hiperalgesia induzida por opioide ou tolerância, mas a manutenção da morfina em altas doses não resolveria o quadro, sendo preferida a rotação de opioides."
+      },
+      {
+        "letra": "B",
+        "texto": "Hiperalgesia induzida por opioide. Trocar morfina por metadona e manter doses de resgate com morfina.",
+        "correta": true,
+        "explicacao": "Correta. O quadro caracteriza possível tolerância ou hiperalgesia induzida por opioide após aumentos rápidos da dose sem controle adequado. A rotação para a metadona é uma excelente estratégia devido ao seu mecanismo antagonista NMDA, além de ser segura em disfunção renal e útil para dor neuropática."
+      },
+      {
+        "letra": "C",
+        "texto": "Tolerância ao opioide. Reduzir dose de morfina e aumentar dose de gabapetina.",
+        "correta": false,
+        "explicacao": "Incorreta. Reduzir a dose de morfina em um paciente com dor intensa mal controlada (8/10) causaria ainda mais sofrimento, e apenas aumentar a gabapentina não é suficiente para o manejo da falha terapêutica ao opioide."
+      },
+      {
+        "letra": "D",
+        "texto": "Tolerância ao opioide. Trocar morfina por oxicodona e associar segunda droga adjuvante.",
+        "correta": false,
+        "explicacao": "Incorreta. Embora a rotação de opioides seja válida, a oxicodona compartilha resistência cruzada completa semelhante à morfina, sendo a metadona a escolha superior em casos de suspeita de hiperalgesia ou falha por tolerância cruzada."
+      }
+    ],
+    "id": "q_1796769265786_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Observa-se atualmente um cenário de envelhecimento populacional, e a incidência de doenças crônico-degenerativas tem aumentado. Nesse contexto, os cuidados paliativos são necessários para garantir qualidade de vida e dignidade de morte aos pacientes que enfrentam doenças que ameaçam a vida. Com relação a cuidados paliativos, assinale a opção correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O acompanhamento pela equipe de cuidados paliativos deve iniciar-se apenas quando não houver mais possibilidade de tratamento modificador de doença.",
+        "correta": false,
+        "explicacao": "Incorreta. Os cuidados paliativos devem ser iniciados precocemente, integrados ao tratamento modificador da doença, e não apenas quando o tratamento curativo se esgota."
+      },
+      {
+        "letra": "B",
+        "texto": "O PPS (Palliative Performance Escale) é um instrumento utilizado para avaliar funcionalidade e varia de 1 a 10; nessa escala, 1 corresponde a funcionalidade totalmente preservada, ao passo que 10 corresponde a processo ativo de morte.",
+        "correta": false,
+        "explicacao": "Incorreta. O PPS varia de 0% a 100%, em intervalos de 10%, onde 100% significa funcionalidade totalmente preservada e 0% indica o óbito."
+      },
+      {
+        "letra": "C",
+        "texto": "A sedação paliativa pode acontecer em qualquer fase da doença, sendo a meperidina a droga de escolha.",
+        "correta": false,
+        "explicacao": "Incorreta. A meperidina não é utilizada para sedação paliativa (seu metabólito, a normeperidina, é neurotóxico e causa convulsões). Os benzodiazepínicos (como o midazolam) são as drogas de escolha."
+      },
+      {
+        "letra": "D",
+        "texto": "A morfina, um dos principais opioides utilizados em cuidados paliativos, pode ser administrada por via oral, endovenosa, intramuscular, subcutânea, epidural, intranasal e transdérmica.",
+        "correta": true,
+        "explicacao": "Correta. A morfina possui versatilidade de vias de administração, embora a via oral seja a preferencial, podendo ser usada via parenteral (EV, SC, IM), neuroaxial (epidural/intratecal) e outras conforme necessidade clínica."
+      }
+    ],
+    "id": "q_1796769265786_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "A respeito dos Cuidados Paliativos oferecidos a pacientes com câncer, assinale a alternativa INCORRETA:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Cuidar dos sintomas é prioridade porque o maior objetivo dos Cuidados Paliativos é oferecer ao paciente a melhor qualidade de vida possível. Por isso, os cuidados paliativos não devem ser oferecidos ao paciente somente perto da sua morte.",
+        "correta": false,
+        "explicacao": "Correta como afirmação verdadeira sobre cuidados paliativos. O enunciado pede a alternativa INCORRETA."
+      },
+      {
+        "letra": "B",
+        "texto": "A dor é vista de forma abrangente e o conceito de “dor total” nos mostra que é importante cuidar de todas as esferas como a dor física, psíquica, social e espiritual.",
+        "correta": false,
+        "explicacao": "Correta como definição clássica de dor total cunhada por Cicely Saunders. O enunciado pede a INCORRETA."
+      },
+      {
+        "letra": "C",
+        "texto": "A meta da sedação paliativa, quando necessária, é aliviar o sofrimento, sem necessariamente antecipar o momento da morte. Ela deve ser indicada somente nos casos onde o alívio do sofrimento não é possível utilizando-se de outras abordagens.",
+        "correta": false,
+        "explicacao": "Correta. A sedação paliativa visa o controle de sintomas refratários e não tem o objetivo de antecipar a morte. O enunciado pede a INCORRETA."
+      },
+      {
+        "letra": "D",
+        "texto": "A morte deve ser abreviada e por isso se fala em \"ortotanásia”, ou seja, morrer no tempo certo, sem prolongar o sofrimento. Devemos sedar o paciente e não mais oferecer tratamentos para evitar outros sofrimentos.",
+        "correta": true,
+        "explicacao": "Incorreta (e portanto a resposta correta para a questão). Ortotanásia significa 'morte correta ou no tempo certo', ou seja, deixar o processo de morte seguir seu curso natural sem prolongamento artificial (distanásia), mas ela **não** prega abreviar ou apressar intencionalmente a morte (o que configuraria eutanásia)."
+      }
+    ],
+    "id": "q_1796769265786_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 44 anos, em investigação de ascite volumosa e perda ponderal de 15 quilos há 3 meses, com ECOG (Escala de performance) de 4 e o KPS (Kamnofsky) de 10% em avaliação inicial. Tomografia de abdome mostrava grande massa de limites imprecisos envolvendo pâncreas, estômago e infiltrando aorta abdominal. Realizada biópsia da massa por radiointervenção, porém ainda sem resultado. Internada com piora do estado geral, vômitos e distensão abdominal. Exame físico: MEG, descorada 3+/4+, dispneica, FC: 130 bpm, PA: 70 X 50 mmHg. Abdome com ascite volumosa e tensa. Escala de Glasgow = 8. Exames laboratoriais: Hb: 7,4 g%; Ht: 25%; GB: 22.500/mm (10% de bastonetes); creatinina: 3.4 mg/dL, ureia: 188 mg/dL, sódio: 127 mEq/L, potássio: 5,8 mEq/L. Qual é a conduta mais adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Cuidados paliativos exclusivos.",
+        "correta": true,
+        "explicacao": "Correta. A paciente apresenta doença oncológica avançada e refratária, com falência de múltiplos órgãos (renal, hemodinâmica, neurológica com Glasgow 8, sepse provável), KPS de 10% e ECOG 4, configurando terminalidade clara. Intervenções invasivas adicionais são fúteis, indicando transição para cuidados paliativos exclusivos com foco no conforto."
+      },
+      {
+        "letra": "B",
+        "texto": "Intubação orotraqueal.",
+        "correta": false,
+        "explicacao": "Incorreta. A intubação em um contexto de falência de múltiplos órgãos em paciente com neoplasia metastática avançada e prognóstico extremamente reservado configura tratamento fútil."
+      },
+      {
+        "letra": "C",
+        "texto": "Cirurgia de urgência.",
+        "correta": false,
+        "explicacao": "Incorreta. O estado geral extremamente grave, instabilidade hemodinâmica e disfunção renal tornam qualquer ato cirúrgico desproporcional e sem benefício de sobrevida ou qualidade de vida."
+      },
+      {
+        "letra": "D",
+        "texto": "Radioterapia de urgência.",
+        "correta": false,
+        "explicacao": "Incorreta. A radioterapia não tem indicação na reversão do quadro sistêmico grave de falência orgânica e choque desta paciente."
+      }
+    ],
+    "id": "q_1796769265786_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Existem muitas formas de comunicar notícias difíceis aos pacientes, especialmente no ambiente da prática do cuidado paliativo e da oncologia, e um dos protocolos mais usados no mundo é o protocolo SPIKES. Sobre esse protocolo, assinale a alternativa INCORRETA.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A 1ª letra S – “setting up” – significa criar uma situação na qual o paciente irá ouvir a notícia, ainda que o cenário para dar a notícia seja desconfortável.",
+        "correta": true,
+        "explicacao": "Incorreta (sendo a resposta da questão por ser a falsa). A etapa 'Setting up' (Planejamento) exige justamente o oposto: criar um ambiente adequado, privativo, confortável, sem interrupções e que garanta privacidade ao paciente, evitando cenários desconfortáveis."
+      },
+      {
+        "letra": "B",
+        "texto": "A letra P – “perception” – significa fazer uso de perguntas abertas para avaliar o atual conhecimento do paciente sobre seu cenário clínico e o quanto ele já sabe sobre sua doença.",
+        "correta": false,
+        "explicacao": "Correta quanto ao conceito de 'Perception' (Percepção) no SPIKES. O enunciado pede a alternativa INCORRETA."
+      },
+      {
+        "letra": "C",
+        "texto": "A letra K – “knowledge” – significa dar a informação ao paciente com linguagem clara, não técnica e em pequenas parcelas, garantindo a compreensão.",
+        "correta": false,
+        "explicacao": "Correta quanto ao conceito de 'Knowledge' (Conhecimento/Convite). O enunciado pede a INCORRETA."
+      },
+      {
+        "letra": "D",
+        "texto": "A letra E – “emotion” – significa abordar as emoções que surgirem do diagnóstico da pessoa, sejam elas quais forem.",
+        "correta": false,
+        "explicacao": "Correta quanto ao conceito de 'Empathy/Emotion' (Empatia/Expressão de Emoções). O enunciado pede a INCORRETA."
+      },
+      {
+        "letra": "E",
+        "texto": "A 2ª letra S – “summary and strategy” – significa discutir o plano terapêutico necessário e os próximos passos do tratamento da pessoa e resumir as informações que foram passadas.",
+        "correta": false,
+        "explicacao": "Correta quanto ao conceito de 'Strategy and Summary' (Resumo e Estratégia). O enunciado pede a INCORRETA."
+      }
+    ],
+    "id": "q_1796769265786_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Sobre os cuidados de fim de vida, é correto afirmar:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Os dispositivos eletrônicos cardíacos implantáveis (marcapasso ou cardioversor-desfibrilador implantável) não devem ser desligados para não configurar eutanásia.",
+        "correta": false,
+        "explicacao": "Incorreta. O desligamento de dispositivos implantáveis (como cardiodesfibriladores) em pacientes em fim de vida, a pedido do paciente ou representantes legais para evitar choques dolorosos e fúteis, é eticamente aceitável e não constitui eutanásia."
+      },
+      {
+        "letra": "B",
+        "texto": "O melhor momento para conversar sobre a não adoção de ressuscitação cardiopulmonar é quando o paciente se encontra em fase ativa de morte.",
+        "correta": false,
+        "explicacao": "Incorreta. Conversas sobre planejamento de cuidados avançados e diretrizes de reanimação devem ocorrer preferencialmente de forma preventiva, quando o paciente ainda tem plena capacidade decisória, e não na fase ativa de morte."
+      },
+      {
+        "letra": "C",
+        "texto": "A equipe assistencial deve passar informações prognósticas para o paciente e seus familiares, mas de forma compassiva, que os permita falar sobre medos, esperanças e objetivos para os cuidados de fim de vida.",
+        "correta": true,
+        "explicacao": "Correta. A comunicação prognóstica deve ser feita com compaixão, escuta ativa e acolhimento dos sentimentos, respeitando os valores e objetivos do paciente e de sua família."
+      },
+      {
+        "letra": "D",
+        "texto": "A distanásia é o ato intencional de proporcionar a morte a alguém visando ao alívio dos sintomas e é permitida pelo código de ética médica brasileiro.",
+        "correta": false,
+        "explicacao": "Incorreta. A descrição da alternativa refere-se à eutanásia (ou suicídio assistido). Distanásia é a obstinação terapêutica, ou seja, o prolongamento artificial e doloroso do processo de morte."
+      },
+      {
+        "letra": "E",
+        "texto": "O local da morte deve ser escolhido pela equipe médica e o hospital deve ser a preferência na maioria dos casos.",
+        "correta": false,
+        "explicacao": "Incorreta. Sempre que possível e seguro, a preferência do paciente e da família (como o domicílio) deve ser respeitada para o local de cuidados de fim de vida."
+      }
+    ],
+    "id": "q_1796769265786_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, de 91 anos, está internado na enfermaria após queda da própria altura em casa. Esta é sua segunda internação hospitalar em três meses, tendo as anteriores ocorrido por insuficiência cardíaca descompensada complicada por agudização da doença renal crônica. Apresenta antecedentes de insuficiência cardíaca com fração de ejeção reduzida (30%), asma, hipertensão arterial sistêmica, diabetes mellitus tipo 2, insônia, demência leve e doença renal crônica estágio 3. Ao exame físico, observa-se edema 1+ em membros inferiores bilateralmente. Avaliações direcionadas para delirium e depressão não sugerem esses diagnósticos. Os exames laboratoriais, incluindo análise de urina, estão dentro dos limites da normalidade. Radiografias não mostraram fraturas ou outras lesões. A família relata que ele vive sozinho há um ano, desde o falecimento da companheira, apresentando perda progressiva de peso (8kg nos últimos três meses) e força neste período. Antes conseguia andar pela casa com o auxílio de andador, mas atualmente necessita de cadeira de rodas e ajuda para tomar banho e se vestir. Passou a usar fraldas por incontinência urinária, que ele atribui ao uso de diurético e à dificuldade de locomoção até o banheiro. O paciente expressa forte desejo de permanecer em casa e evitar instituições de longa permanência, valorizando sua qualidade de vida como prioridade. Sua filha, que mora a mais de uma hora de distância, manifesta preocupação com a falta de suporte e pergunta sobre as opções de cuidado disponíveis. Qual das seguintes recomendações é mais apropriada para este paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Reabilitação em centro especializado em reabilitação intensiva.",
+        "correta": false,
+        "explicacao": "Incorreta. O paciente é idoso frágil, com múltiplas comorbidades avançadas, declínio funcional progressivo e demência leve, não sendo candidato a reabilitação intensiva com foco curativo ou restituição ad integrum."
+      },
+      {
+        "letra": "B",
+        "texto": "Encaminhamento para hospice com base no prognóstico do paciente.",
+        "correta": false,
+        "explicacao": "Incorreta. Embora o paciente tenha declínio funcional, ele manifesta forte desejo de ficar em casa e o manejo pode ser otimizado no domicílio com suporte adequado."
+      },
+      {
+        "letra": "C",
+        "texto": "Conversar sobre valores e estruturar plano de cuidado.",
+        "correta": true,
+        "explicacao": "Correta. Diante da fragilidade avançada, declínio funcional e desejo claro do paciente de permanecer em casa alinhado com a preocupação da filha, a conduta mais adequada é alinhar expectativas, definir metas de cuidado, envolver suporte domiciliar e estruturar um plano de cuidados individualizado."
+      },
+      {
+        "letra": "D",
+        "texto": "Endoscopia alta e investigação de perda de peso não intencional.",
+        "correta": false,
+        "explicacao": "Incorreta. Exames invasivos de investigação diagnóstica agressiva não são o foco neste momento de fragilidade global avançada, visto que o quadro decorre do declínio multissistêmico e senescência."
+      }
+    ],
+    "id": "q_1796769265786_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Júnia é uma paciente de 23 anos, que lhe traz um resultado de exame em consulta na UBS. O exame em questão é um ultrassom abdominal total, realizado devido a dores no abdome e perda de peso há 03 meses. No laudo, você encontra a seguinte descrição: “presença de lesões compatíveis com hepatocarcinoma”. A paciente ainda não leu o laudo. Diante desse cenário, como deve se portar o médico ao dar essa notícia para a paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A notícia deve ser dada o mais breve possível, com algum espaço para reações emotivas, dada a gravidade do quadro.",
+        "correta": true,
+        "explicacao": "Correta. A comunicação de más notícias requer empatia, franqueza, tempo adequado e abertura para o acolhimento das reações emocionais imediatas do paciente, respeitando seu ritmo, mas sem omitir a gravidade."
+      },
+      {
+        "letra": "B",
+        "texto": "Todas as informações devem ser dadas nesse momento, uma vez que é direito do paciente ter o completo conhecimento do seu quadro, mesmo que este não queira.",
+        "correta": false,
+        "explicacao": "Incorreta. A quantidade de informação deve respeitar o princípio da autonomia e o desejo do paciente (se ele quer ou não saber detalhes naquele momento), além de ser dosada progressivamente (em pequenas doses) para evitar o bloqueio na compreensão."
+      },
+      {
+        "letra": "C",
+        "texto": "Após receber a notícia, a paciente pode demonstrar reações emocionais fortes. Nesse momento, o silêncio do profissional pode ser adequado para dar espaço à paciente.",
+        "correta": false,
+        "explicacao": "Embora o silêncio e a escuta empática sejam fundamentais, a alternativa A engloba de forma mais direta a diretriz completa e prioritária para a abordagem inicial de transmissão da notícia difícil."
+      },
+      {
+        "letra": "D",
+        "texto": "Não faz parte de um momento de notícias difíceis dar um planejamento ao paciente. Isso deve ser realizado em um segundo momento.",
+        "correta": false,
+        "explicacao": "Incorreta. O planejamento e os próximos passos (estratégia) fazem parte essencial dos protocolos de comunicação de más notícias (como o SPIKES), dando segurança ao paciente."
+      },
+      {
+        "letra": "E",
+        "texto": "Não deve haver preocupação com um local confortável para dar a notícia.",
+        "correta": false,
+        "explicacao": "Incorreta. Garantir um local privativo e confortável é o primeiro passo obrigatório (Setting up) na comunicação de más notícias."
+      }
+    ],
+    "id": "q_1796769265786_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 88 anos com 6 anos de escolaridade, que se locomove em cadeira de rodas e com necessidade de auxílio para transferência devido à fratura de fêmur há 2 anos, foi ao cartório assinar a transferência da escritura de imóvel que acabara de vender. O escrivão não quis aceitar, julgando que a mulher era incapaz de tomar decisões sobre seus bens. Há 15 dias, ela foi avaliada por você com os seguintes resultados: avaliação cognitiva - miniexame do estado mental: 30 pontos; teste de fluência verbal de animais em 1 min: 15 animais; teste do desenho do relógio: normal; capacidade funcional: dependente parcial para atividades instrumentais da vida diária. Ela realizou tomografia computadorizada de crânio há 6 meses com laudo de atrofia cerebral difusa. A paciente lhe solicita que faça declaração de competência para efetuar a venda do imóvel. Nesse caso você:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Deve fazer a declaração, pois a paciente, apesar de dependente para a locomoção, tem autonomia para tomar decisões.",
+        "correta": true,
+        "explicacao": "Correta. A paciente apresenta escore máximo no MEEM (30 pontos), testes cognitivos e executivos preservados e capacidade intacta para decisões complexas, apesar de limitações físicas motoras. Ela mantém plena capacidade e autonomia para gerenciar seus bens."
+      },
+      {
+        "letra": "B",
+        "texto": "Não deve fazer a declaração, pois a paciente é dependente e, portanto, não tem autonomia para tomar decisões.",
+        "correta": false,
+        "explicacao": "Incorreta. Dependência física motora (necessidade de cadeira de rodas) não é sinônimo de incapacidade mental ou decisória."
+      },
+      {
+        "letra": "C",
+        "texto": "Deve fazer a declaração, pois idosos, independentemente da função cognitiva, têm direito de gerenciar seus bens.",
+        "correta": false,
+        "explicacao": "Incorreta. A declaração é fundamentada na avaliação específica da capacidade cognitiva e discernimento da paciente, e não em uma regra genérica aplicável a todos os idosos independentemente da cognição."
+      },
+      {
+        "letra": "D",
+        "texto": "Não deve fazer a declaração, pois a paciente tem tomografia computadorizada de crânio com alterações sugestivas de processo demencial.",
+        "correta": false,
+        "explicacao": "Incorreta. Achados de imagem isolados (como atrofia cortical leve ou difusa) sem repercussão clínica ou cognitiva não invalidam a capacidade mental demonstrada em testes formais normais."
+      }
+    ],
+    "id": "q_1796769265786_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 84 anos, com comprometimento cognitivo leve, comparece à consulta acompanhada da filha. Mantém independência para as atividades básicas e instrumentais de vida diária (ABVDs e AIVDs) e capacidade para tomar decisões sobre sua própria saúde. Durante a consulta, manifesta interesse em registrar suas preferências para cuidados futuros, caso venha a perder sua capacidade de decisão. Qual é a conduta mais adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Orientar que a definição dos cuidados futuros deve ser realizada exclusivamente pelo representante legal após a perda da capacidade decisória.",
+        "correta": false,
+        "explicacao": "Incorreta. A vontade primária e soberana é a do próprio paciente expressa em vida através das diretivas antecipadas, e não de decisões unilaterais do representante legal."
+      },
+      {
+        "letra": "B",
+        "texto": "Orientar que as diretivas antecipadas de vontade devem ser elaboradas apenas quando houver diagnóstico de doença grave, avançada ou terminal.",
+        "correta": false,
+        "explicacao": "Incorreta. As diretivas antecipadas podem ser elaboradas por qualquer pessoa maior de idade e capaz, independentemente de possuir ou não uma doença grave no momento."
+      },
+      {
+        "letra": "C",
+        "texto": "Orientar que as diretivas antecipadas de vontade somente possuem validade quando registradas em cartório ou com firma reconhecida.",
+        "correta": false,
+        "explicacao": "Incorreta. O Conselho Federal de Medicina (CFM) não exige registro em cartório para a validade das diretivas antecipadas, podendo ser formalizadas por escrito no próprio prontuário médico ou documento assinado."
+      },
+      {
+        "letra": "D",
+        "texto": "Orientar que a paciente pode elaborar diretivas antecipadas de vontade enquanto mantém capacidade para decidir de forma livre e esclarecida.",
+        "correta": true,
+        "explicacao": "Correta. Estando a paciente com capacidade decisória preservada, ela tem pleno direito de registrar suas Diretivas Antecipadas de Vontade para orientar a equipe médica e familiares em cenários futuros de incapacidade."
+      }
+    ],
+    "id": "q_1796769265786_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
     "enunciado": "Mulher de 59 anos tem o histórico de diabete melito tipo 1 há cerca de 40 anos, complicado por doença renal de estadio final em programa de hemodiálise três vezes por semana há 12 anos. Ela está internada para tratamento de várias feridas extremamente dolorosas nas extremidades inferiores, consistentes com calcifilaxia. O tratamento com analgésicos simples não foi eficaz. Como a dor é muito intensa, optou-se por prescrever um medicamento mais forte. Nessa paciente, a escolha é:",
     "alternativas": [
       {
