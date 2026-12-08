@@ -7,6 +7,328 @@
         "letra": "A",
         "texto": "hidromorfona.",
         "correta": true,
+        "explicacao": "A hidromorfona e a metadona são os opioides de escolha em pacientes com insuficiência renal avançada ou em diálise, pois seus metabólitos não se acumulam de forma tóxica como ocorre com a morfina."
+      },
+      {
+        "letra": "B",
+        "texto": "meperidina.",
+        "correta": false,
+        "explicacao": "A meperidina gera um metabólito tóxico (normeperidina) que causa excitação do sistema nervoso central e convulsões, sendo contraindicada no uso prolongado e na insuficiência renal."
+      },
+      {
+        "letra": "C",
+        "texto": "morfina.",
+        "correta": false,
+        "explicacao": "A morfina possui metabólitos ativos (morfina-6-glicuronídeo) que dependem da excreção renal e se acumulam na insuficiência renal grave, causando toxicidade e sedação excessiva."
+      },
+      {
+        "letra": "D",
+        "texto": "tramadol.",
+        "correta": false,
+        "explicacao": "O tramadol é um opioide fraco que depende da depuração renal e hepática, além de ter seu perfil de segurança reduzido em pacientes com disfunção renal avançada e risco de crises convulsivas."
+      }
+    ],
+    "id": "q_1796769227046_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um Médico atende, no Pronto-Socorro, uma mulher de 27 anos, casada, com sangramento vaginal de quantidade moderada. Durante a consulta esta revela que praticou um aborto, usando misoprostol comprado pela internet. Qual deve ser a atitude do médico? Assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Comunicar o fato à autoridade policial por tratar-se de crime contra a vida",
+        "correta": false,
+        "explicacao": "O médico é obrigado a manter o sigilo profissional. A revelação de segredo sem justa causa é crime e viola a ética médica, não cabendo denúncia à polícia de atos praticados pela própria paciente."
+      },
+      {
+        "letra": "B",
+        "texto": "Fazer um Boletim de Ocorrência na Delegacia mais próxima, sem revelar o nome da paciente",
+        "correta": false,
+        "explicacao": "A realização de Boletim de Ocorrência viola o sigilo profissional e a relação de confiança entre médico e paciente, sendo vedada pelo Código de Ética Médica."
+      },
+      {
+        "letra": "C",
+        "texto": "Não comunicar o fato à autoridade policial ou judicial.",
+        "correta": true,
+        "explicacao": "O sigilo profissional é inviolável. O médico não deve relatar o aborto induzido à polícia, pois o atendimento médico visa o cuidado à saúde da paciente, resguardado pelo segredo médico."
+      },
+      {
+        "letra": "D",
+        "texto": "Comunicar ao Diretor Clínico do hospital, a quem cabe fazer este tipo de denúncia.",
+        "correta": false,
+        "explicacao": "A direção clínica do hospital não possui prerrogativa nem dever legal de denunciar a paciente, devendo igualmente respeitar o sigilo médico e a confidencialidade do atendimento."
+      }
+    ],
+    "id": "q_1796769227046_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 73a, é admitida em Unidade de Emergência por tosse produtiva, febre e piora progressiva da dispneia há quatro dias. Nas últimas horas, evoluiu com confusão mental e oligúria. Antecedentes pessoais: insuficiência cardíaca com fração de ejeção reduzida (FEVE=30%), doença pulmonar obstrutiva crônica e doença renal crônica estágio 4. Medicações em uso: bisoprolol, sacubitril/valsartana, furosemida e tiotrópio inalatório. Exame físico: Glasgow=8, extremidades frias, tempo de enchimento capilar=5s; PA=82/48mmHg, FC=118bpm, FR=32irpm, temperatura axilar=38,7°C, SpO2=89% sob O2 15L/min em máscara com reservatório. Exames laboratoriais: lactato=7.6mmol/L, creatinina=2,5mg/dL, potássio=5,8mEq/L, pH=7,12, HCO3-=12mEq/L. Apesar das medidas de suporte e do tratamento instituído, evoluiu com parada cardiorrespiratória em assistolia. São realizadas manobras de ressuscitação cardiopulmonar de alta qualidade por 30 minutos, sem retorno da circulação espontânea, após exclusão e tratamento das causas potencialmente reversíveis. A equipe médica considera encerradas as possibilidades de reversão da parada, porém os familiares solicitam que as manobras sejam mantidas até “voltar”. A MANUTENÇÃO DA RESSUSCITAÇÃO CARDIOPULMONAR, NESSA SITUAÇÃO, CARACTERIZA:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Tratamento fútil em senso estrito.",
+        "correta": true,
+        "explicacao": "A realização de manobras de reanimação em assistolia prolongada sem reversão após tratamento adequado e exclusão de causas reversíveis configura tratamento fútil em senso estrito (impossibilidade absoluta de atingir o objetivo biológico)."
+      },
+      {
+        "letra": "B",
+        "texto": "Tratamento potencialmente inapropriado.",
+        "correta": false,
+        "explicacao": "Tratamentos potencialmente inapropriados são aqueles em que há dúvida sobre o benefício ou margem muito estreita, o que difere da futilidade estrita em PCR prolongada sem retorno da circulação."
+      },
+      {
+        "letra": "C",
+        "texto": "Tratamento proporcional e eticamente adequado.",
+        "correta": false,
+        "explicacao": "Manter manobras fúteis por exigência familiar, quando tecnicamente inviáveis e sem qualquer chance de sobrevida, viola os princípios de proporcionalidade terapêutica."
+      },
+      {
+        "letra": "D",
+        "texto": "Ortotanásia se interromper a ressuscitação após 35 minutos.",
+        "correta": false,
+        "explicacao": "A interrupção de manobras de reanimação fúteis é conduta técnica correta e não caracteriza eutanásia ou ortotanásia no sentido restrito de interrupção de suporte vital avançado já estabelecido."
+      }
+    ],
+    "id": "q_1796769227046_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 55a, apresenta dor abdominal de difícil controle. Antecedentes pessoais: câncer avançado de pâncreas. Medicamentos em uso: morfina 10mg por via oral a cada quatro horas com alívio satisfatório. O paciente não consegue engolir os comprimidos inteiros e, em vez disso, opta por esmagá-los. A MELHOR OPÇÃO PARA FAZER A TRANSIÇÃO DE SEU MEDICAMENTO PARA UMA FORMULAÇÃO DE AÇÃO PROLONGADA É:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Metadona oral de 30mg a cada 12h.",
+        "correta": false,
+        "explicacao": "A conversão para metadona requer cálculos complexos e titulação cuidadosa devido à sua meia-vida longa e imprevisível, não sendo a primeira escolha simples para transição direta de morfina de curta ação."
+      },
+      {
+        "letra": "B",
+        "texto": "Oxicodona oral de liberação prolongada 10mg a cada 12 horas.",
+        "correta": false,
+        "explicacao": "A dose diária atual de morfina é de 60mg (10mg de 4/4h). A conversão equivalente para oxicodona de liberação prolongada seria de aproximadamente 30mg ao dia (15mg de 12/12h). A dose de 10mg de 12/12h seria subdosada."
+      },
+      {
+        "letra": "C",
+        "texto": "Fentanil transdérmico 75mcg/h a cada 72 horas.",
+        "correta": false,
+        "explicacao": "Uma dose de 75mcg/h de fentanil transdérmico equivale a doses diárias extremamente altas de morfina oral (superiores a 180-200mg/dia), o que causaria intoxicação grave em um paciente usando apenas 60mg/dia."
+      },
+      {
+        "letra": "D",
+        "texto": "Fentanil transdérmico 25mcg/h a cada 72 horas.",
+        "correta": true,
+        "explicacao": "A dose total de morfina oral é de 60mg/dia. O adesivo de fentanil transdérmico de 25 mcg/h é equivalente a aproximadamente 60-90mg de morfina oral por dia, sendo a opção mais adequada para a conversão."
+      }
+    ],
+    "id": "q_1796769227046_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 72a, foi admitido por dor intensa e difusa em dorso, sendo previamente bem controlado com oxicodona oral, paracetamol e codeína a cada 6h. Nas últimas 24 horas fez uso de seis comprimidos de codeína, sem alívio adequado. Antecedentes pessoais: câncer de pulmão metastático para o cérebro e coluna, diabetes melito, hipertensão arterial e doença renal crônica. Laboratório: creatinina=3,4mg/dL (a creatinina anterior era 1,4 mg/dL). A CONDUTA É:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Meperidina ou codeína.",
+        "correta": false,
+        "explicacao": "A codeína e a meperidina são contraindicadas na insuficiência renal aguda/crônica avançada devido ao acúmulo de metabólitos tóxicos."
+      },
+      {
+        "letra": "B",
+        "texto": "Tramadol ou morfina.",
+        "correta": false,
+        "explicacao": "O tramadol e a morfina também geram metabólitos que se acumulam na insuficiência renal (creatinina de 3,4 mg/dL), aumentando o risco de toxicidade e sedação."
+      },
+      {
+        "letra": "C",
+        "texto": "Codeína ou oxicodona.",
+        "correta": false,
+        "explicacao": "Embora a oxicodona seja uma opção melhor que a codeína, a presença de codeína nesta alternativa a torna incorreta para o cenário de insuficiência renal."
+      },
+      {
+        "letra": "D",
+        "texto": "Fentanil ou metadona.",
+        "correta": true,
+        "explicacao": "Fentanil e metadona são os opioides mais seguros em pacientes com insuficiência renal avançada, pois seus metabólitos não se acumulam de forma nefrotóxica ou neurotóxica ativa."
+      }
+    ],
+    "id": "q_1796769227046_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um paciente do sexo masculino, de 78 anos de idade, portador de câncer de pulmão com metástases nos ossos e nos gânglios do mediastino, tratado com radioterapia e quimioterapia, passa a maior parte do tempo sentado, incapaz de trabalhar, com necessidade de ajuda para os cuidados rotineiros e com boa cognição, procura o serviço de emergência por conta de febre elevada e mal-estar geral. Qual é a ferramenta apropriada para avaliar esse paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "CURB.",
+        "correta": false,
+        "explicacao": "O escore CURB-65 é utilizado para estratificação de gravidade em pacientes com pneumonia adquirida na comunidade, e não para avaliação funcional global oncológica."
+      },
+      {
+        "letra": "B",
+        "texto": "Classificação de Killip.",
+        "correta": false,
+        "explicacao": "A classificação de Killip é empregada para estratificar a insuficiência cardíaca após infarto agudo do miocárdio."
+      },
+      {
+        "letra": "C",
+        "texto": "qSOFA.",
+        "correta": false,
+        "explicacao": "O qSOFA é um critério de triagem rápida para identificar pacientes com suspeita de sepse com maior risco de mau desfecho, mas não avalia o status funcional crônico."
+      },
+      {
+        "letra": "D",
+        "texto": "PPS.",
+        "correta": true,
+        "explicacao": "A Palliative Performance Scale (PPS) é a ferramenta padrão em cuidados paliativos para avaliar a funcionalidade, deambulação, nível de atividade, ingesta e autocuidado de pacientes."
+      }
+    ],
+    "id": "q_1796769227046_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um médico intensivista encontra-se de plantão em UTI de um hospital. Ele checa que há 4 pedidos de transferências de pacientes internados na emergência para a sua unidade. Porém, há somente um leito de UTI disponível. Qual dos 4 pacientes deve ser priorizado e ter seu pedido de internação na UTI aceito?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Mulher de 66 anos intubada e com hipotensão em uso de noradrenalina IV contínua com diagnóstico de pielonefrite. Antecedentes: tabagismo e diabetes, bom status funcional previamente ao quadro.",
+        "correta": true,
+        "explicacao": "A paciente apresenta choque séptico necessitando de suporte vasoativo (falência orgânica aguda) com bom prognóstico funcional prévio, caracterizando alta prioridade (Prioridade 1) para internação em UTI."
+      },
+      {
+        "letra": "B",
+        "texto": "Homem de 54 anos com AVC isquêmico com melhora neurológica após trombólise no setor de emergência e em monitorização. Antecedentes; Hipertensão e diabetes com boa aderência ao tratamento.",
+        "correta": false,
+        "explicacao": "Paciente estável após trombólise com melhora neurológica pode ser manejado em unidade de menor complexidade ou unidade vascular/step-down."
+      },
+      {
+        "letra": "C",
+        "texto": "Homem de 19 anos com síndrome convulsiva e pneumonia. Antecedentes: sequelas neurológicas por traumatismo crânio encefálico há 10 anos. Traqueostomizado e em uso de suporte ventilatório domiciliar há 4 anos.",
+        "correta": false,
+        "explicacao": "Trata-se de paciente com incapacidade crônica e dependência ventilatória prévia, cujas condições basais desfavoráveis limitam o benefício de intervenções intensivas agudas quando comparados a casos reversíveis agudos."
+      },
+      {
+        "letra": "D",
+        "texto": "Homem de 75 anos intubado por insuficiência respiratória aguda e SARA por pneumonia viral (COVID-19). Antecedentes: Ex-fumante, hipertenso e Insuficiência renal crônica em terapia dialítica. Bom status funcional não dependente de terceiros para atividades de vida diária.",
+        "correta": false,
+        "explicacao": "Embora tenha bom status funcional prévio, a presença de comorbidades graves associadas (IRC dialítica e SARA grave por COVID-19 em idoso) confere pior prognóstico em relação ao caso A, que apresenta instabilidade aguda reversível isolada."
+      }
+    ],
+    "id": "q_1796769227046_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "No contexto da terminalidade, considera-se como medida adequada, em relação a cuidados paliativos, o(a)",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "uso de opioides, como, por exemplo, codeína e tramadol, para sintomas respiratórios.",
+        "correta": false,
+        "explicacao": "O opioide de escolha para dispneia refratária e sintomas respiratórios em cuidados paliativos é a morfina em baixas doses, e não codeína ou tramadol."
+      },
+      {
+        "letra": "B",
+        "texto": "prescrição de antieméticos e neurolépticos para controle de vômitos.",
+        "correta": true,
+        "explicacao": "O controle de náuseas e vômitos com antieméticos e neurolépticos (como haloperidol) é uma medida fundamental de suporte e manejo sintomático adequado em cuidados paliativos."
+      },
+      {
+        "letra": "C",
+        "texto": "prescrição de \"soro de manutenção\" ou glicosado para pacientes com impossibilidade de alimentação via oral.",
+        "correta": false,
+        "explicacao": "A hidratação artificial excessiva na fase terminal pode aumentar secreções, edema e desconforto, não sendo rotineiramente indicada se o paciente estiver em conforto sem ingesta oral."
+      },
+      {
+        "letra": "D",
+        "texto": "colocação de acesso venoso central, caso haja falência de acesso periférico, para que possa ser utilizada a sedação paliativa.",
+        "correta": false,
+        "explicacao": "Para sedação paliativa e conforto na terminalidade, a via subcutânea (hipodermóclise) é preferível, menos invasiva e evita a necessidade de acessos venosos centrais."
+      },
+      {
+        "letra": "E",
+        "texto": "colocação de cateter ou máscara de oxigênio em pacientes com risco de insuficiência respiratória, mesmo que apresentem saturação adequada.",
+        "correta": false,
+        "explicacao": "O uso de oxigênio suplementar sem hipoxemia ou dispneia não traz benefício clínico e pode causar desconforto mucosal desnecessário."
+      }
+    ],
+    "id": "q_1796769227046_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Endoscopia digestiva alta é um dos exames mais solicitados na clínica médica. Antes da realização desse exame, é necessário que o paciente assine um termo de consentimento esclarecido. Sobre o ato do consentimento esclarecido, é correto afirmar que a discussão sobre esse tipo de termo",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "costuma piorar a relação médico-paciente.",
+        "correta": false,
+        "explicacao": "O consentimento esclarecido fortalece a transparência e a relação de confiança entre médico e paciente, em vez de prejudicá-la."
+      },
+      {
+        "letra": "B",
+        "texto": "pode gerar insegurança no paciente.",
+        "correta": false,
+        "explicacao": "O objetivo do consentimento é informar adequadamente, reduzindo a ansiedade e esclarecendo dúvidas sobre o procedimento."
+      },
+      {
+        "letra": "C",
+        "texto": "melhora a comunicação e reduz litígio.",
+        "correta": true,
+        "explicacao": "Uma discussão clara e transparente durante o processo de obtenção do consentimento esclarecido melhora a comunicação, alinha expectativas e reduz consideravelmente riscos de litígios médico-legais."
+      },
+      {
+        "letra": "D",
+        "texto": "pode gerar redução da autonomia do paciente.",
+        "correta": false,
+        "explicacao": "Pelo contrário, o consentimento esclarecido é o principal instrumento para garantir e exercer a autonomia do paciente."
+      },
+      {
+        "letra": "E",
+        "texto": "pode gerar recusa do procedimento.",
+        "correta": false,
+        "explicacao": "A recusa pode ocorrer caso o paciente exerça sua autonomia, mas o propósito principal é a informação e o consentimento livre."
+      }
+    ],
+    "id": "q_1796769227046_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 25 anos com sarcoma alveolar de partes moles em coxa esquerda há três anos, vem com piora do controle álgico nas últimas semanas. Refere dor de intensidade 8/10 na maior parte do tempo, com irradiação para terço distal de membro. Há uma semana foi aumentada a dose do opioide em 50% com melhora parcial (intensidade 5/10), mas com piora da náusea. Está em uso de dipirona 2 g VO a cada 6 h, morfina 30 mg VO 4/4h e gabapentina 300 mg 3x ao dia. A melhor hipótese diagnóstica e conduta são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hiperalgesia induzida por opioide. Manter doses de morfina e gabapentina e associar segunda droga adjuvante.",
+        "correta": false,
+        "explicacao": "O quadro de dor oncológica em progressão com necessidade de aumento recente de opioide e melhora parcial sugere tolerância ou progressão tumoral, e não hiperalgesia pura."
+      },
+      {
+        "letra": "B",
+        "texto": "Hiperalgesia induzida por opioide. Trocar morfina por metadona e manter doses de resgate com morfina.",
+        "correta": false,
+        "explicacao": "A rotação para metadona é útil em casos de dor neuropática refratária ou neurotoxicidade por opioides, mas a indicação primária aqui é progressão/tolerância com necessidade de manejo adequado."
+      },
+      {
+        "letra": "C",
+        "texto": "Tolerância ao opioide. Reduzir dose de morfina e aumentar dose de gabapetina.",
+        "correta": false,
+        "explicacao": "Reduzir a dose de morfina em um paciente com dor descontrolada (5/10 a 8/10) piorará o controle álgico."
+      },
+      {
+        "letra": "D",
+        "texto": "Tolerância ao opioide. Trocar morfina por oxicodona e associar segunda droga adjuvante.",
+        "correta": true,
+        "explicacao": "A perda de eficácia analgésica após aumento de dose sugere tolerância ao opioide ou dor neuropática em progressão, sendo indicada a rotação de opioide (ex: oxicodona) e otimização de adjuvantes."
+      }
+    ],
+    "id": "q_1796769227046_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 59 anos tem o histórico de diabete melito tipo 1 há cerca de 40 anos, complicado por doença renal de estadio final em programa de hemodiálise três vezes por semana há 12 anos. Ela está internada para tratamento de várias feridas extremamente dolorosas nas extremidades inferiores, consistentes com calcifilaxia. O tratamento com analgésicos simples não foi eficaz. Como a dor é muito intensa, optou-se por prescrever um medicamento mais forte. Nessa paciente, a escolha é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "hidromorfona.",
+        "correta": true,
         "explicacao": "A hidromorfona ou a metadona e o fentanil são opioides preferidos em pacientes com insuficiência renal avançada, pois não possuem metabólitos ativos renais problemáticos como a morfina (morfina-6-glicuronídeo)."
       },
       {
