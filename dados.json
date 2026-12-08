@@ -1,0 +1,86 @@
+[
+  {
+    "id": "cat-paliativos",
+    "nome": "Cuidados Paliativos",
+    "icone": "🕊️",
+    "escalas": [
+      {
+        "id": "esc-pps",
+        "nome": "PPS (Palliative Performance Scale)",
+        "desc": "Avaliação de funcionalidade e prognóstico",
+        "url": "https://www.mdcalc.com/calc/10186/palliative-performance-scale-pps",
+        "imagem": ""
+      },
+      {
+        "id": "esc-kps",
+        "nome": "KPS (Karnofsky Performance Status)",
+        "desc": "Escala de desempenho funcional de 0 a 100%",
+        "url": "https://www.mdcalc.com/calc/3168/karnofsky-performance-status-scale",
+        "imagem": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-cardio",
+    "nome": "Cardiologia",
+    "icone": "❤️",
+    "escalas": [
+      {
+        "id": "esc-chads",
+        "nome": "CHA₂DS₂-VASc",
+        "desc": "Risco de AVC na Fibrilação Atrial",
+        "url": "https://www.mdcalc.com/calc/801/cha2ds2-vasc-score-atrial-fibrillation-stroke-risk",
+        "imagem": ""
+      },
+      {
+        "id": "esc-hasbled",
+        "nome": "HAS-BLED",
+        "desc": "Risco de sangramento em anticoagulação",
+        "url": "https://www.mdcalc.com/calc/807/has-bled-score-major-bleeding-risk",
+        "imagem": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-pneumo",
+    "nome": "Pneumologia",
+    "icone": "🫁",
+    "escalas": [
+      {
+        "id": "esc-curb65",
+        "nome": "CURB-65",
+        "desc": "Gravidade na Pneumonia Adquirida na Comunidade",
+        "url": "https://www.mdcalc.com/calc/324/curb-65-score-pneumonia-severity",
+        "imagem": ""
+      },
+      {
+        "id": "esc-wells-tep",
+        "nome": "Escore de Wells (TEP)",
+        "desc": "Probabilidade clínica de Tromboembolismo Pulmonar",
+        "url": "https://www.mdcalc.com/calc/115/wells-criteria-pulmonary-embolism",
+        "imagem": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-neuro",
+    "nome": "Neurologia / UTI",
+    "icone": "🧠",
+    "escalas": [
+      {
+        "id": "esc-glasgow",
+        "nome": "Escala de Coma de Glasgow",
+        "desc": "Avaliação do nível de consciência",
+        "url": "https://www.mdcalc.com/calc/64/glasgow-coma-scale-score-gcs",
+        "imagem": ""
+      },
+      {
+        "id": "esc-nihss",
+        "nome": "NIHSS",
+        "desc": "Gravidade do AVC isquêmico",
+        "url": "https://www.mdcalc.com/calc/715/nih-stroke-scale-score-nihss",
+        "imagem": ""
+      }
+    ]
+  }
+]
