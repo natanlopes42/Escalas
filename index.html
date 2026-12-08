@@ -480,7 +480,7 @@
           setStatus(token ? "☁️ Pronto p/ salvar" : "⚙️ Configure a Nuvem");
         } else {
           // Fallback para o arquivo estático se bater limite da API
-          const fallback = await fetch(`./dados.json?t=${Date.now()}`);
+const fallback = await fetch(`https://raw.githubusercontent.com/${owner}/${repo}/main/dados.json?t=${Date.now()}`, { cache: "no-store" });
           if (fallback.ok) {
             dados = await fallback.json();
             setStatus("☁️ Sincronizado");
