@@ -63,27 +63,6 @@
     ]
   },
   {
-    "id": "cat-neuro",
-    "nome": "Neurologia / UTI",
-    "icone": "🧠",
-    "escalas": [
-      {
-        "id": "esc-glasgow",
-        "nome": "Escala de Coma de Glasgow",
-        "desc": "Avaliação do nível de consciência",
-        "url": "https://www.mdcalc.com/calc/64/glasgow-coma-scale-score-gcs",
-        "imagem": ""
-      },
-      {
-        "id": "esc-nihss",
-        "nome": "NIHSS",
-        "desc": "Gravidade do AVC isquêmico",
-        "url": "https://www.mdcalc.com/calc/715/nih-stroke-scale-score-nihss",
-        "imagem": ""
-      }
-    ]
-  },
-  {
     "id": "cat-1796760810478",
     "nome": "aa",
     "icone": "📋",
