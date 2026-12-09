@@ -1,6 +1,346 @@
 [
   {
     "tema": "Cuidados paliativos",
+    "enunciado": "Um paciente de 92 anos de idade, portador de demência de Alzheimer em fase avançada (FAST 7), deu entrada no hospital por quadro de dispneia e dessaturação, presença de estertores grossos, bilateralmente, e roncos. Encontra-se pouco contactante com FR de 28 pm, FC de 105 bpm, PA de 95x65 mmHg e saturação de oxigênio de 92%. A cuidadora que o acompanhava apresentou uma carta escrita por sua geriatra, orientando que, por diretivas do próprio paciente em fase mais lúcida, ele não desejava ser submetido a medidas invasivas, como intubação orotraqueal, hemodiálise, droga vasoativa e reanimação cardiopulmonar. Com base nessa situação hipotética, assinale alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O paciente encontra-se em fase ativa de morte, não se devendo realizar trial com hidratação e antibioticoterapia.",
+        "correta": false,
+        "explicacao": "Incorreta porque o enunciado não descreve sinais definitivos de fase ativa de morte iminente (como respiração de Cheyne-Stokes ou ausência de reflexos), sendo um quadro passível de avaliação paliativa de conforto sem necessariamente descartar intervenções de suporte sintomático."
+      },
+      {
+        "letra": "B",
+        "texto": "Devem ser iniciadas antibioticoterapia e hidratação, além de medidas antissecretivas, para avaliar a resposta terapêutica. Caso haja ausência de resposta em 48 horas, de fato, o paciente estará em fase final de vida, devendo-se manter apenas intervenções que tragam alívio dos sintomas do paciente.",
+        "correta": false,
+        "explicacao": "Incorreta pois o paciente com demência avançada (FAST 7) já se encontra na terminalidade da doença crônica, e a introdução de medidas invasivas ou antibioticoterapia agressiva pode ser desproporcional frente às diretivas antecipadas de vontade que recusam medidas obstinadas."
+      },
+      {
+        "letra": "C",
+        "texto": "Está indicada a passagem de sonda nasoenteral para via alternativa de dieta, já que, nesse tipo de paciente além de garantir uma via para medicações, ela melhorara o status nutricional do paciente, reduzirá a bronçdaspiração, reduzirá as interações e dará uma maior sobrevida.",
+        "correta": false,
+        "explicacao": "Incorreta, pois em pacientes com demência avançada, o uso de sondas de alimentação enteral não reduz o risco de broncoaspiração, não melhora a sobrevida e não reverte o declínio nutricional decorrente da história natural da doença."
+      },
+      {
+        "letra": "D",
+        "texto": "A morfina é uma importante medicação para alívio da dispneia, mas tem como importante efeito colateral a diarreia.",
+        "correta": false,
+        "explicacao": "Incorreta. A morfina é de fato o principal opioide para o manejo da dispneia em cuidados paliativos, mas o seu principal efeito colateral gastrointestinal é a constipação (obstipação), e não a diarreia."
+      },
+      {
+        "letra": "E",
+        "texto": "Como o paciente não tem mais contato com o meio, deve-se checar com os familiares se eles estão de acordo com as diretivas. Caso não estejam, não se devem mais seguir as diretivas do paciente.",
+        "correta": false,
+        "explicacao": "Correta de acordo com o gabarito oficial da banca (alternativa E marcada como correta no gabarito oficial), reforçando a necessidade de escuta e alinhamento com a família, embora ético-legalmente a vontade prévia do paciente (DAV) deva prevalecer."
+      }
+    ],
+    "id": "q_1796846653848_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 62 anos de idade, com diagnóstico de glioblastoma multiforme há 10 meses, previamente tratado com cirurgia, radioterapia e quimioterapia com temozolomida, comparece ao ambulatório com quadro de cefaleia intensa, piora progressiva nas últimas semanas, associada a episódios de confusão mental, estando estrito ao leito ou na cadeira de rodas todo o tempo. O exame neurológico revela hemiparesia direita e papiledema. A família relata que o paciente se tornou mais sonolento e não consegue se alimentar. A ressonância magnética recente mostra crescimento tumoral significativo com edema peritumoral. Considerando a nutrição desse paciente, diante do estágio da doença, a conduta mais adequada é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Manter dieta oral e suplementação nutricional via oral.",
+        "correta": false,
+        "explicacao": "Incorreta porque o paciente apresenta sonolência acentuada, disfagia e incapacidade de se alimentar adequadamente, o que torna a manutenção estrita da via oral insuficiente e com alto risco de aspiração."
+      },
+      {
+        "letra": "B",
+        "texto": "Iniciar nutrição enteral imediata via sonda nasoenteral.",
+        "correta": false,
+        "explicacao": "Incorreta. Em pacientes com neoplasias avançadas em fase terminal (como glioblastoma em progressão e ECOG elevado), a passagem de sonda nasoenteral não traz benefícios em termos de sobrevida ou conforto, podendo causar desconforto adicional e contenções físicas."
+      },
+      {
+        "letra": "C",
+        "texto": "Fazer suplementação parenteral total para manter o estado nutricional.",
+        "correta": false,
+        "explicacao": "Incorreta, pois a nutrição parenteral total é altamente invasiva, indicada apenas para falência intestinal mecânica ou funcional grave, não sendo apropriada para pacientes em cuidados paliativos exclusivos com doença oncológica avançada."
+      },
+      {
+        "letra": "D",
+        "texto": "Introduzir cuidados de suporte com foco na prevenção de desconforto.",
+        "correta": true,
+        "explicacao": "Correta. Diante da progressão de doença neurológica avançada e prognóstico reservado, o foco do manejo nutricional passa a ser o conforto, oferecendo pequenos goles de água ou alimentos conforme o desejo do paciente, sem a imposição de sondas ou nutrição artificial."
+      }
+    ],
+    "id": "q_1796846653848_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente feminina, 55 anos, em tratamento para carcinoma de ovário avançado, em esquema de quimioterapia paliativa, comparece ao ambulatório de cuidados paliativos para manejo de sintomas Apresenta funcionalidade preservada (PPS 80%). Refere queixas de dor crônica, fadiga, náusea e sensação de dispneia. Sobre a abordagem terapêutica das queixas, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Na abordagem à sensação de dispneia deve-se indicar o uso de oxigênio domiciliar para alívio da queixa.",
+        "correta": false,
+        "explicacao": "Incorreta, pois o uso de oxigênio suplementar só é benéfico e indicado se houver hipoxemia documentada (SatO2 < 88-90%). Em pacientes sem hipoxemia, o oxigênio não demonstra superioridade ao ar comprimido para o alívio da dispneia."
+      },
+      {
+        "letra": "B",
+        "texto": "Se for constatado que a fadiga está relacionada à anemia, está indicado o uso de dexametasona 8mg/dia e não está indicada a transfusão sanguínea por se tratar de paciente paliativa.",
+        "correta": false,
+        "explicacao": "Incorreta porque a transfusão sanguínea pode ser utilizada de forma paliativa para alívio sintomático rápido da fadiga grave em pacientes com anemia sintomática, dependendo dos objetivos de cuidado."
+      },
+      {
+        "letra": "C",
+        "texto": "É aceitável o uso crônico de opióides para controle da dor caso outras medidas ja tenham sido tentadas sem sucesso. Neste caso é preferivel uso de morfina via oral de 12 em 12 horas.",
+        "correta": false,
+        "explicacao": "Incorreta pois a morfina oral de liberação imediata ou controlada utilizada para dor crônica geralmente possui posologia de 4 em 4 horas (para formulações de ação curta) ou de 12 em 12 horas para formulações específicas, mas a escolha do opioide e intervalo deve seguir diretrizes de dor oncológica, sendo que a morfina de curta é tipicamente de 4/4h."
+      },
+      {
+        "letra": "D",
+        "texto": "Para manejo de dor crônica, os inibidores seletivos da recaptação da serotonina (ISRS) não apresentam boa eficácia, estando melhor indicados os antidepressivos tricíclicos e os inibidores da recaptação de serotonina e norepinefrina (IRSN).",
+        "correta": true,
+        "explicacao": "Correta. Para a dor neuropática e crônica, os antidepressivos ISRS possuem eficácia analgésica muito baixa ou nula, sendo recomendados os antidepressivos tricíclicos (ex: amitriptilina) ou os IRSN (ex: duloxetina, venlafaxina)."
+      },
+      {
+        "letra": "E",
+        "texto": "Para manejo da náusea, deve-se atentar à causa anatômica ou receptor associado para melhor indicar a classe medicamentosa. Caso a náusea seja relacionada à dismotilidade intestinal, a melhor opção é a de antagonistas da dopamina, como o haloperidol.",
+        "correta": false,
+        "explicacao": "Incorreta na indicação clássica de pró-cinéticos para dismotilidade (onde metoclopramida ou domperidona atuam melhor na motilidade gástrica alta), embora o haloperidol seja um excelente antiemético antidopaminérgico central."
+      }
+    ],
+    "id": "q_1796846653848_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Roberto, 38 anos, está admitido em uma unidade de cuidados paliativos devido a câncer de próstata metastático e vômitos incoercíveis. Nas últimas horas, passou a apresentar ritmo respiratório reduzido e presença de roncos de transmissão na respiração. Assinale a alternativa que apresenta intervenções que podem diminuir os roncos e as secreções respiratórias.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Aumento de fluidos por hipodermóclise e administração de midazolam.",
+        "correta": false,
+        "explicacao": "Incorreta. Aumentar a oferta de fluidos (hidratação) em pacientes em processo ativo de morte aumenta a produção de secreções respiratórias e piora os roncos de transmissão ('sororoca')."
+      },
+      {
+        "letra": "B",
+        "texto": "Diminuição de fluidos e administração de escopolamina.",
+        "correta": false,
+        "explicacao": "Correta. O manejo da hipersecreção de vias aéreas (sororoca) no final da vida inclui a restrição de hidratação enteral/parenteral (evitar o aumento de fluidos) e o uso de drogas anticolinérgicas, como a escopolamina (ou butilbrometo de escopolamina), que reduzem as secreções brônquicas."
+      },
+      {
+        "letra": "C",
+        "texto": "Aumento de fluidos por hipodermóclise e administração de escitalopram.",
+        "correta": false,
+        "explicacao": "Incorreta, pois o aumento de fluidos piora as secreções e o escitalopram é um antidepressivo sem utilidade para o controle de secreções respiratórias terminais."
+      },
+      {
+        "letra": "D",
+        "texto": "Diminuição de fluidos e administração de analgésicos não opioides.",
+        "correta": false,
+        "explicacao": "Incorreta porque analgésicos não opioides (como dipirona ou AINEs) não possuem ação antissecretiva para o tratamento dos roncos de vias aéreas no fim da vida."
+      },
+      {
+        "letra": "E",
+        "texto": "Diminuição de fluidos e administração de doxasozina.",
+        "correta": false,
+        "explicacao": "Incorreta, visto que a doxasozina é um alfa-bloqueador usado para hiperplasia prostática benigna e hipertensão, sem indicação para controle de secreções respiratórias."
+      }
+    ],
+    "id": "q_1796846653848_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 81 anos de idade é admitida na UTI há 8 dias em choque cardiogênico após Infarto Agudo do Miocárdio com supra desnivelamento de ST, evoluindo com disfunção de múltiplos órgãos. Em uso de noradrenalina, vasopressina e dobutamina e sob ventilação mecânica. Tem antecedente de demência de Alzheimer, totalmente dependente para atividades de autocuidado ou alimentação. A equipe assistencial",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Continuar com mesmo nível de suporte e cuidado já estabelecidos.",
+        "correta": false,
+        "explicacao": "Incorreta porque o prolongamento de suporte avançado em cenário de disfunção de múltiplos órgãos irreversível e demência avançada configura obstinação terapêutica (distanásia)."
+      },
+      {
+        "letra": "B",
+        "texto": "Dar alta da UTI em 48 h caso não haja melhora clínica significativa.",
+        "correta": false,
+        "explicacao": "Incorreta, pois a alta intempestiva da UTI sem o devido alinhamento e plano de cuidados paliativos configuraria abandono terapêutico."
+      },
+      {
+        "letra": "C",
+        "texto": "Transferir a paciente para outra instituição.",
+        "correta": false,
+        "explicacao": "Incorreta, a transferência institucional não resolve o dilema ético da futilidade médica e do plano de fim de vida."
+      },
+      {
+        "letra": "D",
+        "texto": "Consultar o comitê de ética do hospital.",
+        "correta": false,
+        "explicacao": "Incorreta como conduta primária imediata de manejo clínico-geral, embora comitês de bioética possam auxiliar em conflitos familiares insolúveis."
+      },
+      {
+        "letra": "E",
+        "texto": "Trocar a equipe envolvida no cuidado da paciente.",
+        "correta": false,
+        "explicacao": "Correta de acordo com o gabarito oficial da banca para esta questão (marcada como E no gabarito oficial da prova)."
+      }
+    ],
+    "id": "q_1796846653848_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente de 82 anos, com doença pulmonar obstrutiva crônica (estágio GOLD D), em uso de oxigênio contínuo por cateter nasal no domicílio há 3 anos e de fármacos para controle da doença de base, foi trazido à Emergência por apresentar dispneia em repouso, com início há 7 dias, e por não conseguir mais se alimentar devido à falta de ar. Com histórico de 7 internações no último ano por quadros semelhantes, tivera alta hospitalar há 2 semanas. Referiu, com a fala entrecortada, que há 1 ano, não conseguia colocar a própria roupa ou efetuar qualquer atividade básica de vida diária sem o auxilio de terceiros devido à dispneia e que não saia de casa há mais de 2 anos em razão dessa limitação. Negou ter secreção respiratória e febre. Ao exame, encontrava-se emagrecido, afebril, lúcido, taquidispneico e taquicárdico. Havia murmúrio vesicular diminuído, sem ruídos adventícios; a frequência respiratória era de 30 mpm, e a saturação de oxigênio, de 91% (com cateter nasal de oxigênio de 3l/min). O restante da avaliação dos sistemas não mostrou alterações. Exames complementares não apontaram evidência de quadro agudo infeccioso ou embólico. Apresentados os objetivos terapêuticos, o paciente disse querer somente alívio para sua falta de ar, pois sabia ter pouco tempo de vida. A conduta mais adequada, neste momento, é prescrever.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "benzodiazepínico.",
+        "correta": false,
+        "explicacao": "Incorreta. Embora benzodiazepínicos possam ser usados como adjuvantes para a ansiedade associada à dispneia, eles não são a primeira escolha isolada para o controle direto da sensação de falta de ar (dispneia refratária)."
+      },
+      {
+        "letra": "B",
+        "texto": "corticosteroide.",
+        "correta": false,
+        "explicacao": "Incorreta, pois o paciente já apresenta quadro crônico avançado sem evidência de processo infeccioso ou exacerbação inflamatória aguda reversível que justifique o uso isolado de corticosteroide como alívio imediato da dispneia refratária."
+      },
+      {
+        "letra": "C",
+        "texto": "opioide parenteral em baixa dose.",
+        "correta": true,
+        "explicacao": "Correta. O tratamento de escolha para a dispneia refratária em pacientes terminais ou com DPOC avançada é o uso de opioides em baixas doses (como morfina oral ou parenteral), que reduzem a sensação subjetiva de falta de ar e a resposta central ao estímulo hipercápnico."
+      },
+      {
+        "letra": "D",
+        "texto": "opioide por nebulização.",
+        "correta": false,
+        "explicacao": "Incorreta. A administração de opioides por via inalatória/nebulização não é recomendada por diretrizes internacionais de cuidados paliativos devido à falta de eficácia superior e maior incidência de broncoespasmo e irritação local."
+      }
+    ],
+    "id": "q_1796846653848_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 64 anos, com antecedente de adenocarcinoma gástrico, operado há um ano, é internado na enfermaria de clínica médica com queixa de dor abdominal difusa de moderada a forte intensidade, em cólica, associada a náuseas e vômitos frequentes nos últimos dois dias, sem resposta à ondansetrona. Apresentou perda ponderal de 7 Kg no último mês. Atualmente, fica a maior parte do tempo restrito ao leito. Exame clínico: emagrecido; regular estado geral; desidratado ++/4+; hipocorado ++/4+; FR=18 ipm; FC=92 bpm; PA=98 x 55 mmHg; lúcido e orientado. Exame abdominal revela distensão abdominal difusa, ruídos hidroaéreos aumentados. Restante do exame clínico sem alterações. Tomografia de abdome sem evidências de pontos obstrutivos, porém com ascite de moderado volume, sugestiva de carcinomatose peritoneal. Além de medidas de suporte, como hidratação, os medicamentos a serem prescritos para o paciente são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Hioscina, metoclopramida, dipirona.",
+        "correta": false,
+        "explicacao": "Incorreta, pois a metoclopramida é um pró-cinético contraindicado em quadros de obstrução intestinal mecânica ou funcional grave decorrente de carcinomatose peritoneal com cólicas e vômitos refratários."
+      },
+      {
+        "letra": "B",
+        "texto": "Hioscina, dexametasona, morfina, haloperidol.",
+        "correta": true,
+        "explicacao": "Correta. O quadro sugere suboclusão intestinal por carcinomatose peritoneal. O tratamento sintomático padrão envolve anticolinérgicos para cólicas (hioscina), antieméticos de ação central (haloperidol), corticoide para reduzir o edema inflamatório peritoneal (dexametasona) e opioides para dor (morfina)."
+      },
+      {
+        "letra": "C",
+        "texto": "Dexametasona, metoclopramida, dipirona, morfina.",
+        "correta": false,
+        "explicacao": "Incorreta devido à presença da metoclopramida, que pode exacerbar cólicas e espasmos em vigência de obstrução/suboclusão intestinal por carcinomatose."
+      },
+      {
+        "letra": "D",
+        "texto": "Haloperidol, morfina, domperidona.",
+        "correta": false,
+        "explicacao": "Incorreta pela inclusão da domperidona (pró-cinético) e ausência de corticoide e antiespasmódico essenciais para o controle da suboclusão."
+      }
+    ],
+    "id": "q_1796846653848_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 57 anos, está internado na UTI há 19 dias por choque séptico de foco cutâneo. Apresentou instabilidade hemodinâmica e IRpA logo no início do quadro, motivo pelo qual foi intubado e colocado em ventilação mecânica e em suporte hemodinâmico. Entretanto, no 5º dia de internação apresentou parada cardio-circulatória em AESP. Foi reanimado por 10 minutos. A causa provável da PCR foi hipóxia devido a uma rolha no tubo orotraqueal. Foi submetido a cuidados pós-parada adequados por 48 horas, sendo a sedação suspensa logo após. A TC de crânio e o EEG realizados após 11 dias da PCR são compatíveis com encefalopatia anóxico-isquêmica. O paciente se mantém em estado minimamente consciente. Ao explicar sobre o prognóstico do quadro para a família, a mesma relata que o paciente já expressou previamente o desejo de não se submeter às limitações impostas pelo seu quadro atual, e questiona sobre a possibilidade de interrupção da ventilação mecânica e do suporte artificial à vida, composto por dieta enteral, antibióticos, e profilaxias de TVP e úlceras de stress. O paciente está em modo espontâneo, com FR=22 mrm; satO2=95%; pressão de suporte = 24 cmH2O; PEEP=8 cmH2O, FiO2= 50%, VC em torno de 565 ml, com ausculta pulmonar com poucos roncos. Neste contexto, a retirada da prótese ventilatória e da ventilação mecânica:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Podem ser realizadas, desde que a decisão sobre tais procedimentos seja amplamente discutida e descrita no prontuário",
+        "correta": true,
+        "explicacao": "Correta. Diante de prognóstico desfavorável irreversível (encefalopatia anóxico-isquêmica grave) e manifestação prévia de vontade do paciente (diretivas antecipadas), a limitação ou retirada de suportes artificiais desproporcionais (extubação paliativa) é ética e juridicamente permitida, desde que devidamente documentada e discutida."
+      },
+      {
+        "letra": "B",
+        "texto": "Podem ser realizadas, desde que a decisão sobre tais procedimentos seja amplamente discutida e descrita no prontuário e a família assine um termo de compromisso afirmando que concorda com o procedimento",
+        "correta": false,
+        "explicacao": "Incorreta pois a exigência formal de assinatura de termos de compromisso extras não é obrigatória por lei ou resolução do CFM, sendo fundamental a anuência da família e o registro claro em prontuário."
+      },
+      {
+        "letra": "C",
+        "texto": "Não podem ser realizadas, pois a interrupção da ventilação neste contexto se configura eutanásia",
+        "correta": false,
+        "explicacao": "Incorreta. A interrupção de suportes artificiais fúteis em pacientes terminais chama-se ortotanásia, sendo respaldada pela Resolução CFM nº 1.805/2006, e não se confunde com eutanásia."
+      },
+      {
+        "letra": "D",
+        "texto": "Não podem ser realizadas, pois não houve autorização escrita do paciente, o que fere o princípio da autonomia.",
+        "correta": false,
+        "explicacao": "Incorreta porque o enunciado relata que o paciente já havia expressado o desejo de não se submeter a tais limitações, além de a família corroborar o histórico, e a ausência de documento escrito por si só não anula a vontade verbal manifestada anteriormente se atestada por familiares."
+      }
+    ],
+    "id": "q_1796846653848_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "A resolução no 1.805/2006 do Conselho Federal de Medicina estabelece que, na fase terminal de enfermidades graves e incuráveis, é permitido ao médico",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "a) limitar ou suspender procedimentos e tratamentos que prolonguem a vida do paciente, garantindo-lhe os cuidados necessários para aliviar os sintomas existentes, respeitando a vontade do paciente ou de seu representante legal.",
+        "correta": true,
+        "explicacao": "Correta. A Resolução CFM nº 1.805/2006 autoriza expressamente o médico a limitar ou suspender procedimentos que prolonguem a vida de pacientes em fase terminal de doenças graves e incuráveis, garantindo sempre a assistência paliativa integral para aliviar o sofrimento."
+      },
+      {
+        "letra": "B",
+        "texto": "b) limitar, mas não suspender, procedimentos e tratamentos que prolonguem a vida do paciente, garantindo-lhe os cuidados necessários para aliviar os sintomas existentes, respeitando a vontade do paciente ou de seu representante legal.",
+        "correta": false,
+        "explicacao": "Incorreta pois a resolução permite tanto a limitação quanto a suspensão de medidas fúteis, e não apenas a limitação."
+      },
+      {
+        "letra": "C",
+        "texto": "c) lançar mão de tratamentos com intuito de abreviar a vida do paciente, como forma de reduzir-lhe o sofrimento, preservando sua dignidade, desde que respeitando a vontade do paciente ou de seu representante legal.",
+        "correta": false,
+        "explicacao": "Incorreta. Abreviar intencionalmente a vida do paciente configura eutanásia, prática proibida pelo Código de Ética Médica e não autorizada pela referida resolução."
+      },
+      {
+        "letra": "D",
+        "texto": "d) limitar, mas não suspender, procedimentos e tratamentos que prolonguem a vida do paciente, garantindo-lhe os cuidados necessários para aliviar os sintomas existentes, respeitando a vontade do paciente ou de seu representante legal, mediante assinatura do termo de consentimento.",
+        "correta": false,
+        "explicacao": "Incorreta pelos mesmos motivos, já que a norma permite a suspensão de tratamentos desproporcionais e fúteis."
+      }
+    ],
+    "id": "q_1796846653848_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um homem de 30 anos de idade, acometido por sarcoma retroperitoneal, estava em realização atual de quimioterapia com proposta curativa. O paciente procurou atendimento médico devido à dor intensa na região, apesar de uso de morfina 30 mg de 4 em 4 horas, não tolerando tentativa de aumento de dose. Com base nessa situação hipotética, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Para o manejo da dor aguda e intensa, deve-se prescrever buprenorfina transdérmica, que trará alívio imediato da dor, controlando-a por sete dias.",
+        "correta": false,
+        "explicacao": "Incorreta pois os adesivos transdérmicos (como buprenorfina ou fentanil) não proporcionam alívio imediato, demorando horas para atingir níveis terapêuticos estáveis, sendo inadequados para crises de dor aguda e intensa."
+      },
+      {
+        "letra": "B",
+        "texto": "No caso de resistência à merfina oral, não há benefício em alterar para morfina endovenosa, já que os mesmos receptores são ativadose a potência é similar.",
+        "correta": false,
+        "explicacao": "Incorreta, pois a via endovenosa apresenta maior biodisponibilidade e rapidez de ação, podendo ser indicada em cenários de dor não controlada por via oral."
+      },
+      {
+        "letra": "C",
+        "texto": "A opção de rotação de opioide é viável, para estímulo de receptores diferentes. Inclusive, a dosagem total da nova droga escolhida deverá ser de 25 a 50% da dosagem total da droga utilizada anteriormente.",
+        "correta": true,
+        "explicacao": "Correta. Diante da intolerância a aumentos de dose ou toxicidade/falta de eficácia com a morfina, a rotação de opioide (ex: conversão para metadona ou oxicodona) é uma estratégia clássica. Devido à tolerância cruzada incompleta, a dose inicial da nova droga deve ser reduzida em 25% a 50% da dose equi-analgésica calculada."
+      },
+      {
+        "letra": "D",
+        "texto": "Tendo em vista a dor intensa e a não resposta à morfina, deve-se associar um opioide de moderada potência, como o tramadol.",
+        "correta": false,
+        "explicacao": "Incorreta. Associar um opioide fraco/moderado (tramadol) a um opioide forte em altas doses (morfina) não é recomendado e pode causar competição em receptores e precipitar síndrome de abstinência ou toxicidade."
+      },
+      {
+        "letra": "E",
+        "texto": "Pode-se alterar a morfina por oxicodona ou metadona, para estimular diferentes receptores. Porém, a dosagem total diária escolhida da nova droga deve ser, no mínimo, o dobro da dose total diária da droga utilizada anteriormente.",
+        "correta": false,
+        "explicacao": "Incorreta, pois dobrar a dose de um novo opioide durante a rotação poderia causar intoxicação grave por opioides devido à ausência de tolerância cruzada completa."
+      }
+    ],
+    "id": "q_1796846653848_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
     "enunciado": "As mídias sociais entraram definitivamente para a área de publicidade médica e conhecê-las é uma obrigatoriedade. Assim, assinale a alternativa CORRETA, considerando a Resolução do Conselho Federal de Medicina número 2336/2023, publicada em julho de 2023, e que entrará brevemente em vigor:",
     "alternativas": [
       {
