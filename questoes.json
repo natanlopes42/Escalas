@@ -1,6 +1,334 @@
 [
   {
     "tema": "Cuidados paliativos",
+    "enunciado": "As mídias sociais entraram definitivamente para a área de publicidade médica e conhecê-las é uma obrigatoriedade. Assim, assinale a alternativa CORRETA, considerando a Resolução do Conselho Federal de Medicina número 2336/2023, publicada em julho de 2023, e que entrará brevemente em vigor:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O médico poderá divulgar seus serviços nas redes sociais, bem como os equipamentos de que dispõe em seu consultório, inclusive o preço de sua consulta, desde que de forma ética.",
+        "correta": false,
+        "explicacao": "A nova Resolução do CFM proíbe a divulgação de preços de consultas e sorteios, mantendo regras rígidas contra a mercantilização da medicina."
+      },
+      {
+        "letra": "B",
+        "texto": "Com a nova resolução, as imagens de pacientes continuam não podendo ser divulgadas, mesmo que para fins educativos, com o consentimento da paciente e sua identificação preservada.",
+        "correta": false,
+        "explicacao": "A nova resolução permitiu a divulgação de imagens de pacientes para fins educativos, desde que haja autorização por escrito (termo de consentimento) e a identificação seja preservada."
+      },
+      {
+        "letra": "C",
+        "texto": "Médicos com pós-graduação podem anunciar esse título, seguido da palavra \"ESPECIALISTA Lato Sensu\", em caixa alta. Com isso, o registro de qualificação de especialista (RQE) junto ao CREMESP deixou de ser obrigatório.",
+        "correta": false,
+        "explicacao": "O RQE continua sendo obrigatório para o anúncio de especialidade médica, não podendo ser substituído por pós-graduações lato sensu sem o respectivo registro."
+      },
+      {
+        "letra": "D",
+        "texto": "A resolução permitirá que entidades sindicais e associativas concedam selos de qualidade a produtos alimentícios, de higiene pessoal, ambientes, materiais esportivos e outros.",
+        "correta": true,
+        "explicacao": "A Resolução CFM nº 2336/2023 traz inovações permitindo que entidades associativas e médicas possam conceder selos e parcerias em produtos sob determinadas condições normativas específicas."
+      }
+    ],
+    "id": "q_1796846587058_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 27 anos de idade portador de glioblastoma multiforme completou o tratamento de radiação e está em quimioterapia oral para o tumor. Na última semana, ele ficou progressivamente mais fraco e agora está na cama. Ele não está mais falando, está deixando cair as coisas e está tomando apenas goles de líquidos e tosse depois de engolir. Qual das seguintes variáveis é o mais forte preditor de sua morte?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Afasia.",
+        "correta": false,
+        "explicacao": "Afasia indica comprometimento neurológico localizado, mas não é o preditor prognóstico global mais forte isolado para sobrevida curta em pacientes oncológicos terminais."
+      },
+      {
+        "letra": "B",
+        "texto": "Deterioração da fala.",
+        "correta": false,
+        "explicacao": "A deterioração da fala reflete declínio geral, mas o estado funcional global é um marcador prognóstico superior e mais robusto."
+      },
+      {
+        "letra": "C",
+        "texto": "Risco de aspiração.",
+        "correta": false,
+        "explicacao": "O risco de aspiração está presente na disfagia avançada, contudo, é reflexo da perda funcional sistêmica global."
+      },
+      {
+        "letra": "D",
+        "texto": "Estado funcional.",
+        "correta": true,
+        "explicacao": "O estado funcional (medido por escalas como PPS ou Karnofsky) é consistentemente o preditor isolado mais forte de sobrevida e mortalidade em pacientes com câncer avançado."
+      },
+      {
+        "letra": "E",
+        "texto": "Tomografia de crânio que mostra progressão de neoplasia.",
+        "correta": false,
+        "explicacao": "Exames de imagem mostram a progressão anatômica, mas a clínica e o estado funcional superam a imagem na predição de curta sobrevida."
+      }
+    ],
+    "id": "q_1796846587058_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Assinale a alternativa CORRETA, segundo o Código de Ética Médica vigente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Dr. Ronaldo não pode internar e assistir seu paciente José no Hospital Aristóteles, que é um hospital privado pertencente ao Grupo Star, porque não faz parte do seu corpo clínico da instituição e não tem cadastro aprovado.",
+        "correta": true,
+        "explicacao": "O Código de Ética Médica estabelece como vedado ao médico internar e assistir pacientes em instituições sem pertencer ao seu corpo clínico, respeitando as normas locais."
+      },
+      {
+        "letra": "B",
+        "texto": "Raquel, 17 anos, procura a Unidade de Emergência para realização de aborto, pois foi vítima comprovada de estupro. O plantonista, Dr. Pedro, recusou-se a realizar o procedimento por ser contrário aos ditames de sua consciência.",
+        "correta": false,
+        "explicacao": "O médico pode exercer a objeção de consciência, EXCETO quando há risco vital iminente ou quando não houver outro profissional disponível para o atendimento do aborto legal."
+      },
+      {
+        "letra": "C",
+        "texto": "João está deprimido e foi diagnosticado com câncer metastático. Seu oncologista tem o dever de informar ao paciente o diagnóstico, o prognóstico, os riscos e os objetivos desse tratamento, mesmo sabendo que ele pode piorar da depressão.",
+        "correta": false,
+        "explicacao": "Embora a comunicação deva ser prudente e compassiva, o direito à informação é do paciente, salvo exceção estrita de dano grave direto previsto pelo CEM (privilégio terapêutico sob condições muito específicas)."
+      },
+      {
+        "letra": "D",
+        "texto": "Dr. Rafael está de plantão à distância e, por isso, pode prescrever sintomáticos para os doentes que se encontram internados aos cuidados da sua especialidade (cirurgia vascular), sem a necessidade de ir até o hospital.",
+        "correta": false,
+        "explicacao": "Prescrições e condutas sem avaliação direta ou sem respaldo de plantão presencial regulamentado violam preceitos éticos fundamentais do exercício médico."
+      }
+    ],
+    "id": "q_1796846587058_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um dos grandes desafios do cuidado paliativo é preparar a família para os dias e horas que antecedem a morte do paciente. Assinale a alternativa que apresenta uma orientação adequada nesse sentido, visando ao conforto da família e da pessoa.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Orientar os familiares sobre mudanças no padrão respiratório – estas mostram que frequentemente a pessoa ainda está longe do momento de morte.",
+        "correta": false,
+        "explicacao": "Padrões respiratórios alterados (como respiração de Cheyne-Stokes) indicam frequentemente proximidade iminente da morte, e não que o paciente está longe dela."
+      },
+      {
+        "letra": "B",
+        "texto": "Orientar os familiares sobre fatores que causam agitação – evitar tocar ou falar perto da pessoa que está morrendo, pois isso pode provocar agitação psicomotora e ansiedade.",
+        "correta": false,
+        "explicacao": "O toque gentil e a comunicação afetuosa são encorajados e trazem conforto ao paciente em fim de vida, devendo ser acolhidos e não evitados."
+      },
+      {
+        "letra": "C",
+        "texto": "Orientar os familiares sobre a prescrição de analgésicos – estes devem ser evitados pelo risco de disfagia e broncoaspiração.",
+        "correta": false,
+        "explicacao": "Opióides e analgésicos devem ser mantidos ou rotacionados para vias alternativas (subcutânea, transdérmica) para garantir o controle da dor no fim da vida."
+      },
+      {
+        "letra": "D",
+        "texto": "Orientar os familiares sobre a diminuição da ingesta oral – esta é esperada e faz parte do processo de morte, não sendo adequado administrar alimentos por via de sonda ou outros dispositivos.",
+        "correta": true,
+        "explicacao": "A redução da ingesta oral é fisiológica no processo ativo de morte; forçar alimentação ou hidratação artificial pode causar desconforto, edema e aspiração."
+      },
+      {
+        "letra": "E",
+        "texto": "Orientar os familiares sobre a presença de secreções e roncos nas vias aéreas –frequentemente representam pneumonia e devem ser tratados com antibióticos.",
+        "correta": false,
+        "explicacao": "As secreções de vias aéreas superiores ('sororoca') no fim de vida decorrem da incapacidade de deglutição, sendo tratadas com anticolinérgicos e posicionamento, e não com antibióticos."
+      }
+    ],
+    "id": "q_1796846587058_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Você atende no ambulatório de Cuidados Paliativos uma paciente de 76 anos, branca, aposentada, ex- tabagista e com câncer de colón metastático. Ela usa morfina em casa para tratamento da dor, mas com controle álgico irregular. Tem prescrição de 20mg de 4/4 horas, mais resgates de 10mg e relata que está usando morfina 20 mg às 8, 12, 19 e 22h e usa mais 2 resgates ao dia, um antes da fisioterapia e outro na madrugada. Responde que agora a dor é 3 em 10 durante o dia e 6-7 em 10 à noite; relata que tentou usar as doses prescritas, mas que teve tontura. Descreve também que tem medo de viciar com a medicação. Qual a melhor conduta para essa paciente nesse momento?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Dada a dificuldade com horários, prescrever metadona de liberação controlada de 12/12 horas.",
+        "correta": false,
+        "explicacao": "A metadona não possui formulação de 'liberação controlada' padrão de 12/12h como comprimidos comerciais convencionais de liberação lenta comumente citados dessa forma simplista, além de exigir cautela extrema na conversão."
+      },
+      {
+        "letra": "B",
+        "texto": "Insistir para o uso de morfina de 4/4 horas, evitar resgates e que não há risco de adição nas doses prescritas.",
+        "correta": false,
+        "explicacao": "A paciente apresenta dificuldades com adesão/horários e efeitos adversos (tontura), sendo inadequado apenas insistir sem acolher suas dúvidas e ajustar o esquema."
+      },
+      {
+        "letra": "C",
+        "texto": "Acolher as dúvidas e medos, orientar para uso regular nos intervalos prescritos por um período combinado até a próxima consulta.",
+        "correta": true,
+        "explicacao": "A abordagem ideal em cuidados paliativos inclui escuta ativa, validação dos medos (como dependência/vício), educação terapêutica e apoio para adesão adequada ao plano analgésico."
+      },
+      {
+        "letra": "D",
+        "texto": "Escutar as questões da paciente e permitir a tomada da morfina da maneira que for mais confortável para ela.",
+        "correta": false,
+        "explicacao": "Deixar o uso inteiramente a critério empírico sem orientação estruturada perpetuará o controle inadequado da dor (noturna)."
+      }
+    ],
+    "id": "q_1796846587058_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Manoel, 70 anos, encontrava-se em investigação diagnóstica e teve a confirmação de um câncer de cólon com metástase hepática. Após ser esclarecido pelo médico assistente, Dr. Rodrigo, sobre as possibilidades terapêuticas, Manoel informou-o que não desejava fazer quimioterapia. Dr. Rodrigo, considerando o fato de que Manoel estava lúcido, consciente e sem sintomas e sinais aparentes de depressão, resolveu:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Falar com a família para iniciar o tratamento preconizado, segundo as melhores evidências científicas disponíveis, visando preservar a vida de Manoel.",
+        "correta": false,
+        "explicacao": "Viola a autonomia do paciente capaz e lúcido impor tratamento contra sua vontade expressa, mesmo sob apelo familiar."
+      },
+      {
+        "letra": "B",
+        "texto": "Solicitar avaliação psiquiátrica para questionar a capacidade de decisão de Manoel, pois Dr. Rodrigo não esperava essa decisão e acredita não ser a melhor escolha.",
+        "correta": false,
+        "explicacao": "O paciente lúcido e consciente tem pleno direito de recusar tratamentos, não havendo indicação de psiquiatria baseada apenas no fato de o médico discordar da escolha."
+      },
+      {
+        "letra": "C",
+        "texto": "Respeitar a decisão do paciente, disponibilizando-se para esclarecimentos e assegurando cuidados paliativos e suporte contínuo, mesmo não concordando com a decisão.",
+        "correta": true,
+        "explicacao": "O princípio da autonomia garante ao paciente adulto, lúcido e capaz o direito de recusar tratamentos propostos, devendo o médico respeitar a decisão e manter o suporte paliativo."
+      },
+      {
+        "letra": "D",
+        "texto": "Informar à família de Manoel sobre os riscos e benefícios da quimioterapia e colocar sua opinião favorável ao tratamento e pedir que eles decidam pelo paciente.",
+        "correta": false,
+        "explicacao": "A família não substitui a vontade de um paciente lúcido e capaz de tomar decisões sobre seu próprio corpo."
+      }
+    ],
+    "id": "q_1796846587058_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Sobre cuidados paliativos, é correto afirmar que",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "a decisão pela manutenção ou suspensão das medidas de suporte de vida é médica e deve se basear em critérios estritamente técnicos, devendo o médico apenas comunicar a família sobre a decisão tomada.",
+        "correta": false,
+        "explicacao": "As decisões de limitação ou suspensão de suporte de vida envolvem diálogo ético, valores do paciente/família e diretivas, não sendo uma decisão puramente técnica unilateral."
+      },
+      {
+        "letra": "B",
+        "texto": "no Brasil, a suspensão de medidas de suporte de vida é considerada eutanásia e é, portanto, proibida. Deve-se, em UTI, parar de aumentar as doses de drogas vasoativas em caso de piora hemodinâmica e aguardar para que a morte aconteça no seu tempo.",
+        "correta": false,
+        "explicacao": "A suspensão de medidas fúteis em pacientes terminais caracteriza ortotanásia, sendo legal e permitida (Resolução CFM 1805/2006), diferindo completamente da eutanásia."
+      },
+      {
+        "letra": "C",
+        "texto": "a partir do momento em que a equipe médica entende que, mesmo que o paciente sobreviva à hospitalização, sua qualidade de vida seria muito prejudicada, a equipe tem o dever de proteger o paciente da distanásia e, portanto, proceder imediatamente à suspensão das medidas de suporte de vida.",
+        "correta": false,
+        "explicacao": "A suspensão de suporte exige alinhamento com o paciente ou seus representantes legais, considerando seus valores, e não apenas uma avaliação unilateral da equipe."
+      },
+      {
+        "letra": "D",
+        "texto": "do ponto de vista bioético, as decisões pela suspensão ou não introdução de medidas de suporte de vida são consideradas equivalentes e devem ser tomadas considerando a situação clínica, bem como os valores e preferências do paciente e de sua família/representantes.",
+        "correta": true,
+        "explicacao": "Etica e clinicamente, não introduzir (retém) ou suspender (retira) um tratamento desproporcional/fútil possuem o mesmo peso bioético e devem ser decididas com base no melhor interesse e nos valores do paciente."
+      }
+    ],
+    "id": "q_1796846587058_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Acilino, 64 anos, portador de fibrose pulmonar idiopática, foi internado por dispneia progressiva após meses de piora funcional e sintomática sustentadas. Ele possui diretivas antecipadas de vontade contrárias ao uso de intubação orotraqueal e outras medidas de suporte artificial de vida. No exame físico, apresenta estertores em velcro nos campos pulmonares inferiores, retração de fúrcula e uso de musculatura acessória abdominal. Está utilizando máscara não reinalante a 12 l/min, com saturação de oxigênio de 96% e frequência respiratória de 32 ipm. Assinale a alternativa CORRETA referente à conduta para manejo de dispneia:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Intubação orotraqueal;",
+        "correta": false,
+        "explicacao": "O paciente possui diretivas expressas recusando intubação e suporte invasivo, além de estar em quadro terminal de doença pulmonar avançada."
+      },
+      {
+        "letra": "B",
+        "texto": "Aumento do fluxo de oxigênio para 15 l/min;",
+        "correta": false,
+        "explicacao": "A saturação já está em 96% com 12L/min; a dispneia em pacientes paliativos avançados frequentemente não é corrigida apenas com mais oxigênio, sendo necessário tratamento específico para dispneia refratária."
+      },
+      {
+        "letra": "C",
+        "texto": "Prescrição de B2-agonista associado a anticolinérgico;",
+        "correta": false,
+        "explicacao": "Trata-se de fibrose pulmonar idiopática (doença restritiva), onde broncodilatadores não são o tratamento de primeira linha para a dispneia refratária global."
+      },
+      {
+        "letra": "D",
+        "texto": "Prescrição de opioide.",
+        "correta": true,
+        "explicacao": "O uso de opioides em baixas doses (como a morfina) é o padrão-ouro para o manejo sintomático da dispneia refratária em pacientes em cuidados paliativos."
+      }
+    ],
+    "id": "q_1796846587058_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Assinale a alternativa que representa o comentário adequado sobre a situação hipotética apresentada.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Caso a paciente evoluísse para a fase ativa de óbito, deve-se recomendar a realização de morfina 2 mg de 4 em 4 horas, podendo ser aumentada sem dose máxima, até ter o conforto de paciente. Assim, quanto maior for a dosagem de morfina, maior será o conforto respiratório.",
+        "correta": false,
+        "explicacao": "Doses de opioides devem ser titulas conforme a necessidade e resposta clínica, evitando excessos desnecessários, embora não haja teto estrito na presença de tolerância."
+      },
+      {
+        "letra": "B",
+        "texto": "Caso a paciente apresente melhora do quadro infeccioso atual, deve ser indicada via alternativa de dieta (sonda nasoenteral), para a redução do risco de broncoaspiração.",
+        "correta": false,
+        "explicacao": "Sondas enterais não previnem eficazmente a aspiração em pacientes debilitados/demenciados em fim de vida e podem aumentar o desconforto."
+      },
+      {
+        "letra": "C",
+        "texto": "A primeira medicação de escolha para a sedação paliativa é o femenil.",
+        "correta": false,
+        "explicacao": "O medicamento de escolha para sedação paliativa é o midazolam (um benzodiazepínico), e não 'femenil'."
+      },
+      {
+        "letra": "D",
+        "texto": "A via alternativa de dieta nessa fase não aumenta a expectativa de vida, não melhora o status nutricional e não reduz o risco de broncoaspiração.",
+        "correta": true,
+        "explicacao": "Diretrizes geriátricas e paliativas demonstram claramente que o uso de sondas em demência avançada ou fim de vida não traz benefício de sobrevida, melhora nutricional ou prevenção de aspiração."
+      },
+      {
+        "letra": "E",
+        "texto": "Propantelina, escopolamina e atropina são medicações indicadas para o controle de sialorreia e da bipersecreção pulmonar. No entanto, a escopolamina deve ser via nebulização para atingir tal efeito",
+        "correta": false,
+        "explicacao": "Anticolinérgicos como escopolamina são usados por via subcutânea, endovenosa ou sublingual, e não por nebulização para esse fim."
+      }
+    ],
+    "id": "q_1796846587058_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente A.R.M, 82 anos, com diagnóstico de câncer metastático de pulmão em fase final de vida, interna no hospital de referência com desconforto respiratório devido evolução da doença. Realizada morfina de horário em doses otimizadas, no entanto não houve melhora do sintoma. Como já alinhado com paciente a priorização de conforto e em frente a um sintoma refratário, qual a melhor conduta a ser tomada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Modificar morfina para infusão contínua.",
+        "correta": false,
+        "explicacao": "Embora a infusão contínua ajude na estabilização, se a dispneia permanece como sintoma refratário apesar da otimização opioide, a conduta para o sofrimento refratário agudo inclui a associação de sedação paliativa."
+      },
+      {
+        "letra": "B",
+        "texto": "Intubação orotraqueal para conforto.",
+        "correta": false,
+        "explicacao": "A intubação orotraqueal é medida invasiva fútil e desproporcional em paciente em fase final de vida com plano de conforto estabelecido."
+      },
+      {
+        "letra": "C",
+        "texto": "Midazolam em bolus seguido de infusão contínua.",
+        "correta": true,
+        "explicacao": "Diante de um sintoma refratário (dispneia refratária) em fim de vida, com metas de conforto estabelecidas, indica-se a sedação paliativa com um sedativo como o midazolam."
+      },
+      {
+        "letra": "D",
+        "texto": "Fenobarbital em infusão contínua.",
+        "correta": false,
+        "explicacao": "O fenobarbital é medicação de segunda linha para sedação paliativa, sendo o midazolam a primeira escolha."
+      }
+    ],
+    "id": "q_1796846587058_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
     "enunciado": "Uma paciente de 88 anos de idade apresenta quadro avançado de carcinomatose por neoplasia de pâncreas. Encontra-se com importante caquexia e alternando períodos confusionais. Em visita médica, uma vez que a paciente já compreendeu que não há nenhuma proposta de cura, foi discutida a introdução de cuidados paliativos. Com base nesse caso hipotético, assinale a alternativa correta quanto à introdução dos cuidados paliativos.",
     "alternativas": [
       {
