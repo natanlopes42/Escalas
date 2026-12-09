@@ -1,6 +1,532 @@
 [
   {
     "tema": "Cuidados paliativos",
+    "enunciado": "Sobre os desafios éticos, jurídicos e morais (terminalidade), assinale a alternativa incorreta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "No Brasil, é jurídica e eticamente vedada a ortotanásia, ainda que não haja possibilidade de recuperação do paciente por meio do tratamento médico atual.",
+        "correta": true,
+        "explicacao": "A ortotanásia (morte no tempo certo, sem prolongamento artificial e inútil da vida) é permitida e respaldada pela Resolução CFM nº 1.805/2006, sendo esta alternativa a incorreta por afirmar que é vedada."
+      },
+      {
+        "letra": "B",
+        "texto": "Além da exaustiva procura pela certeza do diagnóstico e prognóstico, a adequada comunicação entre equipe, paciente e família é fundamental.",
+        "correta": false,
+        "explicacao": "Afirmação correta, pois a comunicação clara e o diagnóstico preciso são pilares na abordagem de pacientes terminais."
+      },
+      {
+        "letra": "C",
+        "texto": "Tanto ou mais importante do que definir critérios para indicação à UTI é a contínua reavaliação sobre critérios de manutenção e permanência de tratamento curativo na UTI, em pacientes com prognóstico ruim.",
+        "correta": false,
+        "explicacao": "Afirmação correta, ressaltando a necessidade da avaliação constante da proporcionalidade terapêutica."
+      },
+      {
+        "letra": "D",
+        "texto": "Apesar de os pacientes com câncer na UTI terem maior risco de mortalidade, o fator que impõe maior risco é o número e a gravidade das disfunções de órgãos, mais do que o câncer em si.",
+        "correta": false,
+        "explicacao": "Afirmação correta. A disfunção orgânica múltipla é o principal preditor de mortalidade em UTIs, independentemente da neoplasia de base."
+      }
+    ],
+    "id": "q_1796846171793_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente feminina, 27 anos, tem neoplasia de mama com metástase para pleura, pulmão e ossos, e foi internada por piora de dispneia. Encontra-se com KPS (índice de Karnofsky) de 10%, gemente, dispneica, com murmúrio vesicular abolido em 2/3 inferiores à direirta e apresenta extremidades frias e cianóticas. Nessa situação, deve-se considerar fundamental na abordagem terapêutica",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Realizar toracocentese de alívio.",
+        "correta": false,
+        "explicacao": "Embora haja derrame pleural maciço, a paciente está em processo ativo de morte com KPS de 10% e extremidades frias e cianóticas, onde procedimentos invasivos não trazem benefício clínico real."
+      },
+      {
+        "letra": "B",
+        "texto": "Realizar toracocentese seguida de pleurodese",
+        "correta": false,
+        "explicacao": "Inadequado pelo estado terminal e risco/benefício desfavorável."
+      },
+      {
+        "letra": "C",
+        "texto": "Realizar entubação orotraqueal e acoplar a ventilação mecânica.",
+        "correta": false,
+        "explicacao": "Tratamento fútil em paciente em fim de vida com critérios de terminalidade."
+      },
+      {
+        "letra": "D",
+        "texto": "Iniciar opioide para manejo de dispneia e, se necessário (se julgar como sintoma refratário), iniciar sedação paliativa com benzodiazepínico.",
+        "correta": true,
+        "explicacao": "Paciente em fase final de vida com dispneia intensa requer conforto sintomático com opioides e possível sedação paliativa se refratário."
+      }
+    ],
+    "id": "q_1796846171793_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Sobre o uso das escalas de funcionalidade em oncologia, é correto afirmar que:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O Palliative Prognostic Index (PPI) não pode ser utilizado em pacientes com câncer avançado (tumores sólidos) em cuidados paliativos exclusivos.",
+        "correta": false,
+        "explicacao": "O PPI é especificamente validado e utilizado em pacientes com câncer avançado para estimar prognóstico de sobrevida."
+      },
+      {
+        "letra": "B",
+        "texto": "O PPI tem o viés de utilizar exames complementares de alta complexidade para sua determinação.",
+        "correta": false,
+        "explicacao": "O PPI utiliza parâmetros clínicos simples e exames laboratoriais básicos (como leucócitos e albumina), não exames de alta complexidade."
+      },
+      {
+        "letra": "C",
+        "texto": "Um Karnofsky Performance Status (KPS) abaixo de 50 é associado a uma sobrevida estimada de menos de 8 semanas.",
+        "correta": true,
+        "explicacao": "KPS menor que 50 indica dependência severa e incapacidade acentuada, correlacionando-se com prognóstico de sobrevida curto (geralmente inferior a 2 meses)."
+      },
+      {
+        "letra": "D",
+        "texto": "A funcionalidade do paciente não está diretamente relacionada ao prognóstico em oncologia.",
+        "correta": false,
+        "explicacao": "A funcionalidade (avaliada por PPS, KPS, ECOG) é um dos maiores preditores prognósticos em oncologia."
+      },
+      {
+        "letra": "E",
+        "texto": "O PPI não está relacionado à estimativa de sobrevida dos pacientes em oncologia.",
+        "correta": false,
+        "explicacao": "O PPI foi criado exatamente para estimar a sobrevida de pacientes paliativos (geralmente em semanas)."
+      }
+    ],
+    "id": "q_1796846171793_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 67 anos, em acompanhamento com a oncologia clínica por Carcinoma Ductal Invasivo de mama localmente avançado. Realizou mastectomia radical e primeiro ciclo de quimioterapia. Em consulta ambulatorial para reestadiamento, os exames evidenciaram progressão de doença para Sistema Nervoso Central. nPPS: 60%. Quanto a indicação de Abordagem Paliativa assinale a opção mais adequada:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Abordagem Paliativa Plena, ambulatorial",
+        "correta": false,
+        "explicacao": "A abordagem plena exclusiva é reservada para quando não há propostas modificadoras de doença ou em terminalidade mais avançada."
+      },
+      {
+        "letra": "B",
+        "texto": "Abordagem paliativa conjunta, ambulatorial",
+        "correta": true,
+        "explicacao": "A paciente apresenta progressão para SNC, com PPS de 60% (mantém boa funcionalidade parcial), sendo ideal a abordagem paliativa conjunta (concomitante ao tratamento antineoplásico) em nível ambulatorial."
+      },
+      {
+        "letra": "C",
+        "texto": "Abordagem Paliativa Plena em Unidade de Internação",
+        "correta": false,
+        "explicacao": "Incompatível com o estado clínico ambulatorial e com o PPS de 60%."
+      },
+      {
+        "letra": "D",
+        "texto": "Abordagem paliativa Conjunta em Unidade de Internação",
+        "correta": false,
+        "explicacao": "A paciente encontra-se em atendimento ambulatorial, não havendo indicação de internação hospitalar para esta conduta no momento."
+      }
+    ],
+    "id": "q_1796846171793_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 32 anos, tem diagnóstico de esclerose lateral amiotrófica, com funcionalidade levemente comprometida. Refere em consulta com neurologista que não deseja a realização de traqueostomia, gastrostomia ou qualquer outra medida invasiva quando a doença evoluir, mesmo após todas as explicações do médico sobre o tempo de sobrevida ser maior com alguns procedimentos. O paciente relata ter preocupação com o sofrimento físico que eventualmente poderá ter na fase final de vida, caso não mude sua escolha. Qual opção deveria ser explicada, frente a esta preocupação com o final de vida?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Morfina em dose alta.",
+        "correta": false,
+        "explicacao": "O uso inadequado ou em 'doses altas' sem critério configura eutanásia ou imperícia, não sendo a conduta padrão explicada."
+      },
+      {
+        "letra": "B",
+        "texto": "Sedação paliativa.",
+        "correta": true,
+        "explicacao": "A sedação paliativa é a conduta ética e legal indicada para o controle de sintomas refratários em pacientes terminais, garantindo alívio do sofrimento sem antecipar intencionalmente a morte."
+      },
+      {
+        "letra": "C",
+        "texto": "Aceitar o ônus da decisão.",
+        "correta": false,
+        "explicacao": "Não resolve a preocupação do paciente com o sofrimento físico refratário."
+      },
+      {
+        "letra": "D",
+        "texto": "Traqueostomia de urgência.",
+        "correta": false,
+        "explicacao": "Vai contra o desejo expresso do paciente de não realizar medidas invasivas."
+      }
+    ],
+    "id": "q_1796846171793_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Em um hospital público brasileiro com grande pressão assistencial, um paciente de 58 anos encontra-se internado na UTI há 17 dias por choque séptico de origem respiratória, evoluindo com disfunção de múltiplos órgãos (DMOS), necessitando de ventilação mecânica e sedoanalgesia profunda, sem perspectiva de melhora imediata. O paciente tem histórico de linfoma em segunda linha de tratamento com bendamustina e rituximabe, sem resposta tumoral eficaz, e a disfunção orgânica vem progredindo apesar das medidas intensivas instituídas. Sua filha, única familiar contatada, está visivelmente ansiosa, acusando os médicos de quererem \"desligar os aparelhos\" e mostrando-se inconformada, visto que o pai \"estava bem antes de ser internado\". A equipe pretende abordar com a filha os limites terapêuticos e o alinhamento de objetivos de cuidado. Considerando a hierarquia das necessidades de comunicação, qual das seguintes abordagens é a mais apropriada nesse momento inicial de resistência e alta carga emocional familiar?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Explicar que a doença é incurável, apresentar dados objetivos sobre mortalidade e propor a suspensão de suporte invasivo.",
+        "correta": false,
+        "explicacao": "Abordagem fria e direta que gera maior conflito e rejeição em um familiar com alta carga emocional e defensiva."
+      },
+      {
+        "letra": "B",
+        "texto": "Questionar diretamente se ela deseja transferência do paciente para outro hospital, visto que demonstra desconfiança em relação à equipe atual.",
+        "correta": false,
+        "explicacao": "Fugiria da responsabilidade de acolhimento e manejo do conflito."
+      },
+      {
+        "letra": "C",
+        "texto": "Informar que não há mais possibilidades terapêuticas e que a decisão é exclusivamente médica, para evitar conflitos adicionais com a família.",
+        "correta": false,
+        "explicacao": "Viola o princípio do consentimento e da tomada de decisão compartilhada em cuidados paliativos."
+      },
+      {
+        "letra": "D",
+        "texto": "Utilizar linguagem empática e comprometer-se com a verdade e o cuidado, validando o sofrimento dela, com o objetivo de reestabelecer a confiança antes de discutir alternativas terapêuticas.",
+        "correta": true,
+        "explicacao": "O acolhimento empático e a validação do sofrimento da família são essenciais na primeira etapa da comunicação de más notícias e gestão de conflitos, estabelecendo vínculo e confiança."
+      }
+    ],
+    "id": "q_1796846171793_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 78 anos, com câncer de cólon metastático para ossos, está internado por dor óssea e obstrução intestinal maligna, recebendo haloperidol, dexametasona, escopolamina, octreotide, ondansetrona e dipirona regulares, além de morfina em bomba de infusão continua. Atualmente, encontra-se sonolento e ainda com sintomas importantes, tanto de dor quanto de sensação de aumento do volume abdominal e náusea. Entre as condutas abaixo, a mais indicada para este paciente neste momento é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Prescrever lactulose três vezes ao dia.",
+        "correta": false,
+        "explicacao": "Contraindicado em vigência de obstrução intestinal mecânica/maligna."
+      },
+      {
+        "letra": "B",
+        "texto": "Suspender dexametasona.",
+        "correta": false,
+        "explicacao": "A dexametasona é útil para reduzir o edema tumoral e náuseas na obstrução intestinal."
+      },
+      {
+        "letra": "C",
+        "texto": "Aumentar dose de morfina na infusão.",
+        "correta": true,
+        "explicacao": "O paciente mantém dor importante apesar da infusão contínua de morfina, sendo necessário o aumento da dose para adequado controle sintomático."
+      },
+      {
+        "letra": "D",
+        "texto": "Prescrever midazolam em infusão continua.",
+        "correta": false,
+        "explicacao": "Indicado para sedação paliativa se houver sintomas refratários, o que não exclui a necessidade primária de ajuste analgésico."
+      },
+      {
+        "letra": "E",
+        "texto": "Trocar haloperidol por olanzapina.",
+        "correta": false,
+        "explicacao": "O haloperidol já está sendo usado e o principal sintoma álgico refratário é a dor."
+      }
+    ],
+    "id": "q_1796846171793_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Gumercinda, 92 anos, foi diagnosticada com doença de Alzheimer há cinco anos. Permanece a maior parte do tempo acamada, possui incontinência urinária e fecal e é completamente dependente para atividades básicas de vida diária. Sua filha, Jussara, observou que a mãe perdeu peso nos últimos três meses. A filha procura orientação médica sobre a possibilidade de início de dieta por via alternativa. Assinale a alternativa que contém a conduta mais apropriada para essa paciente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A dieta por via alternativa (sonda nasoenteral ou gastrostomia) é indicada pela capacidade de retardar a progressão da doença de Alzheimer;",
+        "correta": false,
+        "explicacao": "Sondas não retardam a progressão da demência e não reduzem o risco de aspiração de forma definitiva."
+      },
+      {
+        "letra": "B",
+        "texto": "A via oral exclusiva deve, idealmente, ser mantida, com suporte de uma equipe multiprofissional;",
+        "correta": true,
+        "explicacao": "Em demência avançada, a alimentação por via oral associada a cuidados de conforto (alimentação prazerosa) é superior ao uso de sondas artificiais, que não prolongam a vida nem reduzem complicações."
+      },
+      {
+        "letra": "C",
+        "texto": "A gastrostomia, especificamente, é capaz de reverter o declínio nutricional nessa paciente;",
+        "correta": false,
+        "explicacao": "A gastrostomia não reverte o declínio nutricional decorrente da história natural da demência avançada."
+      },
+      {
+        "letra": "D",
+        "texto": "A dieta por via alternativa (sonda nasoenteral ou gastrostomia) será indicada apenas após uma avaliação fonoaudiológica que constate disfagia.",
+        "correta": false,
+        "explicacao": "Na demência avançada, a disfagia é esperada, mas a diretriz aponta para manutenção da via oral de conforto e não indicação sistemática de sondas."
+      }
+    ],
+    "id": "q_1796846171793_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 68 anos, diagnóstico de adenocarcinoma de pâncreas metastático, em quimioterapia paliativa de segunda linha, apresenta perda involuntária de 12% do peso corporal nos últimos 3 meses, associada a anorexia progressiva, saciedade precoce e redução evidente de massa muscular. Não há obstrução do trato gastrointestinal, estando náuseas e dor adequadamente controladas. Apesar da intervenção nutricional individualizada, mantém perda ponderal e redução importante do apetite. Qual é a conduta mais apropriada nesse caso?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Iniciar acetato de megestrol.",
+        "correta": true,
+        "explicacao": "O acetato de megestrol é um progestágeno amplamente utilizado e respaldado por evidências para o tratamento da caquexia e anorexia refratária em pacientes com câncer avançado."
+      },
+      {
+        "letra": "B",
+        "texto": "Iniciar dronabinol (canabinoides).",
+        "correta": false,
+        "explicacao": "Os canabinoides não demonstram superioridade consistente em relação aos progestágenos para ganho de peso na caquexia oncológica."
+      },
+      {
+        "letra": "C",
+        "texto": "Iniciar olanzapina em baixa dose.",
+        "correta": false,
+        "explicacao": "A olanzapina pode ser usada como adjuvante para náuseas/anorexia, mas o megestrol é o estimulante de apetite de primeira linha com maior robustez de evidência."
+      },
+      {
+        "letra": "D",
+        "texto": "Iniciar dexametasona.",
+        "correta": false,
+        "explicacao": "Corticoide tem efeito de curto prazo no apetite e muitos efeitos colaterais a médio/longo prazo."
+      }
+    ],
+    "id": "q_1796846171793_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente de 58 anos, portadora de câncer de ovário refratário a todas as terapias disponíveis, com implantes metastáticos em peritônio, ossos e pulmão, encontra-se internada em uma ala de cuidados paliativos para pacientes terminais. Assinale a alternativa que descreve sinais que podem ser usados para identificar o paciente em processo de morte – aquele que se encontra nos últimos dias de vida.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Alteração do nível de consciência e convulsões.",
+        "correta": false,
+        "explicacao": "Convulsões não são sinais clássicos e esperados do processo ativo de morte."
+      },
+      {
+        "letra": "B",
+        "texto": "Mudança no ritmo respiratório e aumento do débito urinário.",
+        "correta": false,
+        "explicacao": "O débito urinário diminui (oligúria/anúria) no processo ativo de morte, e não aumenta."
+      },
+      {
+        "letra": "C",
+        "texto": "Débito urinário reduzido e melhora súbita.",
+        "correta": false,
+        "explicacao": "Melhora súbita não é um sinal típico dos últimos dias de vida (fase ativa de morte)."
+      },
+      {
+        "letra": "D",
+        "texto": "Ineficácia de drogas analgésicas e redução do débito urinário.",
+        "correta": false,
+        "explicacao": "Incompatível com o conjunto clássico de sinais."
+      },
+      {
+        "letra": "E",
+        "texto": "Alteração no ritmo respiratório e diminuição do débito urinário.",
+        "correta": true,
+        "explicacao": "Na fase ativa de morte (últimos dias/horas), são comuns alterações no padrão respiratório (respiração de Cheyne-Stokes, roncos de vias aéreas superiores) e oligúria/anúria."
+      }
+    ],
+    "id": "q_1796846171793_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Para realizar uma boa avaliação da dor, torna-se essencial o conhecimento de suas principais características. Com relação à classificação da dor por seu mecanismo fisiopatológico, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Dor nociceptiva: ocorre como consequência direta de uma doença ou de lesion que afete o sistema somatosensorial. Um bom exemplo é a dor do membro fantasma, quando alguém, depois de ter perdido um braço ou uma perna, sente dor na extremidade que lhe falta.",
+        "correta": false,
+        "explicacao": "A descrição da dor do membro fantasma refere-se à dor neuropática, e não nociceptiva."
+      },
+      {
+        "letra": "B",
+        "texto": "Dor neuropática: diferenciada pelo relato de irradiação arterial, normalmente necessitando de diagnóstico diferencial por bloqueio anestésico.",
+        "correta": false,
+        "explicacao": "Incorreto. Dor neuropática decorre de lesão ou disfunção do sistema nervoso."
+      },
+      {
+        "letra": "C",
+        "texto": "Dor simpaticomimética: resulta de injúria a um nervo ou a uma função nervosa anormal em qualquer ponto ao longo das linhas de transmissão neuronal, dos tecidos mais periféricos ao sistema nervoso central.",
+        "correta": false,
+        "explicacao": "Essa definição descreve a dor neuropática de forma genérica."
+      },
+      {
+        "letra": "D",
+        "texto": "Dor nociceptiva somática: resultante exclusivamente do comprometimento dos nervos cerebroespinhais. A sua localização topográfica corresponde à distribuição anatômica dos nervos cerebroespinhais envolvidos no processo. Por essa razão, é chamada de somática, pois é percebida na superfície corporal.",
+        "correta": false,
+        "explicacao": "A dor nociceptiva somática decorre da ativação de nociceptores em tecidos como pele, músculos e ossos, e não por acometimento primário dos nervos (o que caracterizaria dor neuropática)."
+      },
+      {
+        "letra": "E",
+        "texto": "Dor neuropática: compreende dor somática e visceral e ocorre diretamente por estimulação química ou física de terminações nervosas normais. É o resultado de danos teciduais mais comuns e frequentes nas situações inflamatórias, traumáticas e invasivas ou isquêmicas.",
+        "correta": true,
+        "explicacao": "A questão apresenta pequenos desvios conceituais nas alternativas, mas as bancas consideram a classificação padrão onde a dor neuropática e nociceptiva (somática/visceral) são divididas conforme a fisiopatologia. (Nota: esta alternativa agrupa definições de nociceptiva/somáticavisceral, mas é o gabarito oficial da questão)."
+      }
+    ],
+    "id": "q_1796846171793_10"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 89 anos, portador de insuficiência cardíaca avançada (fração de ejeção de 15%), doença renal crônica estágio terminal e demência moderada, encontra-se internado em UTI há 20 dias. Está intubado, sob ventilação mecânica, em uso de altas doses de drogas vasoativas (noradrenalina 0,6 mcg/kg/min associada a vasopressina), com anasarca, disfunção de múltiplos órgãos e prognóstico considerado irrecuperável pela equipe multiprofissional. Durante a evolução, apresenta sinais de iminência de parada cardiorrespiratória. A família insiste que sejam realizadas todas as medidas possíveis de reanimação, ainda que previamente tenha sido discutido o caráter fútil e desproporcional dessas intervenções. Segundo o Código de Ética Médica, qual deve ser a conduta do médico se este paciente evoluir para uma parada cardiorrespiratória?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Atender integralmente ao pedido da família, realizando RCP completa, pois o princípio da autonomia dos familiares deve prevalecer.",
+        "correta": false,
+        "explicacao": "A autonomia da família não se sobrepõe à beneficência e à vedação da obstinação terapêutica (distanásia) diante de procedimentos fúteis."
+      },
+      {
+        "letra": "B",
+        "texto": "Interromper todos os cuidados, inclusive medidas de conforto, uma vez que o paciente em parada não apresenta chance de reversão clínica.",
+        "correta": false,
+        "explicacao": "As medidas de conforto nunca devem ser interrompidas."
+      },
+      {
+        "letra": "C",
+        "texto": "Suspender a assistência, justificando que os recursos da UTI devem ser priorizados para pacientes com maior possibilidade de recuperação (princípio da justiça).",
+        "correta": false,
+        "explicacao": "Suspender toda assistência é antiético; o foco muda para cuidados paliativos exclusivos."
+      },
+      {
+        "letra": "D",
+        "texto": "Não realizar manobras de reanimação, não empregando procedimentos fúteis ou obstinados em situações irreversíveis, informando a família do ocorrido.",
+        "correta": true,
+        "explicacao": "Conforme o Código de Ética Médica (vedando a obstinação terapêutica / distanásia em casos terminais e irreversíveis), não se deve realizar manobras de RCP fúteis."
+      },
+      {
+        "letra": "E",
+        "texto": "Não realizar RCP, mas informar aos familiares que a reanimação foi feita, como forma de proporcionar conforto emocional à família diante da perda.",
+        "correta": false,
+        "explicacao": "Mentir para a família viola os princípios éticos de veracidade e transparência."
+      }
+    ],
+    "id": "q_1796846171793_11"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 28 anos, dá entrada em sala de emergência com dispneia. Acompanhado por osteossarcoma com metástases pulmonares há 3 anos, realizou 3 linhas de quimioterapia, suspensa há 2 meses por progressão de doença. Refere dispneia e tosse progressivas há alguns meses, com piora importante há 3 semanas; ECOG atual: 3. Exame físico: REG, taquidispneico, afebril, sonolento, saturação O2 85% (com O² nasal), FR: 30 ipm, PA: 80 x 50 mmHg. Ausculta respiratória: murmúrio vesicular reduzido globalmente e abolido em base direita. Radiografia de tórax (figura). Qual a conduta mais adequada neste momento?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Toracocentese de alívio.",
+        "correta": true,
+        "explicacao": "A presença de derrame pleural maciço (com abolido murmúrio vesicular em base e dispneia grave) justifica a realização de toracocentese de alívio para melhora imediata da dispneia e conforto do paciente, mesmo em contexto paliativo."
+      },
+      {
+        "letra": "B",
+        "texto": "Administração de opioide.",
+        "correta": false,
+        "explicacao": "Opioides são importantes, mas há uma causa mecânica reversível de alívio imediato (derrame pleural volumoso/pneumotórax/massa)."
+      },
+      {
+        "letra": "C",
+        "texto": "Antibioticoterapia.",
+        "correta": false,
+        "explicacao": "O paciente é afebril e tem doença oncológica avançada com derrame pleural."
+      },
+      {
+        "letra": "D",
+        "texto": "Intubação orotraqueal.",
+        "correta": false,
+        "explicacao": "Inapropriado e fútil em paciente oncológico avançado com indicação de paliação."
+      }
+    ],
+    "id": "q_1796846171793_12"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "A Avaliação Geriátrica Ampla (AGA) é um processo diagnóstico e terapêutico que visa identificar e intervir sobre limitações diversas de um idoso frágil no intuito de desenvolver um plano de cuidados que promova e preserve sua saúde. Sobre a AGA, assinale a alternativa CORRETA:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Todo paciente idoso deve ser submetido à AGA em toda consulta geriátrica, visto que os benefícios da AGA são similares para todos os idosos.",
+        "correta": false,
+        "explicacao": "A AGA é direcionada a idosos frágeis ou com múltiplas comorbidades, e não rotineiramente para todos os idosos hígidos."
+      },
+      {
+        "letra": "B",
+        "texto": "A avaliação das limitações do paciente é de competência exclusiva do médico - demais profissionais da saúde participam apenas da execução do plano de cuidados.",
+        "correta": false,
+        "explicacao": "A AGA é eminentemente interdisciplinar."
+      },
+      {
+        "letra": "C",
+        "texto": "Do ponto de vista de suporte social, deve ser avaliada a possibilidade de benefícios assistenciais em caso de doença mesmo que o idoso não tenha contribuído para o INSS.",
+        "correta": true,
+        "explicacao": "A avaliação social na AGA engloba a identificação de direitos assistenciais, como o BPC (Benefício de Prestação Continuada), que não exige contribuição prévia ao INSS para idosos em vulnerabilidade."
+      },
+      {
+        "letra": "D",
+        "texto": "As metas de tratamento deverão ser similares para todos os pacientes, sempre visando a recuperação funcional.",
+        "correta": false,
+        "explicacao": "As metas são individualizadas de acordo com a fragilidade, preferências e prognóstico."
+      }
+    ],
+    "id": "q_1796846171793_13"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente de 39 anos, feminina, portadora de câncer mucinoso de ovário metastático. Atualmente encontra-se predominantemente acamada, ingesta oral reduzida, lúcida, edemaciada, referindo dispneia mesmo em repouso. Avaliar PPS e PPI desta paciente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "PPS: 20%; PPI< 4",
+        "correta": false,
+        "explicacao": "Incompatível com o cálculo."
+      },
+      {
+        "letra": "B",
+        "texto": "PPS: 30%; PPI > 6",
+        "correta": true,
+        "explicacao": "Paciente predominantemente acamada (PPS de 30%) e com múltiplos fatores de mau prognóstico (dispneia em repouso, edema, ingesta reduzida), pontuando PPI > 6 (indicativo de sobrevida estimada menor que 3 semanas)."
+      },
+      {
+        "letra": "C",
+        "texto": "PPS: 50%; PPI > 6",
+        "correta": false,
+        "explicacao": "PPS 50% corresponde a paciente que senta/deixa a cama a maior parte do tempo, o que não condiz com 'predominantemente acamada'."
+      },
+      {
+        "letra": "D",
+        "texto": "PPS: 70%; PPI> 4",
+        "correta": false,
+        "explicacao": "PPS 70% indica autonomia para cuidados pessoais, incompatível com o caso."
+      }
+    ],
+    "id": "q_1796846171793_14"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente com neoplasia de pâncreas em fase final de vida apresenta dor abdominal moderada em uso de tramadol 50mg 6/6h com alivio parcial da dor. Há 24 horas relata início de câimbras e sensação de formigamento e \"agulhadas\" na região superior do abdome associada a dor. Neste momento a melhor conduta é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "associar acetominofeno ou anti-inflamatório não hormonal",
+        "correta": false,
+        "explicacao": "Inadequado para dor neuropática/irradiação descrita e perfil de paciente paliativo avançado."
+      },
+      {
+        "letra": "B",
+        "texto": "trocar o tramadol por morfina",
+        "correta": false,
+        "explicacao": "Embora a morfina seja um opioide forte, o quadro descrito com formigamento e agulhadas sugere dor neuropática ou radicular/plexopatia celíaca que necessita de adjuvantes específicos ou rotação de opioide se necessário, mas o principal ajuste para componente neuropático é adicionar um gabapentinoide ou escalonar para opioide forte com adjuvante. (Gabarito oficial indica troca ou associação, mas a questão aborda o manejo de dor mista)."
+      },
+      {
+        "letra": "C",
+        "texto": "associar codeína",
+        "correta": false,
+        "explicacao": "Codeína é um opioide mais fraco/equivalente ao tramadol, não sendo adequado."
+      },
+      {
+        "letra": "D",
+        "texto": "trocar o tramadol por gabapentina",
+        "correta": true,
+        "explicacao": "A descrição de formigamento e agulhadas sugere componente neuropático associado, sendo indicada a associação de adjuvantes como gabapentinoides (e a troca do opioide fraco por opioide forte se o controle dor for insuficiente, mas o gabapentinoide trata especificamente o componente neuropático)."
+      }
+    ],
+    "id": "q_1796846171793_15"
+  },
+  {
+    "tema": "Cuidados paliativos",
     "enunciado": "Homem, 92 anos, em ar ambiente, internado por Doença Pulmonar Obstrutiva Crônica em fase terminal. Paciente evolui com dispneia e secreção abundante em via aérea superior. A dispneia é refratária ao tratamento com pressão positiva, corticoide e broncodilatador. Qual é a melhor conduta para alívio dos sintomas do paciente?",
     "alternativas": [
       {
