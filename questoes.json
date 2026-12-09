@@ -1,6 +1,334 @@
 [
   {
     "tema": "Cuidados paliativos",
+    "enunciado": "Uma paciente de 88 anos de idade apresenta quadro avançado de carcinomatose por neoplasia de pâncreas. Encontra-se com importante caquexia e alternando períodos confusionais. Em visita médica, uma vez que a paciente já compreendeu que não há nenhuma proposta de cura, foi discutida a introdução de cuidados paliativos. Com base nesse caso hipotético, assinale a alternativa correta quanto à introdução dos cuidados paliativos.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Trata-se de uma decisão unilateral da equipe médica, independentemente do posicionamento familiar da paciente.",
+        "correta": false,
+        "explicacao": "Incorreta. A introdução de cuidados paliativos não deve ser uma decisão unilateral, exigindo comunicação aberta, compartilhada e alinhamento com a família e a paciente."
+      },
+      {
+        "letra": "B",
+        "texto": "A hipodermóclise pode ser uma alternativa para a infusão de medicamentos, reduzindo o sofrimento relacionado a múltiplas tentativas de punção venosa.",
+        "correta": true,
+        "explicacao": "Correta. A hipodermóclise é uma via excelente e segura para administração de medicamentos e hidratação em pacientes em cuidados paliativos, reduzindo o desconforto de punções venosas repetidas."
+      },
+      {
+        "letra": "C",
+        "texto": "Baseia-se exclusivamente em uso de analgésicos opioides.",
+        "correta": false,
+        "explicacao": "Incorreta. Os cuidados paliativos abrangem uma abordagem multidimensional que vai muito além do uso de opioides, incluindo suporte psicológico, social, espiritual e controle de diversos outros sintomas."
+      },
+      {
+        "letra": "D",
+        "texto": "Só poderão ser introduzidos porque se trata de uma doença oncológica em fase terminal, não havendo outras indicações para a paliação.",
+        "correta": false,
+        "explicacao": "Incorreta. Os cuidados paliativos são indicados para qualquer doença grave e ameaçadora da vida, tanto oncológicas quanto não oncológicas, e podem ser iniciados precocemente."
+      },
+      {
+        "letra": "E",
+        "texto": "Só poderão ser instituídos em hospitais que tenham equipes exclusivas para cuidados paliativos.",
+        "correta": false,
+        "explicacao": "Incorreta. Cuidados paliativos podem e devem ser aplicados por qualquer equipe de saúde capacitada, em diferentes níveis de atenção (hospitalar, ambulatorial ou domiciliar)."
+      }
+    ],
+    "id": "q_1796846554891_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 66 anos, está em acompanhamento ambulatorial por adenocarcinoma pancreático com metástases hepáticas e ósseas. Há 9 meses, iniciou segunda linha de quimioterapia paliativa. Apesar do tratamento, a doença progrediu rapidamente nesse período. Adicionalmente, sua funcionalidade sofreu mudança significativa: era totalmente ativo (ECOG 0) e agora, embora consiga manter o autocuidado e deambulação, está incapaz de realizar suas atividades laborais e domésticas (ECOG 3). No retorno atual, o paciente questiona sobre as possibilidades de tratamento e sua inclusão em um estudo clínico para novos medicamentos. Quais ações devem ser adotadas no caso?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Adiar a comunicação sobre a progressão da doença, pois a perda de funcionalidade do paciente é recente e pode influenciar sua compreensão da gravidade.",
+        "correta": false,
+        "explicacao": "Incorreta. O paciente demonstra lucidez e direito à informação clara sobre sua condição e prognóstico."
+      },
+      {
+        "letra": "B",
+        "texto": "Explorar as expectativas do paciente e sua percepção da doença, para avaliar seu grau de entendimento e alinhamento com a equipe médica.",
+        "correta": true,
+        "explicacao": "Correta. É fundamental compreender o que o paciente sabe, sente e espera antes de redefinir o plano terapêutico e discutir limites e opções."
+      },
+      {
+        "letra": "C",
+        "texto": "Informar que não há eficácia comprovada para outros tratamentos e que, a partir deste momento, há indicação exclusiva de cuidados paliativos.",
+        "correta": false,
+        "explicacao": "Incorreta. A comunicação deve ser empática e aberta à discussão conjunta, sem impor diretrizes de forma abrupta."
+      },
+      {
+        "letra": "D",
+        "texto": "Convocar a família para explicar a ausência de resposta aos tratamentos convencionais e discutir os riscos e benefícios das alternativas experimentais.",
+        "correta": false,
+        "explicacao": "Incorreta. O paciente deve ser o principal interlocutor, pois mantém capacidade decisória preservada."
+      },
+      {
+        "letra": "E",
+        "texto": "Inscrever o paciente imediatamente em um estudo clínico sem necessidade de discutir detalhes devido à urgência do caso.",
+        "correta": false,
+        "explicacao": "Incorreta. A inclusão em estudos clínicos exige consentimento esclarecido detalhado, além de avaliar a performance status do paciente."
+      }
+    ],
+    "id": "q_1796846554891_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Cuidado paliativo não é um diagnóstico, não é estático e não é algo que o paciente é ou não é. Trata-se de uma abordagem com foco no alívio e prevenção de sofrimentos multidimensionais. A assistência e utilização dos recursos em UTI de forma otimizada dependem dos Cuidados Paliativos, pois estes minimizam o desconforto e alinham os valores do paciente à terapia tecnicamente adequada e proporcional. Sobre a limitação ou adequação do esforço terapêutico (LET) no cenário de pacientes gravemente doentes e em terminalidade da vida, assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A LET visa a realizar a distanásia",
+        "correta": false,
+        "explicacao": "Incorreta. A distanásia é a obstinação terapêutica, o oposto do que busca a LET."
+      },
+      {
+        "letra": "B",
+        "texto": "A LET visa a proporcionar a eutanásia",
+        "correta": false,
+        "explicacao": "Incorreta. Eutanásia é a abreviação intencional da vida, prática ilegal no Brasil. A LET visa a ortotanásia."
+      },
+      {
+        "letra": "C",
+        "texto": "A LET visa a estabelecer a ortotanásia",
+        "correta": true,
+        "explicacao": "Correta. A limitação ou adequação do esforço terapêutico visa a permitir a morte no tempo certo, evitando tratamentos fúteis e garantindo conforto (ortotanásia)."
+      },
+      {
+        "letra": "D",
+        "texto": "A LET pode ser aplicada se os familiares assinarem termo de consentimento",
+        "correta": false,
+        "explicacao": "Incorreta. A decisão de LET baseia-se em critérios técnicos, no prognóstico e nos desejos expressos do paciente (ou representados por sua família), não se resumindo à assinatura de um formulário isolado."
+      }
+    ],
+    "id": "q_1796846554891_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 74a, em cuidados paliativos por fibrose pulmonar idiopática, queixa-se de piora da falta de ar nas últimas semanas. Nega tosse ou febre. Está acamado e recebe oxigênio por cateter 4L/minuto. Exame físico: regular estado geral, emagrecido. FR=26irpm, FC=104bpm, PA=102/64mmHg, saturação de oxigênio=94% Pulmões: estertores em velcro em bases. NESTE MOMENTO, A CONDUTA PARA MELHORAR O CONFORTO DO PACIENTE É:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ventilação mecânica não invasiva com cateter nasal de alto fluxo.",
+        "correta": false,
+        "explicacao": "Incorreta. Medidas invasivas ou de alta complexidade em pacientes em cuidados paliativos com doença avançada e irreversível costumam ser desproporcionais e fúteis."
+      },
+      {
+        "letra": "B",
+        "texto": "Prescrever salbutamol spray 4/4h.",
+        "correta": false,
+        "explicacao": "Incorreta. O quadro é de fibrose pulmonar idiopática (doença restritiva), onde broncodilatadores não possuem eficácia comprovada para alívio da dispneia."
+      },
+      {
+        "letra": "C",
+        "texto": "Aumentar aporte de oxigênio para 6 litros/minuto.",
+        "correta": false,
+        "explicacao": "Incorreta. O paciente já se encontra com saturação adequada (94%), indicando que a dispneia é refratária e não decorre primariamente de hipoxemia pura."
+      },
+      {
+        "letra": "D",
+        "texto": "Prescrever morfina por via oral.",
+        "correta": true,
+        "explicacao": "Correta. O tratamento de escolha para dispneia refratária em cuidados paliativos, independentemente da causa, é o uso de opioides em baixas doses (como a morfina)."
+      }
+    ],
+    "id": "q_1796846554891_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um paciente de 79 anos é portador de DPOC com volume expiratório forçado no primeiro segundo (VEF1) de 30%. É tabagista ativo, apresenta dispneia em repouso, apresenta redução da ingesta alimentar e emagreceu 10 kg no último ano (o índice de massa corporal atual é de 18 kg/m2). Nos últimos seis meses esteve internado três vezes devido à exacerbação da doença, e atualmente passa a maior parte do dia sentado ou deitado e necessita de auxílio quase completo para cuidados de higiene e de alimentação. É lúcido e há três meses redigiu, conjuntamente com sua médica assistente, um documento de diretiva antecipada de vontade (DAV) onde especifica que não deseja ser entubado ou receber reanimação cardiopulmonar em caso de piora clínica e proximidade da morte. Assinale a alternativa correta diante do quadro descrito no enunciado 3.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A expectativa de sobrevida do paciente em cinco anos é maior que 50%.",
+        "correta": false,
+        "explicacao": "Incorreta. Trata-se de paciente com DPOC avançada, caquexia e múltiplas internações recentes, cujo prognóstico em médio/longo prazo é reservado."
+      },
+      {
+        "letra": "B",
+        "texto": "O paciente apresenta uma funcionalidade de 40% de acordo com a Palliative Performance Scale (PPS).",
+        "correta": true,
+        "explicacao": "Correta. A descrição de passar a maior parte do dia na cama/sentado, com dependência para grande parte dos cuidados e ingesta reduzida, corresponde a uma PPS em torno de 40%."
+      },
+      {
+        "letra": "C",
+        "texto": "A recuperação do status nutricional do paciente é o principal fator que pode melhorar a expectativa de sobrevida do paciente.",
+        "correta": false,
+        "explicacao": "Incorreta. A caquexia refratária na DPOC avançada faz parte da história natural da doença e não é reversível por suporte nutricional isolado."
+      },
+      {
+        "letra": "D",
+        "texto": "O uso de opioides no tratamento da dispneia é contraindicado.",
+        "correta": false,
+        "explicacao": "Incorreta. Os opioides em baixas doses são a base para o tratamento da dispneia refratária na DPOC em cuidados paliativos."
+      },
+      {
+        "letra": "E",
+        "texto": "O VEF1 baixo é fator preditivo isolado de mau prognóstico em seis meses.",
+        "correta": false,
+        "explicacao": "Incorreta. O VEF1 isolado é um marcador funcional, mas o prognóstico é avaliado pelo conjunto de comorbidades, frequência de internações, estado nutricional e funcionalidade global."
+      }
+    ],
+    "id": "q_1796846554891_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Durante um atendimento médico domiciliar a um homem de 86 anos, os seguintes dados são obtidos em conversa com familiares: o paciente é portador de doença de Alzheimer há 11 anos e é totalmente dependente para as atividades básicas de vida diária há 3 anos. A equipe constata que o paciente está provavelmente com sepse secundária à infecção pulmonar e necessita transferir o paciente para o hospital. Um dos filhos fala que o paciente escreveu uma diretiva antecipada de vontade (DAV) há 10 anos e não desejava ser levado ao PS ou ser internado em condição semelhante a esta. O filho não consegue encontrar o documento. Outra filha quer que seu pai seja transferido para o PS. A conduta mais apropriada, considerando-se a DAV, é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "seguir a DAV conforme falou o filho, esclarecer aos familiares e manter o idoso no domicílio.",
+        "correta": true,
+        "explicacao": "Correta. As vontades previamente expressas pelo paciente, ainda que relatadas verbalmente por um familiar de confiança quando não há o documento escrito físico imediato, devem ser consideradas, priorizando o conforto e evitando intervenções fúteis."
+      },
+      {
+        "letra": "B",
+        "texto": "transferir o paciente para o PS, uma vez que é necessário ter a DAV impressa.",
+        "correta": false,
+        "explicacao": "Incorreta. A ausência do documento físico não invalida o princípio ético de respeitar a autonomia e os desejos conhecidos do paciente em fim de vida."
+      },
+      {
+        "letra": "C",
+        "texto": "discutir com a família medidas de eutanásia, já que a DAV é regulamentada por resolução do Conselho Federal de Medicina.",
+        "correta": false,
+        "explicacao": "Incorreta. Eutanásia é ilegal e o conceito não se aplica à conduta de conforto e respeito às DAVs (que buscam a ortotanásia)."
+      },
+      {
+        "letra": "D",
+        "texto": "transferir o paciente para o PS, já que não há consenso entre os familiares e um deles expressa este desejo.",
+        "correta": false,
+        "explicacao": "Incorreta. O foco deve ser o melhor interesse e a vontade do paciente, não a divergência familiar."
+      }
+    ],
+    "id": "q_1796846554891_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "No manejo de pacientes em cuidados paliativos exclusivos com hipersecreção de vias aéreas (“sororoca”), o tratamento mais adequado inicialmente é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Aspirações frequentes de vias aéreas; atropina.",
+        "correta": false,
+        "explicacao": "Incorreta. Aspirações frequentes e profundas causam grande desconforto e estresse ao paciente em processo ativo de morte."
+      },
+      {
+        "letra": "B",
+        "texto": "Posicionamento do paciente em decúbito lateral; hioscina.",
+        "correta": true,
+        "explicacao": "Correta. O reposicionamento (decúbito lateral) ajuda na drenagem das secreções e o uso de anticolinérgicos (como hioscina ou escopolamina) reduz a produção de secreções das vias aéreas superiores."
+      },
+      {
+        "letra": "C",
+        "texto": "Aspirações frequentes de vias aéreas; furosemida.",
+        "correta": false,
+        "explicacao": "Incorreta. A furosemida não trata a hipersecreção de vias aéreas superiores do fim de vida e aspirações frequentes são desconfortáveis."
+      },
+      {
+        "letra": "D",
+        "texto": "Posicionamento do paciente em decúbito lateral; N-acetilcisteína.",
+        "correta": false,
+        "explicacao": "Incorreta. N-acetilcisteína pode mobilizar ainda mais secreções e não é a droga antissecretória de escolha."
+      }
+    ],
+    "id": "q_1796846554891_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 60 anos com neoplasia de estômago avançada, em cuidados paliativos com perspectiva de sobrevida de no máximo 6 meses, apresenta-se emagrecido com o índice de massa corporal de 15 kg/m2. Está consciente, orientado, acamado, necessitando de auxílio dos familiares para os cuidados diários. Alimenta-se apenas de picolé de frutas e um pouco de suco, perfazendo no máximo 400 kcal/dia. Desde o início do tratamento expressou o seu desejo de não ser alimentado por sonda nasoenteral. Nesse momento, deve-se",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Iniciar nutrição parenteral que permite oferta calórica e proteica, sem o desconforto da sonda nasoenteral.",
+        "correta": false,
+        "explicacao": "Incorreta. Nutrição parenteral em pacientes terminais traz mais riscos do que benefícios e não prolonga a vida com qualidade."
+      },
+      {
+        "letra": "B",
+        "texto": "Insistir na passagem da sonda nasoenteral, visto que possui menos complicações do que a nutrição parenteral, e seu estado piorará muito se não se alimentar adequadamente.",
+        "correta": false,
+        "explicacao": "Incorreta. Violar o desejo expresso do paciente de não usar sonda vai contra a autonomia."
+      },
+      {
+        "letra": "C",
+        "texto": "Respeitar a autonomia do paciente e manter a alimentação de conforto, pela via oral, conforme aceitação.",
+        "correta": true,
+        "explicacao": "Correta. A anorexia da fase terminal é refratária a suportes artificiais agressivos. Deve-se respeitar a vontade do paciente e focar no conforto e oferta de pequenos prazeres alimentares por via oral."
+      },
+      {
+        "letra": "D",
+        "texto": "Realizar gastrostomia por permitir alimentação enteral, sem o desconforto da sonda ou os riscos da nutrição parenteral.",
+        "correta": false,
+        "explicacao": "Incorreta. Procedimentos invasivos para suporte nutricional artificial não são indicados na terminalidade quando o paciente os rejeita."
+      }
+    ],
+    "id": "q_1796846554891_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 83 anos, acamada, completamente dependente para o autocuidado, foi admitida na enfermaria devido à desidratação grave, sem possibilidade de acesso venoso. Optou-se por hipodermóclise. O volume máximo que pode ser infundido em 24 horas é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "1 litro em 1 sítio.",
+        "correta": false,
+        "explicacao": "Incorreta. É possível infundir volumes maiores por sítio com segurança."
+      },
+      {
+        "letra": "B",
+        "texto": "2 litros em 1 sítio.",
+        "correta": false,
+        "explicacao": "Incorreta. O limite máximo recomendado por sítio de punção em 24 horas geralmente é de 1 a 1,5 litro para evitar edema local excessivo."
+      },
+      {
+        "letra": "C",
+        "texto": "3 litros em 2 sítios.",
+        "correta": true,
+        "explicacao": "Correta. Utilizando mais de um sítio de punção simultaneamente na hipodermóclise, é possível administrar com segurança até cerca de 3 litros em 24 horas."
+      },
+      {
+        "letra": "D",
+        "texto": "4 litros em 2 sítios.",
+        "correta": false,
+        "explicacao": "Incorreta. 4 litros excede a capacidade de absorção segura por dois sítios na hipodermóclise padrão."
+      }
+    ],
+    "id": "q_1796846554891_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 62 anos de idade, com diagnóstico de glioblastoma multiforme há 10 meses, previamente tratado com cirurgia, radioterapia e quimioterapia com temozolomida, comparece ao ambulatório com quadro de cefaleia intensa, piora progressiva nas últimas semanas, associada a episódios de confusão mental, estando estrito ao leito ou na cadeira de rodas todo o tempo. O exame neurológico revela hemiparesia direita e papiledema. A família relata que o paciente se tornou mais sonolento e não consegue se alimentar. A ressonância magnética recente mostra crescimento tumoral significativo com edema peritumoral. Com base na Escala de Performance da Eastern Cooperative Oncology Group (ECOG), a classificação funcional paciente é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "ECOG 0.",
+        "correta": false,
+        "explicacao": "Incorreta. ECOG 0 indica paciente totalmente ativo e sem restrições."
+      },
+      {
+        "letra": "B",
+        "texto": "ECOG 1.",
+        "correta": false,
+        "explicacao": "Incorreta. ECOG 1 indica restrição em atividades físicas extenuantes, mas ambulatorial."
+      },
+      {
+        "letra": "C",
+        "texto": "ECOG 4.",
+        "correta": true,
+        "explicacao": "Correta. O paciente está completamente incapacitado, confinado à cama ou cadeira de rodas o tempo todo e incapaz de realizar qualquer autocuidado, o que define ECOG 4."
+      },
+      {
+        "letra": "D",
+        "texto": "ECOG 5.",
+        "correta": false,
+        "explicacao": "Incorreta. ECOG 5 corresponde a óbito."
+      }
+    ],
+    "id": "q_1796846554891_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
     "enunciado": "Paciente masculino de 55 anos é avaliado após se firmar diagnóstico de glioblastoma multiforme irressecável. Ele apresenta boa performance, com escala de Karnofsky = 90, sendo capaz de desenvolver normalmente suas atividades de vida diária. Não apresenta sintomas, exceto cefaleia leve. Não apresenta outras comorbidades e não faz uso de medicamentos. Sinais vitais dentro da normalidade. Exame físico sem particularidades, incluindo exame neurológico. Ele tem interesse em realizar todas as opções terapêuticas possíveis. Cuidados paliativos devem iniciar:",
     "alternativas": [
       {
