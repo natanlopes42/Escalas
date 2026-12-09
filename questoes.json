@@ -1,6 +1,507 @@
 [
   {
     "tema": "Cuidados paliativos",
+    "enunciado": "Uma paciente com câncer de mama em estágio inicial recusa o tratamento proposto (cirurgia e quimioterapia) porque prefere fazer um tratamento alternativo baseado em florais e fitoterápicos. Retorna após um ano com o tumor em um estágio mais avançado. Qual a conduta em relação ao acompanhamento desta paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O médico deve se recusar a receber esta paciente de volta, uma vez que a recusa do tratamento inicial piorou muito o prognóstico do caso",
+        "correta": false,
+        "explicacao": "Incorreto. O médico não deve abandonar o paciente por escolhas prévias divergentes."
+      },
+      {
+        "letra": "B",
+        "texto": "O médico deve pedir à paciente que assine um documento isentando o médico de toda a responsabilidade sobre uma eventual piora do quadro",
+        "correta": false,
+        "explicacao": "Incorreto. Termos de isenção de responsabilidade médica ampla não possuem validade ética ou legal."
+      },
+      {
+        "letra": "C",
+        "texto": "A paciente deve ser recebida normalmente e o tratamento reprogramado para o estágio atual da sua doença",
+        "correta": true,
+        "explicacao": "Correto. O paciente tem direito de retornar e receber o suporte terapêutico adequado ao seu estado atual."
+      },
+      {
+        "letra": "D",
+        "texto": "A paciente deve ser recebida normalmente mas avisada de que uma nova recusa implicará na impossibilidade de um novo retorno",
+        "correta": false,
+        "explicacao": "Incorreto. O profissional de saúde deve manter a porta aberta ao diálogo e à assistência, respeitando a autonomia do paciente."
+      }
+    ],
+    "id": "q_1796846475472_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Enedina, 60 anos, possui diagnóstico de câncer de mama triplo negativo metastático. O tumor é proveniente da mama direita e gerou múltiplos nódulos pulmonares. Paciente com queda progressiva da funcionalidade e do status nutricional nos últimos três meses, restrita ao leito, sem possibilidade de cirurgia, quimioterapia ou radioterapia. Evoluiu com dispneia progressiva neste período sem causas reversíveis aparentes. Em caso de insuficiência respiratória, assinale a alternativa mais apropriada em relação à indicação de intubação orotraqueal para esta paciente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O médico possui a obrigação de garantir o direito do paciente à vida, logo a intubação orotraqueal deve ser realizada.",
+        "correta": false,
+        "explicacao": "Incorreto. Em pacientes em fim de vida com doença avançada e irreversível, procedimentos invasivos fúteis devem ser evitados."
+      },
+      {
+        "letra": "B",
+        "texto": "O médico deve respeitar o direito do paciente e de sua família à autodeterminação - eles devem decidir se a intubação será realizada sem considerar a opinião do profissional.",
+        "correta": false,
+        "explicacao": "Incorreto. Tratamentos fúteis ou potencialmente inapropriados não são obrigatórios e não devem ser impostos, mesmo a pedido da família."
+      },
+      {
+        "letra": "C",
+        "texto": "Diante da irreversibilidade da doença, o médico deve se posicionar contrário à intubação em conversa franca sobre prognóstico com paciente e familiares.",
+        "correta": true,
+        "explicacao": "Correto. A intubação é inadequada em cenários de terminalidade irreversível e o médico tem o dever de orientar contra condutas fúteis."
+      },
+      {
+        "letra": "D",
+        "texto": "A intubação orotraqueal é um procedimento médico, como não há indicação de intubação para doenças terminais, não é necessário discutir a realização deste procedimento com paciente e familiares.",
+        "correta": false,
+        "explicacao": "Incorreto. A comunicação franca e o alinhamento de expectativas com o paciente e familiares são fundamentais."
+      }
+    ],
+    "id": "q_1796846475472_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente de 75 anos portador de neoplasia de próstata com metástase óssea, lesões líticas em coluna lombar e arcos costais. Faz acompanhamento ambulatorial, em programação de orquiectomia. Está em uso de codeína 30mg de 6 em 6 horas para analgesia. Procura a emergência com queixa de constipação e dor lombar de intensidade 8 em 10. A conduta adequada em relação a analgesia, além da prescrição de laxativo, é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Aumentar codeína para 60mg de 6 em 6 horas e associar dipirona.",
+        "correta": false,
+        "explicacao": "Incorreto. A codeína é um opioide fraco que já atingiu limite e a dor é intensa (8/10), exigindo escalonamento para opioide forte."
+      },
+      {
+        "letra": "B",
+        "texto": "Trocar codeína por morfina 5mg de 4 em 4 horas e associar dipirona.",
+        "correta": true,
+        "explicacao": "Correto. Diante de dor forte refratária a opioide fraco (codeína), indica-se a rotação para opioide forte (morfina) associada a analgésicos simples."
+      },
+      {
+        "letra": "C",
+        "texto": "Trocar codeína por tramadol 50mg de 6 em 6 horas e associar anti-inflamatório.",
+        "correta": false,
+        "explicacao": "Incorreto. O tramadol também é um opioide fraco, inadequado para dor de intensidade 8/10."
+      },
+      {
+        "letra": "D",
+        "texto": "Trocar codeína por metadona 20mg de 12 em 12 horas e associar pregabalina e dipirona.",
+        "correta": false,
+        "explicacao": "Incorreto. Iniciar metadona em dose alta (20mg 12/12h) sem tolerância prévia a opioides fortes representa risco grave de intoxicação."
+      }
+    ],
+    "id": "q_1796846475472_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Os cuidados paliativos são ferramentas essenciais para médicos assistentes das mais diversas áreas no âmbito do Sistema Único de Saúde (SUS). Com base neste contexto, analise as afirmativas abaixo: I - Todo e qualquer paciente que possui doença crônica ou ameaçadora à vida pode se beneficiar com os cuidados paliativos. II - Devido à complexidade dos cuidados paliativos, estes não devem ser incentivados no âmbito da atenção básica, por se tratarem de pacientes em fase final de vida. III - Embora tenha avanços no âmbito do SUS, através da Resolução número 41/2018 do Ministério da Saúde, a avaliação para cuidados paliativos deve ser evitada no departamento de emergência. A alternativa que apresenta todas as afirmativas corretas é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "I, II e III.",
+        "correta": false,
+        "explicacao": "Incorreto. Apenas a afirmativa I está correta."
+      },
+      {
+        "letra": "B",
+        "texto": "II e III.",
+        "correta": false,
+        "explicacao": "Incorreto. As afirmativas II e III estão incorretas."
+      },
+      {
+        "letra": "C",
+        "texto": "I e II.",
+        "correta": false,
+        "explicacao": "Incorreto. A afirmativa II está incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "I.",
+        "correta": true,
+        "explicacao": "Correto. O item I é verdadeiro (pacientes com doenças ameaçadoras da vida beneficiam-se do cuidado paliativo precoce). II é falso (a atenção básica é fundamental para o acompanhamento). III é falso (a emergência é um local frequente e oportuno de triagem para cuidados paliativos)."
+      },
+      {
+        "letra": "E",
+        "texto": "III.",
+        "correta": false,
+        "explicacao": "Incorreto. A afirmativa III é falsa."
+      }
+    ],
+    "id": "q_1796846475472_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 49 anos é hospitalizado por uma história de 4 dias de náuseas, vômitos, fadiga e desidratação. Ele tem adenocarcinoma de esôfago localmente avançado e está sendo submetido à radioterapia e quimioterapia (carboplatina e paclitaxel) neoadjuvantes. A radioterapia é administrada diariamente, e a quimioterapia uma vez por semana. Em relação às náuseas e vômitos desse paciente, a conduta de escolha é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "haloperidol.",
+        "correta": false,
+        "explicacao": "Incorreto. Haloperidol é mais indicado para náuseas de origem metabólica ou induzidas por opioides/obstrução."
+      },
+      {
+        "letra": "B",
+        "texto": "mirtazapina.",
+        "correta": false,
+        "explicacao": "Incorreto. Mirtazapina é um antidepressivo tetracíclico utilizado como adjuvante em casos refratários ou caquexia, mas não é a primeira escolha."
+      },
+      {
+        "letra": "C",
+        "texto": "ondansetrona.",
+        "correta": true,
+        "explicacao": "Correto. Antagonistas dos receptores 5-HT3 (como a ondansetrona) são os medicamentos de primeira escolha para náuseas e vômitos induzidos por quimioterapia (especialmente com platina)."
+      },
+      {
+        "letra": "D",
+        "texto": "olanzapina.",
+        "correta": false,
+        "explicacao": "Incorreto. Embora usada em náuseas refratárias ou quimio-induzidas, a ondansetrona e os antieméticos específicos são o padrão inicial."
+      },
+      {
+        "letra": "E",
+        "texto": "ziprasidona.",
+        "correta": false,
+        "explicacao": "Incorreto. Antipsicótico sem indicação primária como antiemético."
+      }
+    ],
+    "id": "q_1796846475472_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente de 58 anos, casado, 3 filhos, com câncer de pulmão metastático para fígado e ossos, mas com sintomas controlados. Ainda em tratamento quimioterápico. Chega no seu consultório com aparência deprimida. Quando perguntado como está, ele responde “minha vida não tem mais sentido, não tenho mais motivos para ficar bem”. Qual seria a melhor conduta nesta situação?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Explicar para o paciente sobre o seu prognostico e estimulá-lo a procurar ajuda emocional e apoio familiar.",
+        "correta": false,
+        "explicacao": "Incorreto. Apenas explicar o prognóstico sem acolhimento e suporte ativo é insuficiente diante de ideação depressiva ou sofrimento agudo."
+      },
+      {
+        "letra": "B",
+        "texto": "Orientar o paciente sobre a possibilidade de que a depressão está associada à quimioterapia, orientando interromper o tratamento por não mais resolver o problema",
+        "correta": false,
+        "explicacao": "Incorreto. Interromper arbitrariamente o tratamento sem discussão aprofundada não é a conduta ideal."
+      },
+      {
+        "letra": "C",
+        "texto": "Conversar com o paciente sobre as coisas que ele fazia que eram importantes e ver o que ele poderia fazer, estimulando a criação uma \"lista de desejos\"",
+        "correta": true,
+        "explicacao": "Correto. Abordagens centradas no significado, resgate de valores e projetos viáveis ajudam a resgatar o sentido e a dignidade do paciente."
+      },
+      {
+        "letra": "D",
+        "texto": "Indicar internação hospitalar, com uso de antidepressivo, solicitação de exames complementares e interromper a quimioterapia momentaneamente",
+        "correta": false,
+        "explicacao": "Incorreto. Internação psiquiátrica imediata não é obrigatória sem risco iminente de suicídio; o suporte ambulatorial empático é prioritário."
+      }
+    ],
+    "id": "q_1796846475472_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Uma mulher de 76 anos, portadora de neoplasia de pulmão avançada, internada no Hospital de Base, há 30 dias, devido pneumonia, evolui com piora da função renal, devido ao uso de amicacina e polimixina. Está internada com a equipe dos cuidados paliativos. Sua ureia é de 240 mg/dl com creatinina sérica de 5,0 mg/dl e acidose metabólica. A equipe da interconsulta é chamada para avaliar essa paciente. Assinale a resposta correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A paciente deve realizar diálise peritoneal.",
+        "correta": false,
+        "explicacao": "Incorreto. Diálise não está indicada em pacientes com doença oncológica avançada em cuidados paliativos exclusivos com disfunção terminal."
+      },
+      {
+        "letra": "B",
+        "texto": "Deve ser iniciar hemodiálise o mais urgente possível.",
+        "correta": false,
+        "explicacao": "Incorreto. Medidas dialíticas em pacientes terminais configuram obstinação terapêutica (distanásia)."
+      },
+      {
+        "letra": "C",
+        "texto": "A paciente deve ser tratada conservadoramente, evitando bicarbonato e prescrevendo reposição com soro fisiológico.",
+        "correta": false,
+        "explicacao": "Incorreto. Soro fisiológico abundante pode piorar a congestão em pacientes paliativos."
+      },
+      {
+        "letra": "D",
+        "texto": "A paciente deve ser tratada conservadoramente, sem terapia renal substitutiva.",
+        "correta": true,
+        "explicacao": "Correto. O manejo é estritamente conservador e focado no conforto, evitando procedimentos invasivos fúteis."
+      }
+    ],
+    "id": "q_1796846475472_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um paciente apresenta-se, pela escala de performance paliativa (PPS), totalmente acamado, incapacitado para atividades laborativas, com doença extensa, dependência completa, ingestão limitada a colheradas e períodos de confusão mental. Com base nesse caso hipotético, é correto afirmar que o prognóstico do paciente é de sobrevida inferior a",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "nove semanas.",
+        "correta": false,
+        "explicacao": "Incorreto. A descrição corresponde a um PPS muito baixo (ao redor de 10-20%), com sobrevida estimada em dias a poucas semanas."
+      },
+      {
+        "letra": "B",
+        "texto": "sete semanas.",
+        "correta": false,
+        "explicacao": "Incorreto. A estimativa de sobrevida para PPS extremamente baixos é mais curta."
+      },
+      {
+        "letra": "C",
+        "texto": "cinco semanas.",
+        "correta": false,
+        "explicacao": "Incorreto. Sobrevida superestimada para o quadro clínico apresentado."
+      },
+      {
+        "letra": "D",
+        "texto": "três semanas.",
+        "correta": true,
+        "explicacao": "Correto. Pacientes com PPS muito reduzido (geralmente <= 20%) apresentam expectativa de sobrevida inferior a 3 semanas."
+      },
+      {
+        "letra": "E",
+        "texto": "uma semana.",
+        "correta": false,
+        "explicacao": "Incorreto. Embora possível, o marco clássico de corte para prognósticos de dias a semanas inclui a faixa de até 3 semanas."
+      }
+    ],
+    "id": "q_1796846475472_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um paciente de 79 anos é portador de DPOC com volume expiratório forçado no primeiro segundo (VEF1) de 30%. É tabagista ativo, apresenta dispneia em repouso, apresenta redução da ingesta alimentar e emagreceu 10 kg no último ano (o índice de massa corporal atual é de 18 kg/m2). Nos últimos seis meses esteve internado três vezes devido à exacerbação da doença, e atualmente passa a maior parte do dia sentado ou deitado e necessita de auxílio quase completo para cuidados de higiene e de alimentação. É lúcido e há três meses redigiu, conjuntamente com sua médica assistente, um documento de diretiva antecipada de vontade (DAV) onde especifica que não deseja ser entubado ou receber reanimação cardiopulmonar em caso de piora clínica e proximidade da morte. Em relação ao quadro clínico 3, imagine que o paciente foi internado com quadro de desconforto respiratório e confusão mental associadas à exacerbação da doença de base. Assinale a alternativa correta quanto à propriedade do cumprimento das diretrizes avançadas de vontade (DAV).",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Respeitar a DAV do paciente seria juridicamente equivalente à eutanásia.",
+        "correta": false,
+        "explicacao": "Incorreto. Cumprir a vontade expressa de recusa a tratamentos fúteis é ortotanásia, não eutanásia."
+      },
+      {
+        "letra": "B",
+        "texto": "Um parecer jurídico deve ser solicitado antes do cumprimento da DAV.",
+        "correta": false,
+        "explicacao": "Incorreto. A DAV válida e elaborada por paciente lúcido deve ser respeitada pela equipe médica sem necessidade de aval jurídico prévio."
+      },
+      {
+        "letra": "C",
+        "texto": "Desde que não esteja em desacordo com os ditames do Código de Ética Médica, a DAV deve ser cumprida em respeito à autonomia do paciente.",
+        "correta": true,
+        "explicacao": "Correto. As diretivas antecipadas de vontade refletem a autonomia do paciente e devem ser acatadas, desde que alinhadas aos princípios éticos."
+      },
+      {
+        "letra": "D",
+        "texto": "A presença de confusão mental invalida a DAV já que não é possível ter certeza de que o paciente mantém a mesma opinião que há três meses.",
+        "correta": false,
+        "explicacao": "Incorreto. A DAV foi redigida quando o paciente estava lúcido e competente, tendo plena validade."
+      },
+      {
+        "letra": "E",
+        "texto": "Embora regulamentada pelo Conselho Federal de Medicina, as DAV não foram codificadas em lei; portanto, não apresentam qualquer valor jurídico.",
+        "correta": false,
+        "explicacao": "Incorreto. As DAV possuem respaldo ético (Resolução CFM) e jurídico baseado no princípio da autonomia."
+      }
+    ],
+    "id": "q_1796846475472_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 72 anos, portador de neoplasia de próstata com metástase óssea. Tem doença renal crônica, estágio IV, em tratamento conservador. Queixa-se de dor intensa (nota 8/10) na região sacral há 3 meses, na topografia de acometimento ósseo secundário, com irradiação para o membro inferior direito. Exame físico: dor à palpação da região sacral, com dificuldade para deambulação, sem outras alterações. Qual é a conduta terapêutica mais adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Tramadol.",
+        "correta": false,
+        "explicacao": "Incorreto. O tramadol é um opioide fraco, insuficiente para dor oncológica intensa (8/10)."
+      },
+      {
+        "letra": "B",
+        "texto": "Morfina.",
+        "correta": false,
+        "explicacao": "Incorreto. Embora seja um opioide forte, a morfina possui metabólitos ativos que acumulam na insuficiência renal crônica grave (estágio IV)."
+      },
+      {
+        "letra": "C",
+        "texto": "Metadona.",
+        "correta": true,
+        "explicacao": "Correto. A metadona é a droga de escolha em pacientes com insuficiência renal avançada, pois sua excreção é predominantemente fecal/biliar."
+      },
+      {
+        "letra": "D",
+        "texto": "Codeína.",
+        "correta": false,
+        "explicacao": "Incorreto. Opioide fraco, contraindicado e ineficaz para este nível de dor e função renal."
+      }
+    ],
+    "id": "q_1796846475472_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "No ambulatório de cuidados paliativos, encontramos para consulta Dona Maria, que teve alta hospitalar há 1 semana. Segundo sua irmã, nada mais havia a ser feito no hospital. Resumo de alta: Maria, 49 anos, secretária. Diagnóstico de carcinoma de colo uterino com metástases cerebrais há 9 meses. Foram realizados ciclos de quimioterapia, sem resposta terapêutica. O quadro clínico atual é considerado avançado e progressivo, sem perspectiva de tratamento curativo. Está em uso de tramadol 400 mg/dia e dipirona 1g a cada 6 horas, ambas por via oral. Na consulta, verificamos que a irmã está muito preocupada em como lidar bem com essa situação. Queixa-se de que Maria tem muitas náuseas, está constipada e reclama frequentemente de dor (EVN = 7) e PPS atual 50%. Com relação ao caso, assinale a alternativa correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O uso de medicações adjuvantes no tratamento de dor, como amitriptilina, carbamazepina, gabapentina e duloxetina não influenciará na qualidade de vida da paciente.",
+        "correta": false,
+        "explicacao": "Incorreto. Adjuvantes são fundamentais para dor neuropática e melhoram significativamente a qualidade de vida."
+      },
+      {
+        "letra": "B",
+        "texto": "Náuseas e vômitos não são comuns nesses casos. A ondansetrona por via subcutânea está indicada como primeira linha de tratamento.",
+        "correta": false,
+        "explicacao": "Incorreto. Náuseas são comuns; agentes como haloperidol ou metoclopramida costumam ser a primeira escolha dependendo da etiologia."
+      },
+      {
+        "letra": "C",
+        "texto": "Deve-se considerar o uso de opioide forte, como morfina ou metadona, associado tanto a analgésicos comuns como a adjuvantes para dor neurogênica e controlar efeitos adversos com sintomáticos.",
+        "correta": true,
+        "explicacao": "Correto. A dor refratária a tramadol (EVN=7) exige rotação para opioide forte, além do manejo adequado de sintomas e efeitos colaterais."
+      },
+      {
+        "letra": "D",
+        "texto": "O uso de opioide forte está contraindicado, pois ocorrerá piora da obstipação, da náusea e do nível de consciência. O tratamento de escolha é a associação de amitriptilina ao tramadol, e manutenção da dipirona.",
+        "correta": false,
+        "explicacao": "Incorreto. Opioides fortes não são contraindicados; seus efeitos colaterais devem ser prevenidos e manejados."
+      }
+    ],
+    "id": "q_1796846475472_10"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 92 anos, com antecedente de demência de Alzheimer, completamente dependente para atividades básicas de vida, acamado, interna na enfermaria de clínica médica com diagnóstico de pneumonia. A despeito de tratamento apropriado, ele evolui com piora clínica progressiva tendo-se optado, em conjunto com familiares, pela não realização de medidas invasivas. Exame clínico, FR = 32 irpm; FC = 120 bpm; PA = 80 x 40 mmHg; T= 35,2ºC. Está agitado, falando palavras incompreensíveis, a despeito de uso de haloperidol intermitente para a agitação e morfina em bomba de infusão contínua a 1 mg/h para alívio de dispneia. A equipe de enfermagem refere que não conseguiu obter novo acesso venoso periférico após o paciente sacar o acesso há cinco minutos. A conduta mais apropriada neste momento é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Aumentar dose de morfina, por acesso venoso central.",
+        "correta": false,
+        "explicacao": "Incorreto. Acesso venoso central é um procedimento invasivo desproporcional para paciente em cuidados de conforto exclusivo."
+      },
+      {
+        "letra": "B",
+        "texto": "Aumentar dose de morfina, por hipodermóclise.",
+        "correta": false,
+        "explicacao": "Incorreto. Apenas aumentar a morfina não resolveria a agitação, sendo necessário um sedativo/ansiolítico."
+      },
+      {
+        "letra": "C",
+        "texto": "Morfina associada a midazolam, por hipodermóclise.",
+        "correta": true,
+        "explicacao": "Correto. Diante da perda de acesso venoso periférico, a hipodermóclise é a via ideal, segura e indolor. Associa-se midazolam para controle da agitação refratária ao haloperidol."
+      },
+      {
+        "letra": "D",
+        "texto": "Morfina associada a diazepam, por hipodermóclise.",
+        "correta": false,
+        "explicacao": "Incorreto. O diazepam tem absorção errática por via subcutânea/hipodermóclise; o midazolam é o benzodiazepínico de escolha por essa via."
+      }
+    ],
+    "id": "q_1796846475472_11"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente de 33 anos com histórico de traumatismo crânio encefálico grave há 2 anos, com lesão axonal difusa e seque- las limitantes é admitido no hospital com suspeita de pneumonia aspirativa. O paciente apresenta-se limitado funcio- nalmente, não contactuante, com um PPS prévio de 20%, no momento recebendo alimentação via gastrostomia e com traqueostomia metálica. Ao exame físico, encontra-se com pressão arterial de 80x40 mmHG, saturação de oxigênio de 88%, frequência cardíaca de 96bpm e frequência respiratória de 28 ipm. A ausculta pulmonar apresenta roncos e estertores",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O paciente possui indicação para cuidados paliativos, pois apresenta quadro clínico irreversível de base irreversível e funcionalidade prévia limitada.",
+        "correta": true,
+        "explicacao": "Correto. O paciente apresenta doença neurológica crônica grave e irreversível, dependência total e complicações recorrentes, preenchendo critérios para cuidados paliativos."
+      },
+      {
+        "letra": "B",
+        "texto": "O paciente não possui indicação de cuidados paliativos, pois está estável há 2 anos e o paciente apresenta uma complicação aguda passível de tratamento.",
+        "correta": false,
+        "explicacao": "Incorreto. Cuidados paliativos não excluem o manejo de intercorrências agudas, mas definem o escopo proporcional do tratamento."
+      },
+      {
+        "letra": "C",
+        "texto": "O paciente não possui indicação de cuidados paliativos, pois é jovem e possui uma condição potencialmente tratável.",
+        "correta": false,
+        "explicacao": "Incorreto. A idade jovem não é critério para excluir cuidados paliativos diante de sequelas neurológicas graves e irreversíveis."
+      },
+      {
+        "letra": "D",
+        "texto": "O paciente possui indicação para cuidados paliativos exclusivos, visto ser portador de doença terminal, devendo receber sedação paliativa imediatamente.",
+        "correta": false,
+        "explicacao": "Incorreto. Sedação paliativa é reservada apenas para sintomas refratários em fim de vida, e não como conduta preventiva imediata."
+      },
+      {
+        "letra": "E",
+        "texto": "O paciente possui indicação de cuidados paliativos, uma vez que está em processo ativo de óbito e não possui prognóstico.",
+        "correta": false,
+        "explicacao": "Incorreto. O paciente não se encontra necessariamente em processo ativo de óbito no momento da admissão, embora tenha indicação de cuidados paliativos."
+      }
+    ],
+    "id": "q_1796846475472_12"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente masculino, 78 anos, natural da Síria, com doença de Alzheimer avançada, interna no hospital católico, com quadro de pneumonia, desidratação e delirium. É a terceira internação por pneumonia em 3 meses. A família é muçulmana e a filha aborda o médico dizendo que o pai era muito religioso e gostaria que todos respeitassem isso. O médico, porém, não entende nada dessa religião e acha que o paciente está caminhando para um processo ativo de morte. Qual seria a melhor conduta, neste momento?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Explicar para a filha que você não conhece muito sobre essa religião mas gostaria de saber no que poderia ajudar em relação a essas questões.",
+        "correta": true,
+        "explicacao": "Correto. A escuta ativa, a empatia e a abertura para compreender os valores culturais e religiosos da família são essenciais na prática paliativa."
+      },
+      {
+        "letra": "B",
+        "texto": "Explicar para a filha que o hospital é mantido por freiras católicas, então não pode fazer nada em relação a isso",
+        "correta": false,
+        "explicacao": "Incorreto. Postura preconceituosa e antiética que desrespeita a diversidade religiosa e o cuidado centrado no paciente."
+      },
+      {
+        "letra": "C",
+        "texto": "Chamar alguém da direção do hospital para resolver a questão, pois o médico não tem que se intrometer nestas questões",
+        "correta": false,
+        "explicacao": "Incorreto. O médico é responsável pela comunicação e acolhimento da família, devendo evitar a omissão."
+      },
+      {
+        "letra": "D",
+        "texto": "Explicar que sua função é cuidar do paciente, que deve cuidar para o paciente não morrer, neste momento.",
+        "correta": false,
+        "explicacao": "Incorreto. Foco puramente biomédico inadequado para o contexto de fim de vida e pluralidade cultural."
+      }
+    ],
+    "id": "q_1796846475472_13"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente de 59 anos, sexo masculino, aguarda sua visita médica após conclusão de exames com laudos definitivos de investigação de provável recidiva de câncer de pulmão de pequenas células. O resultado dos exames aponta para recidiva, presença de diversas metástases, atribuindo-se estadiamento IV para a neoplasia. O paciente trabalha como comerciante, é lúcido, com comprometimento parcial de funcionalidade e perda de peso nos últimos dois meses. Antes de entrar no quarto do paciente, você é abordado no corredor da enfermaria pela filha do paciente, a qual pede: “Caso você tenha más notícias sobre a doença do meu pai, conte somente a mim, eu sei que ele ficará extremamente devastado porque está com muito medo do câncer ter retornado. Preciso conversar com minha mãe e meu irmão sobre o que faremos”. Diante do exposto, qual é a conduta adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Informar à filha o diagnóstico e o resultado dos exames e agendar consulta de retorno para informar o paciente após decisão de outros familiares.",
+        "correta": false,
+        "explicacao": "Incorreto. Viola o princípio da autonomia e o direito do paciente de conhecer seu próprio diagnóstico."
+      },
+      {
+        "letra": "B",
+        "texto": "Pedir à filha para aguardar ao lado de fora e informar ao paciente com detalhes o diagnóstico e o resultado dos exames.",
+        "correta": false,
+        "explicacao": "Incorreto. Ignora o pedido e as preocupações da família sem avaliar o desejo prévio do paciente quanto ao fluxo de informações."
+      },
+      {
+        "letra": "C",
+        "texto": "Perguntar ao paciente o quanto ele gostaria de ser informado sobre o diagnóstico e o resultado dos exames.",
+        "correta": true,
+        "explicacao": "Correto. Respeita a autonomia do paciente, avaliando suas preferências de comunicação (direito de saber ou de delegar)."
+      },
+      {
+        "letra": "D",
+        "texto": "Após reunião multiprofissional, solicitar que o serviço de psicologia informe o diagnóstico e o resultado dos exames.",
+        "correta": false,
+        "explicacao": "Incorreto. A comunicação de más notícias é responsabilidade primária da equipe médica assistente."
+      },
+      {
+        "letra": "E",
+        "texto": "Na presença da filha, informar ao paciente com detalhes o diagnóstico e os resultado dos exames.",
+        "correta": false,
+        "explicacao": "Incorreto. Deve-se avaliar o ritmo do paciente e o desejo de compartilhamento com a família antes de impor todas as informações de forma abrupta."
+      }
+    ],
+    "id": "q_1796846475472_14"
+  },
+  {
+    "tema": "Cuidados paliativos",
     "enunciado": "Paciente masculino, 62 anos. Tem diagnóstico de câncer de próstata metastático para coluna e foi internado para controle de crise álgica. Está fazendo uso de bomba de infusão de morfina para controle da dor. Com relação ao tratamento da dor, assinale a alternativa incorreta:",
     "alternativas": [
       {
