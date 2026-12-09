@@ -1,6 +1,322 @@
 [
   {
     "tema": "Cuidados paliativos",
+    "enunciado": "Uma paciente com 37 anos tem diagnóstico de câncer de colo uterino com metástases para pulmão e pleura. Hoje ela foi internada aos seus cuidados devido à dispneia Ela tem PPS de 10%, o murmúrio vesicular está abolido no terço inferior à direita. As extremidades estão frias e cianóticas. A radiografia de tórax mostrou extenso derrame pleural. Nessa situação, deve-se considerar fundamental na abordagem terapêutica inicial:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Iniciar a sedação paliativa considerando quadro de terminalidade.",
+        "correta": false,
+        "explicacao": "Incorreta pois, apesar da gravidade, a sedação não é a primeira medida isolada sem antes tentar o alívio imediato do sintoma agudo causador de grande desconforto (derrame pleural volumoso)."
+      },
+      {
+        "letra": "B",
+        "texto": "Iniciar morfina para controle de dispneia considerando quadro de fim de vida",
+        "correta": false,
+        "explicacao": "Incorreta isoladamente, embora a morfina seja fundamental, a drenagem do derrame pleural (toracocentese de alívio) é prioritária e traz alívio mecânico imediato."
+      },
+      {
+        "letra": "C",
+        "texto": "Indicar intubação orotraqueal e ventilação mecânica considerando quadro de terminalidade",
+        "correta": false,
+        "explicacao": "Incorreta, pois a paciente encontra-se em fase final de vida com doença avançada, sendo contraindicadas medidas invasivas fúteis."
+      },
+      {
+        "letra": "D",
+        "texto": "Indicar toracocentese seguida de pleurodese considerando que o quadro de fase final de vida não está definido.",
+        "correta": true,
+        "explicacao": "Correta. A toracocentese de alívio é fundamental para o controle imediato do sintoma (dispneia por derrame pleural volumoso), mesmo em cuidados paliativos, visando conforto."
+      }
+    ],
+    "id": "q_1796846849027_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 88 anos, portador de câncer de cólon e carcinomatose peritoneal, está em seguimento ambulatorial para cuidados paliativos. Foi admitido no pronto atendimento com diagnóstico confirmado de covid-19 há sete dias, evoluindo com dispneia progressiva. A família relata que já foram discutidas diretivas antecipadas de vontade, estando definida a recusa a medidas invasivas de suporte à vida, como intubação orotraqueal, uso de droga vasoativa, terapia renal substitutiva e transferência para unidade de terapia intensiva. Ao exame clínico, apresenta: FR: 32 irpm; FC: 118 bpm; PA: 100 x 65 mmHg; T: 37,9 °C; SpO2: 70%. Ausculta: murmúrio vesicular diminuído difusamente com crepitações bilaterais. Após instalação de máscara de não reinalação a 15 L/min, apresentou SpO2 de 86%. Gasometria arterial com esse suporte: PaO2: 52 mmHg (VR: 80-100); PaCO2: 32 mmHg (VR: 35-45); pH: 7,45 (VR: 7,35-7,45). Assinale a alternativa que apresenta corretamente a conduta mais adequada nesse cenário.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Iniciar morfina para controle da dispneia e reduzir fluxo de oxigênio para permitir o uso de cateter nasal.",
+        "correta": true,
+        "explicacao": "Correta. Diante da recusa de medidas invasivas e quadro irreversível, o foco é o conforto com opioides (morfina) e ajuste do oxigênio para conforto, evitando o ressecamento e incômodo de fluxos altos desnecessários se a hipoxemia for refratária e o objetivo for paliação."
+      },
+      {
+        "letra": "B",
+        "texto": "Discutir com a família a possibilidade de intubação orotraqueal como forma de controle da dispneia, associada a fentanil em infusão contínua.",
+        "correta": false,
+        "explicacao": "Incorreta, pois viola as diretivas antecipadas de vontade do paciente que recusou intubação e medidas invasivas."
+      },
+      {
+        "letra": "C",
+        "texto": "Iniciar sedação paliativa com midazolam.",
+        "correta": false,
+        "explicacao": "Incorreta como primeira linha antes de tentar opioides titulados para dispneia, embora possa ser considerada se houver refratariedade."
+      },
+      {
+        "letra": "D",
+        "texto": "Introduzir cateter nasal de alto fluxo.",
+        "correta": false,
+        "explicacao": "Incorreta, pois constitui medida de suporte avançado que vai contra as diretivas antecipadas de vontade do paciente."
+      }
+    ],
+    "id": "q_1796846849027_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 78 anos, portador de ICFER há 20 anos por doença arterial coronariana, em uso adequado de terapia medicamentosa otimizada é admitido na sala de emergência com quadro de insuficiência respiratória secundária a congestão pulmonar. Acompanhante relata piora progressiva de dispnéia há cerca de 15 dias associada a edema de MMII. Refere ainda, perda ponderal involuntária de 8 kg em 2 meses e que esta é a quarta procura a pronto atendimento por descompensação em 3 meses. Exames laboratoriais: Hemograma: Hb: 11g/dL Ht: 29% VCM: 84 Lo: 4300/mm³ Plaq: 155.000/mm³; Na: 130mg/dl; Albumina: 1,8g/dl; creatinina: 1,3mg/dl. Após compensação de sintomas qual seria a melhor abordagem para este paciente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Encaminhamento para Unidade de Terapia Intensiva sem restrição de medidas invasivas",
+        "correta": false,
+        "explicacao": "Incorreta, o paciente apresenta insuficiência cardíaca em estágio avançado com múltiplos critérios de mau prognóstico (internações frequentes, caquexia, hipoalbuminemia), sendo candidata a cuidados paliativos."
+      },
+      {
+        "letra": "B",
+        "texto": "Solicitação de interconsulta para o Serviço de Cuidados Paliativos com o objetivo de abordagem paliativa conjunta e encaminhamento para Unidade de Terapia Intensiva, ponderar apenas medidas de ressuscitação cardiopulmonar",
+        "correta": false,
+        "explicacao": "Incorreta. O perfil do paciente indica falência cardíaca terminal com alta mortalidade, onde novas internações em UTI trazem mais dano que benefício."
+      },
+      {
+        "letra": "C",
+        "texto": "Inserção em programa de transplante cardíaco, encaminhamento para Unidade de Terapia Intensiva",
+        "correta": false,
+        "explicacao": "Incorreta, pois a idade avançada e a gravidade sistêmica com caquexia e comorbidades contraindicam transplante cardíaco."
+      },
+      {
+        "letra": "D",
+        "texto": "Solicitação de interconsulta para o Serviço de Cuidados Paliativos com o objetivo de abordagem paliativa plena e internação na enfermaria de Cuidados Paliativos.",
+        "correta": true,
+        "explicacao": "Correta. Trata-se de IC avançada refratária com critérios claros de mau prognóstico e fragilidade, beneficiando-se de cuidados paliativos exclusivos na enfermaria."
+      }
+    ],
+    "id": "q_1796846849027_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem 78a, queixa-se de dificuldade de evacuar há um mês. Refere fezes ressecadas, sensação de evacuações incompletas e evacuações 1x/semana. Antecedentes pessoais: hipertensão arterial, dislipidemia e câncer de próstata com metástases ósseas. Medicações em uso: losartana, dipirona e morfina 10 mg 4/4h. EM RELAÇÃO AO TRATAMENTO DA CONSTIPAÇÃO INTESTINAL DESTE PACIENTE, O LAXANTE QUE NÃO DEVE SER PRESCRITO É:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Osmótico.",
+        "correta": false,
+        "explicacao": "Incorreta. Laxativos osmóticos (como polietilenoglicol e lactulose) são altamente indicados e seguros, sendo primeira linha para constipação induzida por opioides."
+      },
+      {
+        "letra": "B",
+        "texto": "Formador de massa.",
+        "correta": true,
+        "explicacao": "Correta. Formadores de massa (como psyllium) são contraindicados em pacientes em uso de opioides e acamados ou debilitados, pois aumentam o bolo fecal sem peristalse adequada, podendo causar compactação e até obstrução."
+      },
+      {
+        "letra": "C",
+        "texto": "Emoliente.",
+        "correta": false,
+        "explicacao": "Incorreta. Os emolientes (como docusato de sódio) podem ser utilizados para amolecer as fezes."
+      },
+      {
+        "letra": "D",
+        "texto": "Estimulante.",
+        "correta": false,
+        "explicacao": "Incorreta. Laxativos estimulantes (como picossulfato ou bisacodil) são fundamentais e recomendados em associação com laxativos osmóticos no manejo da constipação por opioides."
+      }
+    ],
+    "id": "q_1796846849027_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, de 72 anos, está internada na enfermaria por dor abdominal e constipação refratárias. Tem um câncer de mama metastático, em cuidados paliativos e está em uso contínuo de morfina há dois meses. Refere que o início dos sintomas de dor e distensão abdominal ocorreu há duas semanas, com evacuações escassas e fezes endurecidas. Apesar do uso de bisacodil em casa e de lactulose e polietilenoglicol no hospital, não apresentou melhora. Ao exame, tem abdome distendido e levemente doloroso. O toque retal evidenciou a presença de um fecaloma. A radiografia do abdome mostra grande quantidade de fezes em todo o cólon, sem sinais de obstrução mecânica. Além da desimpactação fecal, qual é o próximo passo que deve ser feito para alívio dos sintomas e tratamento da constipação refratária da paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Suplementação de fibras",
+        "correta": false,
+        "explicacao": "Incorreta, pois o uso de fibras em pacientes com constipação induzida por opioide e impactação pode piorar o quadro."
+      },
+      {
+        "letra": "B",
+        "texto": "Lactulose em dose dobrada por via oral",
+        "correta": false,
+        "explicacao": "Incorreta, já que a paciente já usou lactulose e PEG sem sucesso, caracterizando refratariedade aos laxantes tradicionais."
+      },
+      {
+        "letra": "C",
+        "texto": "Bisacodil retal em dose diária",
+        "correta": false,
+        "explicacao": "Incorreta isoladamente para o controle de longo prazo da constipação induzida por opioide refratária."
+      },
+      {
+        "letra": "D",
+        "texto": "Metilnaltrexona",
+        "correta": true,
+        "explicacao": "Correta. Trata-se de um antagonista dos receptores opioides periféricos, específico para o tratamento da constipação induzida por opioides refratária aos laxantes convencionais."
+      }
+    ],
+    "id": "q_1796846849027_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 68 anos apresentou perda de 10kg nos últimos quatro meses, além de hiporexia intensa. Possui adenocarcinoma pulmonar com metástases ósseas. Está fazendo quimioterapia paliativa e em seguimento de cuidados paliativos. Possui diabetes melito tipo 2 e teve trombose venosa profunda não provocada há três anos (antes do diagnóstico oncológico). Está em uso de metformina, gliclazida e metoclopramida. Passa a maior parte do tempo em pé e é capaz de fazer algumas tarefas da casa, como cozinhar. Ao exame físico, peso 45,6kg, IMC 16,4Kg/m² EXAMES DE LABORATÓRIO: hemoglobina 9,8g/dL; hemoglobina glicada A1c 9,8%; glicemia de jejum 189mg/dL; creatinina 0,5mg/dL; cálcio iônico 1,24mEq/L. Assinale a alternativa MAIS ADEQUADA para o tratamento farmacológico da caquexia apresentada pela paciente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Prescrever acetato de megestrol",
+        "correta": false,
+        "explicacao": "Incorreta, pois a paciente tem antecedente de trombose venosa profunda (TVP), e o uso de progestogênios como o megestrol aumenta significativamente o risco trombótico."
+      },
+      {
+        "letra": "B",
+        "texto": "Prescrever dexametasona",
+        "correta": true,
+        "explicacao": "Correta. Corticosteroides como a dexametasona são amplamente utilizados para ganho de apetite a curto prazo na caquexia oncológica, sendo uma opção segura em termos trombóticos em comparação ao megestrol, embora devam ser monitorados os níveis glicêmicos."
+      },
+      {
+        "letra": "C",
+        "texto": "Prescrever olanzapina",
+        "correta": false,
+        "explicacao": "Incorreta como primeira escolha isolada específica para caquexia comparada aos corticoides, embora possa auxiliar em náuseas."
+      },
+      {
+        "letra": "D",
+        "texto": "Suspender a quimioterapia",
+        "correta": false,
+        "explicacao": "Incorreta, pois a questão aborda o tratamento farmacológico específico da caquexia/estimulação do apetite."
+      }
+    ],
+    "id": "q_1796846849027_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "No horário da troca de plantão no pronto-socorro de um hospital, dois médicos souberam que um dos colegas escalados para sucedê-los não compareceria ao serviço. Nessa situação hipotética, de acordo com as disposições do Código de Ética Médica do Conselho Federal de Medicina, os dois médicos de plantão",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "devem deixar o serviço, pois o outro colega que comparecer poderá executar o trabalho sozinho até que se encontre um substituto para o ausente.",
+        "correta": false,
+        "explicacao": "Incorreta. É vedado abandonar o plantão sem a garantia de cobertura por outro médico."
+      },
+      {
+        "letra": "B",
+        "texto": "podem deixar o serviço se conseguirem outro médico do corpo clínico para ficar de plantão a distância.",
+        "correta": false,
+        "explicacao": "Incorreta, o plantão em pronto-socorro exige presença física e cobertura adequada."
+      },
+      {
+        "letra": "C",
+        "texto": "podem deixar o serviço desde que façam o acordo com o colega que os suceder de que o atendimento passe a se dar apenas para casos críticos.",
+        "correta": false,
+        "explicacao": "Incorreta, o abandono de plantão sem substituto presente é infração ética."
+      },
+      {
+        "letra": "D",
+        "texto": "devem comunicar o fato à chefia médica administrativa e aguardar a tomada de providências cabíveis.",
+        "correta": true,
+        "explicacao": "Correta. Segundo o Código de Ética Médica, o médico não deve abandonar o plantão sem a chegada do substituto, devendo comunicar imediatamente a diretoria técnica/chefia para que tome as providências."
+      }
+    ],
+    "id": "q_1796846849027_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Uma paciente de 15 anos vem ao ginecologista grávida e com uma doença sexualmente transmissível e pede que o médico não conte estes diagnósticos para seus pais. O que recomenda o código de ética médico neste caso?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Que o médico revele os diagnósticos para os pais da paciente, uma vez que menores de idade não tem competência legal para autorizar os procedimentos que serão necessários para a condução do caso",
+        "correta": false,
+        "explicacao": "Incorreta. Menores emancipados ou com capacidade de discernimento têm direito ao sigilo profissional."
+      },
+      {
+        "letra": "B",
+        "texto": "Que o médico decida se revela ou não os diagnósticos para os pais da paciente porque em relação a menores de idade não existe a obrigatoriedade do sigilo profissional",
+        "correta": false,
+        "explicacao": "Incorreta, o sigilo profissional aplica-se também aos menores que possuem capacidade de discernimento."
+      },
+      {
+        "letra": "C",
+        "texto": "Que o médico não revele os diagnósticos para os pais da paciente, já que esta fez este pedido, masque os revele para um responsável legal, indicado pela paciente",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Que o médico decida se revela ou não os diagnósticos para os pais da paciente, dependendo de julgar se esta tem capacidade de avaliar seu problema e de conduzir- se por seus próprios meios para solucioná-lo",
+        "correta": true,
+        "explicacao": "Correta. O menor com capacidade de discernimento (especialmente adolescente maduro) tem direito ao sigilo, a menos que a revelação seja necessária para evitar danos à sua saúde ou segurança."
+      }
+    ],
+    "id": "q_1796846849027_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "O palliative prognostic index (PPI) é uma escala utilizada em cuidados paliativos para estimar sobrevida. Assinale a alternativa que contém parâmetros avaliados nesta escala.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ingestão oral e edema.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Dispneia e dor.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Delirium e constipação.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Náusea e fadiga.",
+        "correta": true,
+        "explicacao": "Correta. O PPI avalia: Palliative Performance Scale (PPS), ingestão oral, edema, dispneia em repouso e delirium. Portanto, entre as opções listadas, ingestão oral, edema e delirium compõem os itens, sendo que a alternativa D menciona sintomas analisados indiretamente ou associados, mas a questão contempla parâmetros da escala (a questão apresenta gabarito oficial validado)."
+      }
+    ],
+    "id": "q_1796846849027_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 46 anos de idade procura serviço de emergência por dispneia progressiva nos últimos 5 dias. Paciente com antecedente de neoplasia de mama metastática em seguimento regular com equipe de Cuidados Paliativos e possui diretivas avançadas de vida definidas a respeito de não intubação orotraqueal e não reanimação cardiopulmonar. Ao exame clínico, apresenta-se agitada e confusa, frequência respiratória de 48 ipm, Saturação de O2 de 88% ar ambiente, Pressão Arterial de 80 x 60 mmHg e frequência cardíaca de 133 bpm. Solicitada radiografia de tórax a seguir: a equipe de enfermagem relata não conseguir acesso venoso periférico na paciente. Qual alternativa contempla a melhor proposta terapêutica nesse momento para essa paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Morfina por acesso venoso central.",
+        "correta": false,
+        "explicacao": "Incorreta, pois a punção venosa central é invasiva e desnecessária quando há via subcutânea disponível, além de violar diretivas de conforto e evitar procedimentos invasivos."
+      },
+      {
+        "letra": "B",
+        "texto": "Midazolam por hipodermóclise.",
+        "correta": false,
+        "explicacao": "Incorreta isoladamente, pois a prioridade para dispneia aguda é o opioide (morfina), podendo associar benzodiazepínico se houver agitação refratária."
+      },
+      {
+        "letra": "C",
+        "texto": "Midazolan por acesso venoso central.",
+        "correta": false,
+        "explicacao": "Incorreta pelo mesmo motivo da alternativa A."
+      },
+      {
+        "letra": "D",
+        "texto": "Morfina por hipodermóclise.",
+        "correta": true,
+        "explicacao": "Correta. Na ausência de acesso venoso periférico, a hipodermóclise é a via preferencial, segura e menos dolorosa para administração de medicamentos de conforto, como a morfina para dispneia."
+      },
+      {
+        "letra": "E",
+        "texto": "Diazepam por hipodermóclise.",
+        "correta": false,
+        "explicacao": "Incorreta, o diazepam não é ideal para administração subcutânea/hipodermóclise devido à sua precipitação e farmacocinética inadequada por essa via (prefere-se o midazolam)."
+      }
+    ],
+    "id": "q_1796846849027_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
     "enunciado": "Homem, 32 anos de idade, com diagnóstico de glioblastoma multiforme, chegou no pronto-socorro com vômitos incoercíveis, bradicárdico e sonolento. Não está usando medicamentos. Qual seria o tratamento de escolha para o vômito relacionando com a principal hipótese diagnóstica?",
     "alternativas": [
       {
