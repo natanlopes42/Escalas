@@ -1,6 +1,340 @@
 [
   {
     "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 32 anos de idade, com diagnóstico de glioblastoma multiforme, chegou no pronto-socorro com vômitos incoercíveis, bradicárdico e sonolento. Não está usando medicamentos. Qual seria o tratamento de escolha para o vômito relacionando com a principal hipótese diagnóstica?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Haloperidol.",
+        "correta": false,
+        "explicacao": "O haloperidol é um antipsicótico usado frequentemente para náuseas induzidas por opioides ou metabólicas, mas não é a primeira escolha para náuseas por hipertensão intracraniana."
+      },
+      {
+        "letra": "B",
+        "texto": "Dexametasona.",
+        "correta": true,
+        "explicacao": "O paciente possui glioblastoma e apresenta sinais de hipertensão intracraniana (vômitos incoercíveis, bradicardia e sonolência - tríade de Cushing parcial/sinais de alarme). A dexametasona é o corticoide de escolha para reduzir o edema peritumoral rapidamente."
+      },
+      {
+        "letra": "C",
+        "texto": "Ondansetrona.",
+        "correta": false,
+        "explicacao": "A ondansetrona é um antagonista 5-HT3 excelente para náuseas induzidas por quimioterapia ou pós-operatórias, mas inadequada para náuseas decorrentes de aumento da pressão intracraniana."
+      },
+      {
+        "letra": "D",
+        "texto": "Metoclopramida.",
+        "correta": false,
+        "explicacao": "A metoclopramida é um pró-cinético e antagonista dopaminérgico central, sendo contraindicada em casos de obstrução mecânica e menos eficaz que os corticoides na náusea por hipertensão intracraniana."
+      }
+    ],
+    "id": "q_1796846687994_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Em relação ao Código de Ética Médica, é correto afirmar:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "É direito do médico se recusar a realizar atos médicos que, embora legais, sejam contrários aos ditames de sua consciência, mesmo havendo risco de morte.",
+        "correta": false,
+        "explicacao": "A objeção de consciência é garantida ao médico, exceto quando há risco iminente de morte para o paciente ou quando não houver outro profissional disponível para realizar o procedimento."
+      },
+      {
+        "letra": "B",
+        "texto": "É direito do médico não comparecer ao plantão em horário preestabelecido ou abandoná-lo sem a presença de substituto.",
+        "correta": false,
+        "explicacao": "Abandonar plantão ou faltar sem justificativa e sem garantir a substituição é vedado e configura infração ética."
+      },
+      {
+        "letra": "C",
+        "texto": "Em caso de enfermidades incuráveis e terminais, deve o médico oferecer todos os cuidados paliativos disponíveis.",
+        "correta": true,
+        "explicacao": "O Código de Ética Médica estabelece que, nas doenças incuráveis e terminais, o médico deve oferecer todos os cuidados paliativos disponíveis, evitando a obstinação terapêutica (distanásia)."
+      },
+      {
+        "letra": "D",
+        "texto": "É permitido revelar sigilo profissional em redes sociais desde que sejam de acesso apenas a profissionais médicos.",
+        "correta": false,
+        "explicacao": "O sigilo profissional é inviolável e sua quebra em redes sociais é proibida, mesmo em grupos restritos de profissionais médicos, salvo exceções legais."
+      },
+      {
+        "letra": "E",
+        "texto": "É permitido ao médico participar de comercialização de órgãos desde que devidamente registrado na central de transplantes de seu Estado.",
+        "correta": false,
+        "explicacao": "A comercialização de órgãos e tecidos é estritamente proibida por lei e pelo Código de Ética Médica em qualquer circunstância."
+      }
+    ],
+    "id": "q_1796846687994_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente feminina, portadora de neoplasia de mama metastática para ossos e sistema nervoso central, comparece ao ambulatório de cuidados paliativos para controle de sintomas. Não está sendo submetida a nenhum tratamento quimio ou radioterápico no momento. Refere queixas de náusea intensa, vertigem, alteração da marcha, fadiga e dor óssea refratária a analgésicos simples. Assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A dor pode ser manejada levando em conta escalas de dor, como a Escala Análoga Visial (EAV) e, a de pender da intensidade do sintoma, pode ser iniciada com Morfina 5-10 mg com intervalos de 4 horas, não sendo útil a associação com analgésicos simples nes te caso pois a paciente já é refratária.",
+        "correta": false,
+        "explicacao": "A associação de analgésicos simples (como dipirona ou paracetamol) com opioides é recomendada pelo efeito sinérgico, mesmo quando há falha prévia de analgésicos simples isolados."
+      },
+      {
+        "letra": "B",
+        "texto": "Ao utilizar opióides contínuos deve ser prescrita dose de resgate associada, correspondendo a 10-20% da dose basal e, se o sintoma persistir sem controle após 24h, deve-se adicionar à dose basal a dose total de resgate utilizada.",
+        "correta": true,
+        "explicacao": "Esta é a regra padrão para titulação de opioides: a prescrição de resgates (10-20% da dose diária total fracionada) e a reavaliação da dose basal somando o total de resgates usados no dia anterior."
+      },
+      {
+        "letra": "C",
+        "texto": "Considerando a provável etiologia da náusea desta paciente, os antieméticos melhor indicados são os antagonistas de 5-HT3, devendo-se evitar os anti-histamínicos e anticolinérgicos.",
+        "correta": false,
+        "explicacao": "A paciente possui metástases no SNC, sugerindo náusea por hipertensão intracraniana ou envolvimento vestibular (vertigem), para as quais anti-histamínicos e anticolinérgicos são mais adequados."
+      },
+      {
+        "letra": "D",
+        "texto": "A metadona é medicação segura em caso de refratariedade aos opióides de primeira linha, devido a sua meia-vida previsível por exercer atividade nos receptores NMDA, devendo ser iniciada na dose de 10 mg a cada 12h.",
+        "correta": false,
+        "explicacao": "A metadona tem meia-vida altamente variável e imprevisível, exigindo cautela extrema na rotação e início, geralmente com doses iniciais muito baixas, e não 10mg de 12/12h em pacientes frágeis."
+      },
+      {
+        "letra": "E",
+        "texto": "Para a dor óssea, estaria indicada a monoterapia com glicocorticóides, como a dexametasona 8mg/dia, sendo estes também úteis para o tratamento da queixa de fadiga da paciente.",
+        "correta": false,
+        "explicacao": "Glicocorticoides são excelentes adjuvantes para dor óssea e fadiga, mas não devem ser usados em monoterapia quando há dor moderada a intensa refratária; opioides são essenciais."
+      }
+    ],
+    "id": "q_1796846687994_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 76 anos, com DPOC avançada, é admitida no hospital por dispneia. Já apresentou 4 internações nos últimos 6 meses pelo mesmo motivo. Apresenta em casa dispneia constante, mesmo em repouso. Trata hipertensão leve com hidroclorotiazida e ramipril; recebe ainda tiotrópio, budesonida-formoterol inalatórios, salbutamol de demanda e suplementação de oxigênio por cateter. Na admissão está com grande desconforto respiratório, PA: 110 × 68 mmHg, pulso: 98 bpm, FR: 24 irpm e SatO2: 86%, com cateter nasal 6 L/min. Ausculta pulmonar globalmente diminuída. Pede tratamento não invasivo. A conduta mais adequada é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "nebulização com morfina.",
+        "correta": false,
+        "explicacao": "A nebulização com morfina não é recomendada por falta de evidências robustas de eficácia comparada à via oral ou parenteral e pelo risco de broncoespasmo associado à nebulização."
+      },
+      {
+        "letra": "B",
+        "texto": "morfina e midazolam EV contínuos.",
+        "correta": false,
+        "explicacao": "A associação imediata de opioide e benzodiazepínico em infusão contínua contínua em ambiente de enfermaria sem tentativa prévia de resgate e sem indicação estrita de sedação paliativa é inadequada."
+      },
+      {
+        "letra": "C",
+        "texto": "clonazepan oral.",
+        "correta": false,
+        "explicacao": "Benzodiazepínicos isolados não são a primeira escolha para o manejo da dispneia refratária em pacientes com DPOC avançada, pois não aliviam a sensação de falta de ar com a mesma eficácia dos opioides."
+      },
+      {
+        "letra": "D",
+        "texto": "nebulização com lidocaína.",
+        "correta": false,
+        "explicacao": "A lidocaína inalatória não faz parte do tratamento padrão de primeira linha para dispneia em pacientes com DPOC avançada."
+      },
+      {
+        "letra": "E",
+        "texto": "morfina por via oral.",
+        "correta": true,
+        "explicacao": "O uso de opioides em baixas doses (como a morfina por via oral) é o tratamento farmacológico de primeira linha para o alívio sintomático da dispneia refratária em doenças avançadas como a DPOC."
+      }
+    ],
+    "id": "q_1796846687994_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 63 anos, portadora de Doença Pulmonar Obstrutiva Crônica (DPOC) por uso de fogão a lenha e tabagismo passivo (marido tabagista importante) está em avaliação ambulatorial. Refere que há cerca de 4 meses notou piora da dispnéia e da astenia, permanecendo maior parte do tempo acamada, necessitando de assistência quase completa para realizar as atividades básicas de vida diária, hiporexia e sonolência diurna. Relata ainda, perda ponderal involuntária de 3 kg no período (perfazendo 5% do peso). Ao exame físico: Sat O₂: 90% em ar ambiente, FR: 22ipm, FC: 106bpm. Presença de edema de membros inferiores bilateral e simétrico. Qual o PPS desta paciente (Palliative Performance Scale)?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "20%",
+        "correta": false,
+        "explicacao": "Um PPS de 20% refere-se a um paciente totalmente acamado, com ingesta apenas de goles e em processo ativo de fim de vida, o que não condiz totalmente com a descrição."
+      },
+      {
+        "letra": "B",
+        "texto": "40%",
+        "correta": true,
+        "explicacao": "A paciente permanece a maior parte do tempo acamada (principalmente acamada), necessita de assistência quase completa para AVDs e apresenta declínio funcional significativo, o que pontua 40% na escala PPS."
+      },
+      {
+        "letra": "C",
+        "texto": "50%",
+        "correta": false,
+        "explicacao": "O PPS de 50% indica que o paciente passa a maior parte do tempo sentado ou deitado, necessitando de assistência considerável, mas não essencialmente acamado a maior parte do tempo."
+      },
+      {
+        "letra": "D",
+        "texto": "60%",
+        "correta": false,
+        "explicacao": "O PPS de 60% indica capacidade de deambulação reduzida e necessidade de assistência ocasional, o que é superior ao grau de dependência da paciente descrita."
+      }
+    ],
+    "id": "q_1796846687994_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente do sexo feminino, 40 anos, portadora de neoplasia metastática de mama, triplo negativo, diagnosticada há 4 anos, já submetida a mastectomia, radioterapia e quimioterapia. Evoluiu há 2 anos com metástase óssea e invasão medular. Atualmente, sem proposta de tratamento modificador de doença. Procura a emergência com queixa de dispneia e dor torácica, já em uso domiciliar de morfina oral 10mg de 4/4 horas. Escala de performance paliativa atual de 50. Ao exame, encontra-se com frequência respiratória de 30irpm, dispneica e com ausculta pulmonar abolida em base de hemitórax direito, saturação de 88% em ar ambiente. Qual a propedêutica adequada ao caso?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Otimizar analgesia com morfina endovenosa e iniciar ventilação não invasiva.",
+        "correta": false,
+        "explicacao": "A paciente apresenta ausculta abolida em base associada a dispneia, sugerindo derrame pleural, condição que necessita de investigação e conduta específica para alívio do sintoma compressivo, além da otimização clínica."
+      },
+      {
+        "letra": "B",
+        "texto": "Discutir com a paciente e familiares sobre limitação terapêutica e iniciar sedação paliativa.",
+        "correta": false,
+        "explicacao": "Iniciar sedação paliativa sem antes investigar e tratar causas reversíveis ou de alívio imediato (como uma toracocentese de alívio para derrame pleural sintomático) é incorreto."
+      },
+      {
+        "letra": "C",
+        "texto": "Iniciar anticoagulação plena, otimizar analgesia com morfina endovenosa e solicitar parecer da equipe de cuidados paliativos.",
+        "correta": false,
+        "explicacao": "Não há elementos no enunciado que confirmem tromboembolismo pulmonar para justificar anticoagulação plena imediata, sendo prioritário abordar o achado pleuro-pulmonar."
+      },
+      {
+        "letra": "D",
+        "texto": "Investigar causas potencialmente reversíveis de piora clínica, ajustar analgesia e discutir com paciente e familiares sobre limitação terapêutica.",
+        "correta": true,
+        "explicacao": "A conduta correta em cuidados paliativos diante de uma piora aguda (como derrame pleural neoplásico sintomático) é investigar e tratar o fator desencadeante para alívio rápido, ajustando o suporte e alinhando objetivos."
+      }
+    ],
+    "id": "q_1796846687994_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "O cuidado com o paciente portador de doença grave e ameaçadora da vida implica a necessidade de tomada de diversas decisões difíceis acerca do compartilhamento de informações, de procedimentos diagnósticos e de intervenções terapêuticas. Sobre esse processo decisório, assinale a alternativa CORRETA:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A decisão do paciente ou da família acerca de um determinado procedimento é sempre soberana.",
+        "correta": false,
+        "explicacao": "A autonomia do paciente é soberana, mas a família não tem o direito de exigir procedimentos fúteis ou potencialmente inapropriados que violem os princípios éticos da prática médica."
+      },
+      {
+        "letra": "B",
+        "texto": "É recomendado que o médico considere os seus próprios princípios de dignidade e qualidade de vida ao tomar decisões sobre o plano terapêutico do paciente.",
+        "correta": false,
+        "explicacao": "As decisões devem basear-se nos valores, preferências e autonomia do paciente, e não nos valores morais ou pessoais do médico."
+      },
+      {
+        "letra": "C",
+        "texto": "Se a morte do paciente é inevitável, o médico é autorizado a suspender todas as medidas prolongadoras da vida sem o consentimento esclarecido do paciente ou seus entes queridos.",
+        "correta": false,
+        "explicacao": "A suspensão de tratamentos de suporte de vida deve ser amplamente discutida e comunicada ao paciente ou aos familiares/representantes legais, respeitando o processo de deliberação."
+      },
+      {
+        "letra": "D",
+        "texto": "Tratamentos potencialmente inapropriados são aqueles que podem atingir o efeito biológico às custas do sacrifício de uma vida digna segundo os valores do paciente.",
+        "correta": true,
+        "explicacao": "Esta é a definição conceitual de tratamentos fúteis ou potencialmente inapropriados: intervenções que trazem apenas ganho biológico mínimo ou inexistente frente ao sofrimento ou à ausência de dignidade para o paciente."
+      }
+    ],
+    "id": "q_1796846687994_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 54 anos, diabética, em Abordagem Paliativa Plena por ser portadora de carcinoma espinocelular de esôfago localmente avançado, interna para manejo de dor associada a alteração da sensibilidade local de caráter pulsante e irradiada para mandíbula. Previamente utilizava apenas analgésicos simples. Em avaliação: EVA 9/10 LANSS: 18 ESAS--DOR:9/10. Qual a opção mais adequada de prescrição?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Codeína 30mg VO de 6 em 6 horas, Morfina 2mg EV ACM (dose de resgate), óleo mineral 10 mL VO cedo, Amitriptilina 25mg VO a noite e reavaliação no dia seguinte para avaliar a necessidade de acréscimo de antiinflamatórios e dipirona.",
+        "correta": false,
+        "explicacao": "Para uma dor de intensidade severa (EVA 9/10) em paciente em cuidados paliativos, iniciar com opioides fracos como a codeína é inadequado; o recomendado é iniciar com opioide forte."
+      },
+      {
+        "letra": "B",
+        "texto": "Tramadol 100mg EV ACM de demanda por dor intensa até de 8 em 8 horas, dipirona 1 g VO de 6 em 6 horas, Gabapentina 300mg de 8 em 8 horas e Sertralina 50mg VO cedo e reavaliação a cada 2 horas para definição de necessidade de prescrição de opioide de horário.",
+        "correta": false,
+        "explicacao": "O uso de tramadol apenas 'se necessário' (ACM) para dor severa (EVA 9/10) é ineficaz, e a sertralina não é o adjuvante de escolha para dor neuropática."
+      },
+      {
+        "letra": "C",
+        "texto": "Morfina 10mg e Midazolam 5 mg EV em bomba de infusão contínua (BIC), Morfina 2mg EV, ACM e Midazolam 2mg ACM (doses de resgate), Dipirona 1g de 6 em 6 horas, Carbamazepina 400mg 8/8h, cetoprofeno 100mg VO 12/12h, reavaliações de hora em hora para avaliação de necessidade de resgates e ajuste da BIC.",
+        "correta": false,
+        "explicacao": "Iniciar infusão contínua de midazolam (sedação paliativa) sem antes tentar o controle da dor com opioide forte em horário fixo e adjuvantes adequados é conduta precipitada."
+      },
+      {
+        "letra": "D",
+        "texto": "Morfina 2 mg EV com reavaliações a cada 15 minutos e repetição da dose acrescida de 50% da anterior até redução para ESAS -- DOR: 3/10, multiplicar por 6 a dose total utilizada para definição do total requisitado em 24h, Morfina 1/10 a 1/6 da dose de 24 horas EV ACM (dose de resgate), dipirona 1g VO de 6 em 6 horas, Gabapentina 300mg a noite, Bisacodil 5mg VO uma vez ao dia, Metoclopramida 10mg VO de 8 em 8 horas.",
+        "correta": true,
+        "explicacao": "Esta alternativa descreve o protocolo correto de titulação rápida com opioide intravenoso para dor grave (EVA 9/10), associando analgésicos simples, adjuvante para dor neuropática (gabapentina) e prevenção de efeitos adversos (laxativo e antiemético)."
+      }
+    ],
+    "id": "q_1796846687994_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente do sexo feminino, 57 anos, lúcida, portadora de neoplasia de cólon associada a carcinomatose peritoneal e múltiplas metástases hepáticas, relata que há aproximadamente 10 dias tem estado progressivamente mais cansada e por essa razão tem permanecido a maior parte do tempo deitada. Precisa de ajuda para caminhar, para realizar cuidados de higiene e para se alimentar. Não tem mais conseguido ler livros e revistas e pouco assiste à TV. Seu apetite reduziu muito; come apenas algumas poucas colheradas por refeição. Assinale a alternativa correta em relação ao emprego da Escala de Performance Paliativa (PPS) ao quadro dessa paciente:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O score atual é de 40%.",
+        "correta": true,
+        "explicacao": "A paciente permanece a maior parte do tempo deitada (principalmente acamada), necessita de assistência considerável para cuidados pessoais e alimentação, o que corresponde a 40% na escala PPS."
+      },
+      {
+        "letra": "B",
+        "texto": "O score atual é de 50%.",
+        "correta": false,
+        "explicacao": "O PPS de 50% indica que o paciente passa a maior parte do tempo sentado ou deitado, com capacidade de autocuidado reduzida, mas ainda independente para a maioria das necessidades básicas, o que é superior ao caso."
+      },
+      {
+        "letra": "C",
+        "texto": "O score atual é de 60%.",
+        "correta": false,
+        "explicacao": "Um score de 60% indica assistência ocasional necessária, mantendo deambulação razoável e capacidade de realizar grande parte das atividades diárias, o que não condiz com o quadro."
+      },
+      {
+        "letra": "D",
+        "texto": "O score atual estima uma probabilidade de sobrevida em 30 dias maior que 70%.",
+        "correta": false,
+        "explicacao": "Um PPS de 40% indica prognóstico de sobrevida muito mais restrito (geralmente semanas), sendo incorreto estimar sobrevida alta."
+      },
+      {
+        "letra": "E",
+        "texto": "O score atual não pode ser estimado porque esta escala não é validada para pacientes oncológicos.",
+        "correta": false,
+        "explicacao": "A Escala de Performance Paliativa (PPS) foi validada originalmente em pacientes oncológicos e é amplamente utilizada nesse grupo."
+      }
+    ],
+    "id": "q_1796846687994_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 72 anos, queixa-se de dor intensa há 2 semanas, em tórax anterior direito, além de dispneia. Recebeu o diagnóstico de câncer de pulmão há 6 meses e está sob cuidados paliativos. Está fazendo uso de paracetamol, sem controle da dor. Nega febre. Ao exame físico e radiológico, foram descartados derrame pleural e atelectasia, verificando-se grande massa tumoral em pulmão direito. Encontra-se em regular estado geral, com frequência respiratória de 30 ipm, saturação de O2 de 94%, dor atual de intensidade 8 em 10. Qual é a melhor opção para controle de sintomas neste momento?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Morfina.",
+        "correta": true,
+        "explicacao": "A paciente apresenta dor de intensidade severa (8/10) refratária a analgésicos simples e dispneia com taquipneia. A morfina é o opioide de escolha para o manejo concomitante da dor intensa e da dispneia em cuidados paliativos."
+      },
+      {
+        "letra": "B",
+        "texto": "Tramadol.",
+        "correta": false,
+        "explicacao": "O tramadol é um opioide fraco, inadequado para o manejo de dor de forte intensidade (8/10)."
+      },
+      {
+        "letra": "C",
+        "texto": "Dipirona.",
+        "correta": false,
+        "explicacao": "A dipirona é um analgésico simples e já se mostrou ineficaz isoladamente, visto que a paciente já fazia uso de paracetamol sem melhora e a dor é de forte intensidade."
+      },
+      {
+        "letra": "D",
+        "texto": "Metadona.",
+        "correta": false,
+        "explicacao": "Embora a metadona seja um opioide forte excelente, a morfina é o opioide de primeira escolha para o início do tratamento de dor oncológica severa e dispneia aguda."
+      }
+    ],
+    "id": "q_1796846687994_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
     "enunciado": "Um paciente de 92 anos de idade, portador de demência de Alzheimer em fase avançada (FAST 7), deu entrada no hospital por quadro de dispneia e dessaturação, presença de estertores grossos, bilateralmente, e roncos. Encontra-se pouco contactante com FR de 28 pm, FC de 105 bpm, PA de 95x65 mmHg e saturação de oxigênio de 92%. A cuidadora que o acompanhava apresentou uma carta escrita por sua geriatra, orientando que, por diretivas do próprio paciente em fase mais lúcida, ele não desejava ser submetido a medidas invasivas, como intubação orotraqueal, hemodiálise, droga vasoativa e reanimação cardiopulmonar. Com base nessa situação hipotética, assinale alternativa correta.",
     "alternativas": [
       {
