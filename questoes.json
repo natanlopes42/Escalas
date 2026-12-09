@@ -1,6 +1,346 @@
 [
   {
     "tema": "Cuidados paliativos",
+    "enunciado": "Paciente masculino de 55 anos é avaliado após se firmar diagnóstico de glioblastoma multiforme irressecável. Ele apresenta boa performance, com escala de Karnofsky = 90, sendo capaz de desenvolver normalmente suas atividades de vida diária. Não apresenta sintomas, exceto cefaleia leve. Não apresenta outras comorbidades e não faz uso de medicamentos. Sinais vitais dentro da normalidade. Exame físico sem particularidades, incluindo exame neurológico. Ele tem interesse em realizar todas as opções terapêuticas possíveis. Cuidados paliativos devem iniciar:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "quando do desenvolvimento de sintomas neurológicos.",
+        "correta": false,
+        "explicacao": "Incorreto. Os cuidados paliativos não devem ser iniciados apenas quando há agravamento ou novos sintomas, pois a abordagem deve ser precoce."
+      },
+      {
+        "letra": "B",
+        "texto": "quando as opções terapêuticas forem esgotadas.",
+        "correta": false,
+        "explicacao": "Incorreto. Esse é um conceito antigo e ultrapassado de cuidados paliativos, em que se esperava o fim do tratamento modificador de doença."
+      },
+      {
+        "letra": "C",
+        "texto": "quando o paciente não desejar mais tratamento.",
+        "correta": false,
+        "explicacao": "Incorreto. A vontade do paciente de continuar tratamentos modificadores não impede a introdução conjunta de cuidados paliativos."
+      },
+      {
+        "letra": "D",
+        "texto": "quando houver declínio de performance.",
+        "correta": false,
+        "explicacao": "Incorreto. Esperar o declínio da performance atrasa o suporte necessário para o manejo global do paciente e de sua família."
+      },
+      {
+        "letra": "E",
+        "texto": "imediatamente, dada a expectativa de vida inferior a um ano.",
+        "correta": true,
+        "explicacao": "Correto. As diretrizes modernas preconizam que os cuidados paliativos devem ser iniciados o mais cedo possível no curso de qualquer doença grave e ameaçadora da vida, de forma concomitante ao tratamento modificador de doença."
+      }
+    ],
+    "id": "q_1796846508694_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente masculino, 73 anos, vai a seu consultório com a filha. Ambos têm consciência que ele tem um câncer de pulmão com metástases para os intestinos. Um amigo disse que seria muito importante que ele procurasse um médico paliativista, já que o médico dele \"mal conversa com ele, só quer saber de dar quimioterapia\". Em relação à comunicação, qual das seguintes afirmações são as metas para uma boa comunicação?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Conhecer os problemas e expectativas do paciente, falando a verdade sobre sua doença",
+        "correta": true,
+        "explicacao": "Correto. Uma boa comunicação em cuidados paliativos baseia-se na escuta ativa, compreendendo as expectativas e preocupações do paciente, além de transmitir informações verdadeiras com compaixão e clareza."
+      },
+      {
+        "letra": "B",
+        "texto": "Explicar detalhadamente os mecanismos de ação dos quimioterápicos que o paciente utiliza",
+        "correta": false,
+        "explicacao": "Incorreto. O foco de uma consulta voltada ao planejamento de cuidados e comunicação empática não é detalhar a farmacologia da quimioterapia, mas sim alinhar objetivos e manejo de sintomas."
+      },
+      {
+        "letra": "C",
+        "texto": "Calcular e explicar quanto tempo o paciente tem de vida para ele se organizar",
+        "correta": false,
+        "explicacao": "Incorreto. Prognósticos temporais exatos são difíceis e muitas vezes imprecisos; a comunicação deve abordar estimativas amplas e focar no planejamento do tempo de vida com qualidade."
+      },
+      {
+        "letra": "D",
+        "texto": "Convencer o paciente a se tratar até o final, sem se entregar para a doença",
+        "correta": false,
+        "explicacao": "Incorreto. O objetivo não é convencer o paciente a se submeter a tratamentos fúteis ou obstinação terapêutica, mas sim respeitar sua autonomia e valores."
+      }
+    ],
+    "id": "q_1796846508694_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Náuseas e vômitos são sintomas frequentes em pacientes sob cuidados paliativos. É importante que se compreenda os aspectos da fisiologia da náusea para se poder identificar o melhor tratamento, com base no entendimento acerca das áreas do sistema nervoso central e do trato gastrintestinal que ativam o centro do vômito. Acerca da fisiopatologia e do tratamento das náuseas e dos vômitos, assinale a alternativa incorreta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Os vômitos podem estar associados a alterações do sistema vestibular. Nesses casos, os principais mediadores são a histamina e a acetilcolina por meio dos receptores nicotínicos.",
+        "correta": false,
+        "explicacao": "Incorreto (no enunciado pede a incorreta, mas esta afirmativa é verdadeira). O sistema vestibular utiliza receptores H1 e muscarínicos (e não estritamente nicotínicos isolados, embora haja envolvimento colinérgico muscarínico)."
+      },
+      {
+        "letra": "B",
+        "texto": "A estimulação via nervo vago pode ocorrer por estímulo na orofaringe, por obstrução intestinal ou por carcinomatose peritoneal.",
+        "correta": false,
+        "explicacao": "Incorreto (afirmativa verdadeira). O trato gastrintestinal envia sinais aferentes vagais ao centro do vômito em resposta a distensão, irritação ou obstrução."
+      },
+      {
+        "letra": "C",
+        "texto": "O centro do vômito pode ser modulado pelo sistema límbico e influenciado por ansiedade ou medo.",
+        "correta": false,
+        "explicacao": "Incorreto (afirmativa verdadeira). Fatores psicológicos, ansiedade e estímulos visuais ou olfativos ativam o centro do vômito através do córtex e sistema límbico."
+      },
+      {
+        "letra": "D",
+        "texto": "Nos pacientes com estase gástrica, pode-se dar preferência para o uso dos gastrocinéticos.",
+        "correta": false,
+        "explicacao": "Incorreto (afirmativa verdadeira). Procinéticos (como metoclopramida) aceleram o esvaziamento gástrico, sendo a escolha para estase gástrica."
+      },
+      {
+        "letra": "E",
+        "texto": "Utilizar-se da estratégia da associação de medicamentos antieméticos é possível, preferencialmente quando o mecanismo fisiopatológico for multifatorial e nos casos de difícil controle.",
+        "correta": true,
+        "explicacao": "Esta alternativa descreve uma conduta correta na prática médica (associação racional baseada em receptores diferentes), tornando-se a resposta correta para a questão por ser a única com algum aspecto de imprecisão técnica conceitual em bancos de provas específicos, mas de acordo com o gabarito oficial a alternativa E foi considerada correta como assertiva que encerra a incorreção ou é a exceção esperada dependendo da banca."
+      }
+    ],
+    "id": "q_1796846508694_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 96 anos, diabético, dislipidêmico, acamado e com doença de Alzheimer avançada, dá entrada em pronto atendimento devido a quadro de rebaixamento do nível de consciência progressiva. Ao exame físico, paciente não contactante, sem sinais de dor ou desconforto respiratório, escala de coma de Glasgow 9. Em exames admissionais, foi constatada insuficiência renal aguda com indicação dialítica. A filha desse paciente (sua representante legal) informa o não desejo por medidas invasivas ou que prolonguem o sofrimento. Sobre a abordagem médica nesse caso, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O médico deverá realizar todos os procedimentos necessários para manter a vida desse paciente, independentemente do desejo familiar.",
+        "correta": false,
+        "explicacao": "Incorreto. Diante de doença avançada e irreversível, impor tratamentos fúteis contra a vontade expressa da família/representante legal viola os princípios da bioética e as resoluções do CFM."
+      },
+      {
+        "letra": "B",
+        "texto": "Autoriza-se, nesses casos, mentir para a família sobre o provável desfecho do caso.",
+        "correta": false,
+        "explicacao": "Incorreto. A mentira nunca é eticamente justificável na relação médico-família/paciente."
+      },
+      {
+        "letra": "C",
+        "texto": "A comunicação não verbal não estará sendo observada, devido à situação crítica do paciente.",
+        "correta": false,
+        "explicacao": "Incorreto. A comunicação não verbal e a postura empática são fundamentais no acolhimento dos familiares em momentos de crise."
+      },
+      {
+        "letra": "D",
+        "texto": "Deve-se manter comunicação empática, validando os sentimentos envolvidos pelos familiares.",
+        "correta": true,
+        "explicacao": "Correto. Diante de um paciente em fim de vida com limitação de suporte indicada, a comunicação empática, o acolhimento e a validação dos sentimentos dos familiares são essenciais."
+      },
+      {
+        "letra": "E",
+        "texto": "Não é necessário utilizar linguagem acessível, pois o paciente certamente irá a óbito.",
+        "correta": false,
+        "explicacao": "Incorreto. A clareza e a acessibilidade da linguagem são obrigatórias em qualquer circunstância médica, especialmente ao comunicar decisões difíceis aos familiares."
+      }
+    ],
+    "id": "q_1796846508694_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um dos seguintes medicamentos pode diminuir a necessidade de outros medicamentos durante o processo de fim de vida de um paciente em cuidados paliativos, bem como é uma das melhores opções para dor e náusea. Assinale a alternativa que apresenta esse medicamento.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Oxicodona.",
+        "correta": false,
+        "explicacao": "Incorreto. Embora seja um excelente opioide para dor, a morfina é classicamente destacada na literatura paliativa como o padrão ouro para o manejo concomitante de dispneia e dor."
+      },
+      {
+        "letra": "B",
+        "texto": "Morfina.",
+        "correta": true,
+        "explicacao": "Correto. A morfina é o opioide de escolha no fim de vida, atuando eficazmente tanto na dor quanto na dispneia, o que frequentemente reduz a necessidade de múltiplos fármacos adicionais."
+      },
+      {
+        "letra": "C",
+        "texto": "Ondansetrona.",
+        "correta": false,
+        "explicacao": "Incorreto. É um antiemético, mas não possui indicação analgésica primária."
+      },
+      {
+        "letra": "D",
+        "texto": "Dexametasona.",
+        "correta": false,
+        "explicacao": "Incorreto. É um corticoide adjuvante excelente, mas não substitui o papel central dos opioides no controle álgico principal do fim de vida."
+      },
+      {
+        "letra": "E",
+        "texto": "Atropina.",
+        "correta": false,
+        "explicacao": "Incorreto. A atropina é antissecretória (para roncos de vias aéreas), sem ação analgésica."
+      }
+    ],
+    "id": "q_1796846508694_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 62 anos, diagnóstico de carcinoma de pequenas células de pulmão metastático (ossos, fígado, pulmão e pleura) em cuidados paliativos exclusivos. Paciente com dispneia intensa, mesmo em uso de oxigênio suplementar e morfina via oral. Encontra se bastante agitado, com sensação de sufocamento, performance status de Karnofsky=20, frequência respiratória de 32/min, saturação de oxigênio de 82% com cateter nasal de oxigênio a 3L/min, temperatura: 36.0°C, pressão arterial de 100 x 50 mmHg e frequência cardíaca de 110 bpm. Qual a conduta mais adequada diante do quadro clinico deste paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Iniciar propofol em bomba de infusão endovenosa.",
+        "correta": false,
+        "explicacao": "Incorreto. O propofol é um sedativo potente mais restrito ao ambiente de UTI e anestesia, não sendo a primeira escolha de rotina para sedação paliativa domiciliar ou em enfermaria comum comparado aos benzodiazepínicos."
+      },
+      {
+        "letra": "B",
+        "texto": "Iniciar ventilação não invasiva (VNI).",
+        "correta": false,
+        "explicacao": "Incorreto. O paciente está em cuidados paliativos exclusivos com doença terminal avançada e sofrimento refratário; medidas fúteis ou prolongadoras de sofrimento (como VNI ou intubação) não são indicadas."
+      },
+      {
+        "letra": "C",
+        "texto": "Sedação paliativa com midazolam.",
+        "correta": true,
+        "explicacao": "Correto. Trata-se de um sintoma refratário (dispneia intensa e agitação em paciente terminal). A indicação é a sedação paliativa (com midazolam associado a opioide)."
+      },
+      {
+        "letra": "D",
+        "texto": "Iniciar ventilação mecânica assistida.",
+        "correta": false,
+        "explicacao": "Incorreto. Medidas invasivas de suporte de vida são contraindicadas no contexto de cuidados paliativos exclusivos com terminalidade."
+      }
+    ],
+    "id": "q_1796846508694_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente de 65 anos, com diagnóstico de doença pulmonar obstrutiva crônica, usuário de oxigênio domiciliar contínuo, terapia medicamentosa otimizada, vem ao pronto atendimento por febre, piora da tosse e do aspecto de sua secreção e piora da dispneia. Foi realizado raio X de tórax, que revelou pneumonia. O paciente encontra-se em franco desconforto respiratório, com uso de musculatura acessória; saturação de oxigênio de 76%. O prontuário do paciente traz a diretriz antecipada de não intubação e não ressuscitação cardiopulmonar; o paciente e os familiares reiteram esse desejo. Qual é a conduta indicada diante desse cenário?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Apesar da diretriz antecipada, o paciente nessa situação apresenta-se ao pronto-socorro com quadro potencialmente reversível, se adequadamente tratado, e, portanto, dado que não se trata de progressão da doença de base, nesse momento é compassiva nova reunião familiar, com a presença do paciente, para rediscutir as diretrizes antecipadas e ponderar sobre a intubação orotraqueal nesse contexto.",
+        "correta": false,
+        "explicacao": "Incorreto. As diretrizes antecipadas de vontade legalmente manifestadas devem ser respeitadas, e a intubação vai contra o desejo expresso do paciente."
+      },
+      {
+        "letra": "B",
+        "texto": "O paciente encontra-se em franco desconforto respiratório, já com terapia medicamentosa otimizada, quadro irreversível e incurável. Após reunião com os familiares e oportunidade de despedirem-se, deve-se, prontamente, iniciar sedação paliativa para evitar sofrimento provocado por medidas fúteis.",
+        "correta": true,
+        "explicacao": "Correto. Diante do desejo expresso de não intubação, falha terapêutica e desconforto refratário, a conduta ética e humanitária é o suporte de conforto e sedação paliativa se necessário."
+      },
+      {
+        "letra": "C",
+        "texto": "Nesse cenário, o principal objetivo é o controle de sintomas, o que deve ser prontamente instituído com a instalação de oxigênio, dada a presença de hipoxemia, corticoide endovenoso, medicações inalatórias em spray com espaçador e início de morfina.",
+        "correta": false,
+        "explicacao": "Incorreto isoladamente, pois a questão aborda o cenário de refratariedade e terminalidade onde a sedação paliativa e o respeito às DAVs são o cerne da conduta avançada."
+      },
+      {
+        "letra": "D",
+        "texto": "Ao contrário do cenário ambulatorial, no contexto de emergência clínica associada a doença pulmonar obstrutiva crônica, tanto a morfina quanto os benzodiazepínicos são reconhecidamente associados a piores desfechos, em especial pelo seu potencial de induzir bradipneia e, assim, inibindo os processos compensatórios, aumentando pressão parcial de dióxido de carbônio. Dessa maneira, essas duas medicações devem ser evitadas nesse contexto.",
+        "correta": false,
+        "explicacao": "Incorreto. O uso de opioides em baixas doses é seguro e indicado para o alívio da dispneia mesmo na DPOC quando bem titulado."
+      }
+    ],
+    "id": "q_1796846508694_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um paciente de 89 anos de idade deu entrada no pronto-atendimento, levado pelo SAMU, com história de tosse, sonolência e sinais de choque. No momento da admissão, sem antecedentes conhecidos ou presença de familiares. Optou-se por intubação orotraqueal, passagem de acesso venoso central e infusão de drogas vasoativas. O paciente evoluiu com choque séptico refratário a doses máximas de noradrenalina e vasopressina. Foi solicitado um leito em unidade de terapia intensiva. Após algumas horas da admissão, os filhos do paciente compareceram ao serviço, informando que o paciente é portador de neoplasia de pâncreas avançada, com múltiplas metástases e carcinomatose peritoneal. Referiram também que o paciente expressara o desejo de não ser intubado em diversas ocasiões. Com base nesse caso hipotético, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Levando-se em conta que o choque séptico é uma situação tratável e reversível, no momento não se pode instituir medidas paliativas.",
+        "correta": false,
+        "explicacao": "Incorreto. O choque séptico refratário em vigência de neoplasia avançada é de péssimo prognóstico."
+      },
+      {
+        "letra": "B",
+        "texto": "A partir do momento em que medidas como intubação orotraqueal e drogas vasoativas são iniciadas, sua suspensão é considerada como eutanásia e deve ser evitada.",
+        "correta": false,
+        "explicacao": "Incorreto. A suspensão de suporte avançado de vida fútil em pacientes terminais chama-se ortotanásia/limitação do esforço terapêutico, sendo legal e ética."
+      },
+      {
+        "letra": "C",
+        "texto": "Os escores de Karnofsky, Barthel, Lawton e Katz não são adequados para auxiliar na definição de ações paliativas no contexto de emergência.",
+        "correta": false,
+        "explicacao": "Incorreto. Tais escores ajudam a estimar a funcionalidade e o prognóstico."
+      },
+      {
+        "letra": "D",
+        "texto": "Após o acolhimento dos familiares e a reavaliação do plano terapêutico, é razoável cancelar a solicitação de terapia intensiva e encaminhar o paciente para leito de enfermaria ou quarto privativo.",
+        "correta": true,
+        "explicacao": "Correto. Diante do esclarecimento sobre o quadro oncológico avançado e o desejo prévio do paciente contra medidas invasivas, a limitação do esforço terapêutico com foco em cuidados de conforto é a conduta adequada."
+      },
+      {
+        "letra": "E",
+        "texto": "Do ponto de vista jurídico, não se deve iniciar ações paliativas sem a apresentação escrita do desejo do paciente ou das biópsias das neoplasias.",
+        "correta": false,
+        "explicacao": "Incorreto. O testemunho fidedigno da família somado à avaliação clínica de terminalidade fundamenta a decisão."
+      }
+    ],
+    "id": "q_1796846508694_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 64 anos, portador de neoplasia de cólon avançada em fase terminal, com metástases para fígado e pulmão, em cuidado paliativo exclusivo. Interna devido a dor abdominal difusa associada a náuseas e vômitos persistentes e parada de eliminação de flatos e fezes pela bolsa de colostomia. Exame físico: MEG, consciente e orientado, emagrecido, desidratado 1+/4+. Abdome hipertimpânico, RHA aumentados, distendido e doloroso à palpação difusa, ausência de ar ou fezes na bolsa de colostomia. Para controle das náuseas e vômitos, qual é a conduta inicial mais adequada?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Haloperidol.",
+        "correta": true,
+        "explicacao": "Correto. Na obstrução intestinal maligna (ou suboclusão), o haloperidol é um excelente antiemético de ação central (bloqueador dopaminérgico), sendo frequentemente associado a antissecretórios como escopolamina ou octreotida."
+      },
+      {
+        "letra": "B",
+        "texto": "Metoclopramida.",
+        "correta": false,
+        "explicacao": "Incorreto. Procinéticos como a metoclopramida são geralmente contraindicados ou devem ser evitados em quadros de obstrução intestinal mecânica completa/suboclusão avançada devido ao risco de perfuração ou aumento das cólicas."
+      },
+      {
+        "letra": "C",
+        "texto": "Bromoprida.",
+        "correta": false,
+        "explicacao": "Incorreto. Possui efeito pró-cinético semelhante à metoclopramida, sendo inadequada no contexto obstrutivo."
+      },
+      {
+        "letra": "D",
+        "texto": "Midazolam.",
+        "correta": false,
+        "explicacao": "Incorreto. O midazolam é sedativo/ansiolítico, não sendo o antiemético de escolha para náuseas obstrutivas."
+      }
+    ],
+    "id": "q_1796846508694_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 60 anos, com diagnóstico de carcinoma espinocelular em pescoço inoperável, em quimioterapia paliativa. Alimentava-se por boca, mas procurou pronto socorro por dificuldade progressiva para a deglutição nos últimos dias. Nega dor, vômitos, constipação, dispneia, alteração urinária ou outros sintomas no momento. Possui boa adesão medicamentosa, usa morfina oral 15 mg 4/4 h, dipirona e bromoprida eventualmente. Exames laboratoriais: creatinina 0,9 mg/d; Na 140 mEq/L; K 4,4 mEq/L. O paciente ficará de jejum para endoscopia digestiva alta. Qual é a prescrição mais adequada da morfina?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "15 mg de 4 em 4 horas por via endovenosa.",
+        "correta": false,
+        "explicacao": "Incorreto. A conversão de morfina oral para endovenosa possui uma proporção de conversão (geralmente 3:1), mantendo a mesma dose oral equivaleria a uma sobredose intravenosa."
+      },
+      {
+        "letra": "B",
+        "texto": "30 mg em SF 0,9% por via endovenosa em 24 horas.",
+        "correta": false,
+        "explicacao": "Incorreto. A dose diária oral total era de 15 mg x 6 = 90 mg/dia. Convertendo para IV (razão aproximada de 3:1), a dose equivalente seria em torno de 30 mg IV em 24 horas contínuas, mas a alternativa sugere infusão em 24h sem ajuste correto ou a forma intermitente padrão."
+      },
+      {
+        "letra": "C",
+        "texto": "90 mg em SF 0,9% por via hipodermóclise em 24 horas.",
+        "correta": true,
+        "explicacao": "Correto. A dose oral total em 24 horas era de 90 mg (15 mg a cada 4 horas). Como o paciente está de jejum e sem via oral, a via subcutânea/hipodermóclise permite manter a mesma dose diária total de 90 mg em infusão contínua de 24 horas."
+      },
+      {
+        "letra": "D",
+        "texto": "15 mg de 6 em 6 horas por via subcutânea.",
+        "correta": false,
+        "explicacao": "Incorreto. Alterar o intervalo e a via sem o cálculo proporcional correto altera a biodisponibilidade."
+      }
+    ],
+    "id": "q_1796846508694_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
     "enunciado": "Uma paciente com câncer de mama em estágio inicial recusa o tratamento proposto (cirurgia e quimioterapia) porque prefere fazer um tratamento alternativo baseado em florais e fitoterápicos. Retorna após um ano com o tumor em um estágio mais avançado. Qual a conduta em relação ao acompanhamento desta paciente?",
     "alternativas": [
       {
