@@ -1,6 +1,340 @@
 [
   {
     "tema": "Cuidados paliativos",
+    "enunciado": "Assinale a alternativa que apresenta um analgésico não opiáceo, não pertencente à classe dos anti-inflamatórios não esteroides.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Ibuprofeno",
+        "correta": false,
+        "explicacao": "O ibuprofeno pertence à classe dos anti-inflamatórios não esteroides (AINEs)."
+      },
+      {
+        "letra": "B",
+        "texto": "Paracetamol",
+        "correta": true,
+        "explicacao": "O paracetamol é um analgésico não opiáceo e não pertence à classe dos AINEs (não possui ação anti-inflamatória significativa)."
+      },
+      {
+        "letra": "C",
+        "texto": "Celecoxibe",
+        "correta": false,
+        "explicacao": "O celecoxibe é um anti-inflamatório não esteroide (AINE), especificamente um inibidor seletivo da COX-2."
+      },
+      {
+        "letra": "D",
+        "texto": "Naproxeno",
+        "correta": false,
+        "explicacao": "O naproxeno é um anti-inflamatório não esteroide (AINE)."
+      },
+      {
+        "letra": "E",
+        "texto": "Diclofenaco",
+        "correta": false,
+        "explicacao": "O diclofenaco pertence à classe dos anti-inflamatórios não esteroides (AINEs)."
+      }
+    ],
+    "id": "q_1796846967514_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Considerando o conceito de cuidados paliativos exclusivos ou complementares, os cuidados paliativos devem ser aplicados, de forma restrita,",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "aos pacientes que não têm indicação de qualquer tratamento curativo.",
+        "correta": false,
+        "explicacao": "Os cuidados paliativos podem e devem ser iniciados precocemente, concomitantes ao tratamento modificador da doença (cuidados complementares), e não apenas quando o tratamento curativo se esgota."
+      },
+      {
+        "letra": "B",
+        "texto": "aos pacientes em fase terminal de doença incurável.",
+        "correta": false,
+        "explicacao": "Embora sejam fundamentais no fim de vida, sua aplicação não se restringe apenas à fase terminal."
+      },
+      {
+        "letra": "C",
+        "texto": "aos pacientes com doença ameaçadora da vida.",
+        "correta": true,
+        "explicacao": "Segundo a OMS, os cuidados paliativos devem ser aplicados a qualquer paciente que enfrente uma doença que ameace a vida, independentemente do estágio."
+      },
+      {
+        "letra": "D",
+        "texto": "aos pacientes com doenças progressivas e avançadas.",
+        "correta": false,
+        "explicacao": "Embora abranja esses pacientes, a definição mais ampla e correta inclui qualquer condição ameaçadora da vida desde o diagnóstico."
+      }
+    ],
+    "id": "q_1796846967514_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Uma mulher de 33 anos, com quadro de ascite e dor abdominal, foi admitida em hospital geral para propedêutica. Durante a investigação, foi concluído um diagnóstico de carcinoma de ovário metastático para pulmão, fígado e peritônio. Sendo necessário dar a notícia desse diagnóstico para a paciente, que não tem, ainda, percepção da gravidade do quadro. Assinale a alternativa que detalha de forma mais adequada a postura esperada do profissional de saúde diante dessa situação.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "É considerado adequado delegar tal função para profissionais da psicologia, uma vez que esses têm mais preparo para comunicar esse tipo de notícia.",
+        "correta": false,
+        "explicacao": "A comunicação de más notícias é uma atribuição médica fundamental, embora a equipe multidisciplinar possa auxiliar no suporte emocional posterior."
+      },
+      {
+        "letra": "B",
+        "texto": "Assim como cirurgiões se preparam para grandes cirurgias, clínicos devem desenvolver abordagens estruturadas para discutir planos terapêuticos e dar notícias difíceis.",
+        "correta": true,
+        "explicacao": "O uso de protocolos estruturados (como o SPIKES) é uma habilidade que todo médico deve desenvolver para a comunicação eficaz de más notícias."
+      },
+      {
+        "letra": "C",
+        "texto": "Considera-se adequado dar a notícia em local reservado e primeiramente para familiares antes do paciente, para decidir se o paciente deve receber tal informação.",
+        "correta": false,
+        "explicacao": "O paciente é o titular do direito de saber sobre sua própria saúde; a família só decide se o paciente for incapaz de consentir ou expressamente recusar a informação."
+      },
+      {
+        "letra": "D",
+        "texto": "Por se tratar de doença grave, essa paciente deve receber a notícia de um profissional especialista em cuidados paliativos, uma vez que eles são profissionais treinados em dar notícias difíceis.",
+        "correta": false,
+        "explicacao": "Embora especialistas em cuidados paliativos tenham grande habilidade, o médico assistente responsável pelo caso deve estar preparado para essa comunicação."
+      },
+      {
+        "letra": "E",
+        "texto": "Não se deve revelar a gravidade do quadro à paciente, uma vez que isso pode causar sofrimento mental grave e interferir no seu tratamento.",
+        "correta": false,
+        "explicacao": "A conspiração do silêncio viola a autonomia do paciente e prejudica o planejamento de seus cuidados."
+      }
+    ],
+    "id": "q_1796846967514_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente masculino, 68 anos, portador de adenocarcinoma pulmonar metastático, é internado para controle de dor óssea refratária. Relata uso domiciliar de tramadol 100 mg de 6/6h sem alívio adequado da dor (escala visual analógica = 8/10). Ao exame físico, apresenta-se desidratado, com performance status ECOG 2. Os exames laboratoriais mostram: cálcio total 12,8 mg/dL (VR: 8,5-10,5); cálcio ionizado 1,45 mmol/L (VR: 1,12-1,32); creatinina 1,4 mg/dL (VR: 0,7-1,2) ureia 52 mg/dL (VR: 15-45); clearance de creatinina estimado 55 mL/min/1.73m²; sódio 138 mEq/L; potássio 4,2 mEq/L; ALT 28 U/L; AST 32 U/L (função hepática normal). Acerca da conduta terapêutica mais adequada para o controle da dor nesse paciente, é correto afirmar que",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "inclui rotação para morfina oral de liberação imediata 10 mg. de 4/4h, associada a pamidronato 90 mg EV e dexametasona 4 mg/dia. hidraten",
+        "correta": false,
+        "explicacao": "Contém condutas parciais, mas a metadona (presente na alternativa D) ou rotação adequada para opioide forte com consideração da hipercalcemia é o manejo padrão."
+      },
+      {
+        "letra": "B",
+        "texto": "consiste em manter tramadol na dose atual, adicionar gabapentina 300 mg, de 8/8h, e iniciar ácido zoledrônico 4 mg EV.",
+        "correta": false,
+        "explicacao": "O tramadol já se mostrou ineficaz (dor 8/10) e há necessidade de opioide forte."
+      },
+      {
+        "letra": "C",
+        "texto": "envolve substituição por fentanil transdérmico 25 mcg/h, hidratação vigorosa e pamidronato 90 mg EV, após-correção da função renal.",
+        "correta": false,
+        "explicacao": "Fentanil transdérmico não é ideal para dor aguda não controlada pelo início rápido e ajuste complexo."
+      },
+      {
+        "letra": "D",
+        "texto": "compreende rotação para metadona 2,5 mg VO de 8/8h, dexametasona 8 mg/dia e pamidronato 90 mg EV, após hidratação adequada.",
+        "correta": true,
+        "explicacao": "O paciente apresenta dor forte refratária a opioide fraco (indicando rotação para opioide forte), além de hipercalcemia grave secundária à neoplasia (tratada com hidratação e bifosfonato como pamidronato) e dor óssea (beneficiada por corticoide)."
+      },
+      {
+        "letra": "E",
+        "texto": "abrange substituição por fentanil transdérmico 12 mcg/h, dexametasona 4 mg/dia, ácido zoledrônico 4 mg EV concomitante à hidratação e morfina EV, para analgesia de resgate imediata.",
+        "correta": false,
+        "explicacao": "Fentanil transdérmico não é indicado para titulação rápida de dor forte descontrolada."
+      }
+    ],
+    "id": "q_1796846967514_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente, 81 anos, sexo feminino, apresenta hipertensão arterial, diabetes mellitus, hipotireoidismo e neoplasia maligna de ovário com carcinomatose peritoneal. Faz uso domiciliar de tramadol 100 mg 6/6 horas e dipirona 1 g 6/6 horas para controle de dor abdominal. Vem em consulta ambulatorial, com piora da dor abdominal, e queixando-se de náuseas, além de dificuldade de aderência com a posologia frequente. Exames laboratoriais de controle evidenciaram piora da função renal. Com base no caso clínico, a conduta inicial mais adequada para o manejo da dor dessa paciente, após a suspensão do tramadol, é",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "morfina 10 mg, 4/4 horas.",
+        "correta": true,
+        "explicacao": "A morfina é o opioide forte de escolha, com boa eficácia, sendo preferível à codeína ou tramadol em idosos com insuficiência renal leve/moderada, devendo-se atentar ao acúmulo de metabólitos, mas amplamente recomendada com ajuste de intervalo."
+      },
+      {
+        "letra": "B",
+        "texto": "metadona 5 mg, 12/12 horas.",
+        "correta": false,
+        "explicacao": "A metadona é excelente, mas geralmente reservada para especialistas ou casos mais complexos de rotação de opioides devido à sua farmacocinética imprevisível."
+      },
+      {
+        "letra": "C",
+        "texto": "codeína 30 mg, 4/4 horas.",
+        "correta": false,
+        "explicacao": "A codeína é um opioide fraco que se mostrou ineficaz ou inadequado comparado à necessidade de transição para opioide forte, além de ser um pró-fármaco dependente do CYP2D6."
+      },
+      {
+        "letra": "D",
+        "texto": "oxicodona 5 mg, 12/12 horas.",
+        "correta": false,
+        "explicacao": "Embora a oxicodona seja uma boa opção de opioide forte, a morfina costuma ser a primeira escolha padrão nas diretrizes de cuidados paliativos."
+      }
+    ],
+    "id": "q_1796846967514_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Quanto ao manejo da dispneia refratária em pacientes com doença avançada em cuidados paliativos, assinale a alternativa correta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A morfina em baixas doses, titulada de forma gradual, é considerada tratamento de primeira linha para dispneia refratária em pacientes com doença avançada, mesmo na ausência de dor, desde que haja monitorização cuidadosa.",
+        "correta": true,
+        "explicacao": "Opioides em baixas doses são o tratamento farmacológico de primeira linha para dispneia refratária em cuidados paliativos, reduzindo a sensação de falta de ar e a resposta central ao estímulo respiratório."
+      },
+      {
+        "letra": "B",
+        "texto": "O uso de opioides para dispneia refratária é reservado apenas a pacientes que já apresentam dor intensa, sendo contraindicado quando a queixa principal é exclusivamente respiratória.",
+        "correta": false,
+        "explicacao": "Os opioides são indicados para dispneia mesmo na ausência completa de dor."
+      },
+      {
+        "letra": "C",
+        "texto": "Benzodiazepínicos isolados constituem a primeira escolha de tratamento farmacológico para dispneia refratária, por reduzirem ansiedade e melhorarem diretamente a sensação de falta de ar.",
+        "correta": false,
+        "explicacao": "Os benzodiazepínicos são adjuvantes (útteis se houver ansiedade importante associada), mas não a primeira escolha para o alívio direto da dispneia."
+      },
+      {
+        "letra": "D",
+        "texto": "A ventilação não invasiva deve ser aplicada rotineiramente em todos os pacientes com dispneia refratária em contexto paliativo, independentemente dos objetivos de cuidado previamente discutidos.",
+        "correta": false,
+        "explicacao": "Medidas invasivas ou de suporte avançado dependem estritamente dos objetivos de cuidado e preferências do paciente."
+      }
+    ],
+    "id": "q_1796846967514_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Lucas, 28 anos, sem comorbidades graves previamente conhecidas, foi recentemente diagnosticado com linfoma de Hodgkin estágio IV após seis semanas de febre persistente, sudorese noturna e perda de peso não intencional (peso habitual = 85 kg / peso atual = 68 kg). Realizará consulta com hematologista para programação de tratamento oncológico. Em relação à oferta de cuidados paliativos para esse paciente, assinale a alternativa CORRETA:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Não deve ser cogitada para esse paciente, jovem e sem comorbidades graves, com altas chances de cura;",
+        "correta": false,
+        "explicacao": "Cuidados paliativos podem e devem ser oferecidos precocemente a qualquer paciente com doença grave e ameaçadora da vida, mesmo com intenção curativa."
+      },
+      {
+        "letra": "B",
+        "texto": "Deve ser cogitada se houver falha de múltiplas linhas de tratamento, com constatação de linfoma de Hodgkin em estágio terminal;",
+        "correta": false,
+        "explicacao": "Esperar a falha de múltiplas linhas para iniciar cuidados paliativos é uma abordagem ultrapassada; o ideal é o cuidado integrado desde o diagnóstico."
+      },
+      {
+        "letra": "C",
+        "texto": "Deve ser feita imediatamente por uma equipe multiprofissional, caso disponível, juntamente com o tratamento oncológico;",
+        "correta": true,
+        "explicacao": "A abordagem paliativa precoce integrada ao tratamento modificador da doença é o padrão-ouro recomendado pela OMS para neoplasias graves."
+      },
+      {
+        "letra": "D",
+        "texto": "Deve ser cogitada se o paciente apresentar sofrimento físico ou psíquico inesperado, como dor refratária ou transtorno de adaptação.",
+        "correta": false,
+        "explicacao": "Não deve ser apenas 'cogitada' em casos de sofrimento extremo, mas sim integrada desde o início para prevenir e mitigar o sofrimento."
+      }
+    ],
+    "id": "q_1796846967514_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Leia o relato do caso a seguir. Paciente, sexo masculino, 83 anos de idade, admitido no pronto socorro portador de doença pulmonar obstrutiva crônica e em uso de oxigenioterapia domiciliar há 12 meses. Apresenta perda de 10 kg nos últimos 10 meses e várias internações nos últimos 2 anos devido a exarcebações. Há 4 semanas não consegue levantar da cama, devido a fadiga intensa. Mantém desconforto respiratório a despeito do tratamento otimizado da doença de base. Uso de antibióticos e adequada titulação de morfina em infusão contínua. De acordo com o caso relatado, qual é o manejo para este paciente, elegível para cuidados paliativos?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Intubação orotraqueal devido a refratariedade da dispneia.",
+        "correta": false,
+        "explicacao": "O paciente encontra-se em estágio avançado, com critérios de terminalidade, sendo fútil a intubação orotraqueal."
+      },
+      {
+        "letra": "B",
+        "texto": "Sedação paliativa deverá ser discutida com a família e com a equipe uma vez que neste cenário o paciente não tem autonomia.",
+        "correta": false,
+        "explicacao": "A sedação paliativa é indicada para sintomas refratários, e não de forma rotineira apenas por falta de autonomia."
+      },
+      {
+        "letra": "C",
+        "texto": "Sedação paliativa está contraindicada uma vez que acelera o processo de morte.",
+        "correta": false,
+        "explicacao": "A sedação paliativa visa o alívio do sofrimento refratário e não tem como objetivo antecipar a morte."
+      },
+      {
+        "letra": "D",
+        "texto": "Sedação paliativa está indicada se o sintoma for intolerável para o paciente.",
+        "correta": true,
+        "explicacao": "A sedação paliativa é o tratamento indicado para o alívio de sintomas refratários e intoleráveis em pacientes em fim de vida quando outras medidas falham."
+      }
+    ],
+    "id": "q_1796846967514_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Nas Redes de Atenção à Saúde (RAS), a organização sistêmica dos serviços visa superar a fragmentação e garantir a integralidade do cuidado às condições crônicas. Nesse modelo estrutural, o papel fundamental da Atenção Primária à Saúde (APS) é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Atuar como porta de entrada exclusiva apenas para opndições agudas de baixa gravidade e doenças autolimitadas.",
+        "correta": false,
+        "explicacao": "A APS atende condições agudas e crônicas, sendo o centro de comunicação e coordenação do cuidado."
+      },
+      {
+        "letra": "B",
+        "texto": "Realizar o encaminhamento direto e definitivo para a atenção terciária, cessando sua responsabilização pelo paciente.",
+        "correta": false,
+        "explicacao": "A APS mantém a responsabilização e coordena o fluxo do paciente na rede."
+      },
+      {
+        "letra": "C",
+        "texto": "Limitar-se a ações de vigilância sanitária, transferindo o cuidado clínico para os ambulatórios de especialidades.",
+        "correta": false,
+        "explicacao": "A vigilância sanitária é competência da vigilância em saúde; a APS realiza o cuidado clínico integral."
+      },
+      {
+        "letra": "D",
+        "texto": "Gerir os recursos financeiros dos hospitais de alta complexidade adstritos ao seu território geográfico.",
+        "correta": false,
+        "explicacao": "A gestão financeira dos hospitais de alta complexidade não é atribuição da APS."
+      },
+      {
+        "letra": "E",
+        "texto": "Funcionar como o centro de comunicação da RAS, exercendo a coordenação do cuidado e a ordenação da rede.",
+        "correta": true,
+        "explicacao": "Na estrutura das RAS, a Atenção Primária à Saúde atua como o centro de comunicação, coordenando o cuidado e ordenando os fluxos assistenciais."
+      }
+    ],
+    "id": "q_1796846967514_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 74 anos, com câncer de pulmão metastático avançado é admitido em uma unidade de cuidados paliativos, a pedido da família que está ciente da gravidade e da irreversibilidadedo quadro, com dispneia grave. O paciente apresenta quadro clínico irreversível, com prognóstico de vida estimado em poucas semanas. Em relação ao manejo da dispneia grave, está indicado o uso de:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "morfina",
+        "correta": true,
+        "explicacao": "A morfina é o opioide de escolha para o tratamento e alívio da dispneia grave e refratária em pacientes em cuidados paliativos."
+      },
+      {
+        "letra": "B",
+        "texto": "oxigênio guiado pela oximetria e frequência respiratória",
+        "correta": false,
+        "explicacao": "O oxigênio isoladamente não é eficaz para aliviar a dispneia se não houver hipoxemia significativa, sendo o opioide a base do tratamento."
+      },
+      {
+        "letra": "C",
+        "texto": "benzodiazepínicos mesmo sem a presença de ansiedade",
+        "correta": false,
+        "explicacao": "Benzodiazepínicos são adjuvantes úteis se houver ansiedade associada, mas não devem ser usados rotineiramente sem indicação específica."
+      },
+      {
+        "letra": "D",
+        "texto": "tramadol por via inalatória",
+        "correta": false,
+        "explicacao": "O tramadol via inalatória não é uma via padronizada ou recomendada para o manejo da dispneia em cuidados paliativos."
+      }
+    ],
+    "id": "q_1796846967514_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
     "enunciado": "Uma paciente com 37 anos tem diagnóstico de câncer de colo uterino com metástases para pulmão e pleura. Hoje ela foi internada aos seus cuidados devido à dispneia Ela tem PPS de 10%, o murmúrio vesicular está abolido no terço inferior à direita. As extremidades estão frias e cianóticas. A radiografia de tórax mostrou extenso derrame pleural. Nessa situação, deve-se considerar fundamental na abordagem terapêutica inicial:",
     "alternativas": [
       {
