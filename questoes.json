@@ -1,6 +1,204 @@
 [
   {
     "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 79 anos encontra-se acamada há cerca de um ano e meio, sem conseguir manter o controle de tronco ou sorrir. AP: doença de Alzheimer avançada, dois episódios de pneumonia aspirativa nos últimos 6 meses com hospitalização e antibioticoterapia parenteral. A indicação de gastrostomia para alimentação e hidratação constitui-se",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "uma intervenção fútil em senso estrito e não deve ser realizada de forma alguma.",
+        "correta": false,
+        "explicacao": "Incorreta, pois a gastrostomia pode ser considerada em alguns cenários, dependendo dos desejos e valores prévios da paciente e de seus familiares, não sendo uma proibição absoluta sem avaliar o contexto."
+      },
+      {
+        "letra": "B",
+        "texto": "eticamente aceitável, dependendo dos valores da paciente e de sua família, a despeito de se tratar de uma intervenção fútil em senso estrito.",
+        "correta": false,
+        "explicacao": "Incorreta, pois se uma intervenção for estritamente fútil (sem benefício fisiológico), ela não é eticamente indicada nem mesmo a pedido da família."
+      },
+      {
+        "letra": "C",
+        "texto": "um tratamento potencialmente inapropriado e pode ser eticamente aceitável dependendo dos valores da paciente e de sua família.",
+        "correta": true,
+        "explicacao": "Correta. Em demência avançada, a gastrostomia é considerada um tratamento potencialmente inapropriado (pois não melhora sobrevida, não previne aspiração e nem melhora o estado nutricional), mas a decisão deve ser discutida e alinhada com os valores e preferências da paciente e da família."
+      },
+      {
+        "letra": "D",
+        "texto": "uma medida de suporte de vida e sua não realização representaria uma forma de eutanásia passiva.",
+        "correta": false,
+        "explicacao": "Incorreta. A suspensão ou não introdução de suporte artificial de nutrição e hidratação em pacientes terminais ou com demência avançada não constitui eutanásia passiva, mas sim ortotanásia."
+      }
+    ],
+    "id": "q_1796846045201_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 45 anos vem à consulta em uma UBS, com história de desânimo, sonolência, inapetência e dores diárias em braços, pernas e nas costas, que apareceram sem fator desencadeante há cerca de um mês. Durante a entrevista, ela se mostra evasiva, apática e nega qualquer tipo de trauma, acidente, crises com movimentos involuntários ou uso excessivo de força muscular no seu dia a dia. O exame físico é normal exceto por dor à palpação de alguns pontos dos membros e tronco e pela presença de um hematoma de 5cm x 7cm na região do flanco e. Que providências tomadas pela médica podem ajudar mais esta paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Rastrear depressão e violência doméstica, e encaminhá-la para serviços de psicologia e assistência social.",
+        "correta": true,
+        "explicacao": "Correta. A presença de hematomas inexplicados em locais incomuns (como o flanco), associada a sintomas somáticos, apatia e postura evasiva, levanta forte suspeita de violência doméstica, além de sofrimento psíquico/depressão, exigindo acolhimento e suporte multidisciplinar."
+      },
+      {
+        "letra": "B",
+        "texto": "Realizar a prova do laço e investigar discrasia sanguínea com exames laboratoriais, e encaminhá-la para serviço de hematologia.",
+        "correta": false,
+        "explicacao": "Incorreta, pois o quadro clínico e os achados não apontam primariamente para uma discrasia sanguínea, mas sim para questões psicossociais e possível violência."
+      },
+      {
+        "letra": "C",
+        "texto": "Prescrever antidepressivo, analgésico e relaxante muscular, e encaminhá-la para serviço de reumatologia.",
+        "correta": false,
+        "explicacao": "Incorreta, pois tratar apenas com medicamentos sem investigar a causa raiz (violência doméstica e sofrimento psíquico) negligencia a principal suspeita clínica do caso."
+      },
+      {
+        "letra": "D",
+        "texto": "Solicitar dosagem de TSH, T4 livre e ultrassonografia da tireoide, e encaminhá-la para serviço de endocrinologia.",
+        "correta": false,
+        "explicacao": "Incorreta, pois a investigação endócrina não aborda o achado físico crítico de hematoma inexplicado nem o contexto comportamental apresentado."
+      }
+    ],
+    "id": "q_1796846045201_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 60 anos, com queixa de astenia e dispneia aos esforços, teve confirmado o diagnóstico de câncer de mama, com metástases ósseas disseminadas. É viúva, mora sozinha e não quis se mudar para a casa da filha durante o tratamento. Faz as compras do dia a dia em um mercado ao lado de casa, mas precisa de ajuda para trazê-las. Embora precise sentar ou deitar-se durante alguns minutos, várias vezes ao dia, para descansar, consegue cuidar da casa e faz sua própria comida. Gosta de ler e assistir TV e usa a internet para pagar contas e conversar com os amigos. O escore ECOG - Eastern Cooperative Oncology Group Performance Status desta paciente é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "2.",
+        "correta": true,
+        "explicacao": "Correta. O ECOG 2 define um paciente capaz de autoadcuidado, mas incapaz de realizar qualquer trabalho ativo; fica fora da cama mais de 50% das horas de vigília (precisa descansar várias vezes ao dia, mas consegue caminhar e cuidar de si)."
+      },
+      {
+        "letra": "B",
+        "texto": "3.",
+        "correta": false,
+        "explicacao": "Incorreta. ECOG 3 indica capacidade apenas para autocuidado limitado, confinado à cama ou cadeira mais de 50% das horas de vigília, o que não condiz com a autonomia parcial descrita no caso."
+      },
+      {
+        "letra": "C",
+        "texto": "4.",
+        "correta": false,
+        "explicacao": "Incorreta. ECOG 4 indica incapacidade total para qualquer autocuidado, totalmente confinado à cama ou cadeira."
+      },
+      {
+        "letra": "D",
+        "texto": "5.",
+        "correta": false,
+        "explicacao": "Incorreta. ECOG 5 corresponde a óbito."
+      }
+    ],
+    "id": "q_1796846045201_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Opioides são uma classe de medicamentos fundamentais para manejo da dor aguda e da dor crônica. Por outro lado, estão entre as drogas responsáveis por causar dependência entre pacientes, gerando uma grande pressão entre profissionais de saúde pelo seu uso judicioso. Assinale a alternativa que apresenta uma atitude INCORRETA do profissional médico diante da pessoa com dor crônica, no que diz respeito ao uso de opioides de forma prolongada.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "O médico que maneja dor crônica deve sempre verificar se a pessoa usou outros analgésicos de forma otimizada e com a máxima dose tolerada.",
+        "correta": false,
+        "explicacao": "Correta como conduta (portanto alternativa incorreta no gabarito da questão, pois o enunciado pede a INCORRETA): é fundamental otimizar analgésicos não opioides antes ou em associação."
+      },
+      {
+        "letra": "B",
+        "texto": "Deve-se realizar uma anamnese detalhada e buscar ativamente histórico de dependência ou de uso inapropriado de substâncias.",
+        "correta": false,
+        "explicacao": "Correta como conduta (portanto alternativa incorreta para o enunciado): rastrear histórico de abuso de substâncias é essencial antes de prescrever opioides a longo prazo."
+      },
+      {
+        "letra": "C",
+        "texto": "Pacientes com comorbidades psiquiátricas graves não são candidatos para uso prolongado de opioides, independente da intensidade da dor, pois os riscos de abuso são considerados inaceitáveis.",
+        "correta": true,
+        "explicacao": "Correta. Esta afirmação é INCORRETA (sendo a resposta da questão): comorbidades psiquiátricas graves exigem cautela e monitoramento rigoroso, mas não constituem contraindicação absoluta ou proibição permanente para o uso de opioides se a dor for real e refratária."
+      },
+      {
+        "letra": "D",
+        "texto": "Opióides devem ser evitados em combinação com gabapentina, pois a relação entre mortes associadas a opioide e uso de gabapentina tem sido vista na literatura mais recente sobre o assunto.",
+        "correta": false,
+        "explicacao": "Afirmativa considerada válida nas diretrizes de cautela sobre depressão respiratória sinérgica (embora a C seja a incorreta mais ampla sobre exclusão de pacientes)."
+      },
+      {
+        "letra": "E",
+        "texto": "Quando consideramos prescrever opioides de forma prolongada para o paciente, é importante destacar que haverá indicações para suspensão ou manutenção da medicação.",
+        "correta": false,
+        "explicacao": "Correta como conduta: reavaliações periódicas sobre manter ou suspender o opioide fazem parte da boa prática clínica."
+      }
+    ],
+    "id": "q_1796846045201_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 82 anos está internada em fase terminal de vida devido à insuficiência cardíaca congestiva. Apresenta-se com falta de ar e secreção em via aérea superior. As medicações indicadas para alívio destes sintomas são, respectivamente,",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "meperidina e hioscina.",
+        "correta": false,
+        "explicacao": "Incorreta, pois a meperidina não é o opioide de escolha devido ao risco de acúmulo de metabólitos tóxicos (normeperidina) que causam convulsões."
+      },
+      {
+        "letra": "B",
+        "texto": "morfina e cetoprofeno.",
+        "correta": false,
+        "explicacao": "Incorreta, pois o cetoprofeno (AINE) não trata hipersecreção de vias aéreas e apresenta múltiplos riscos em pacientes terminais (nefrotoxicidade, sangramento)."
+      },
+      {
+        "letra": "C",
+        "texto": "clonazepam e salbutamol.",
+        "correta": false,
+        "explicacao": "Incorreta, pois o clonazepam não é o opioide de primeira escolha para dispneia e o salbutamol não resolve a 'sororoca' (secreção de fim de vida)."
+      },
+      {
+        "letra": "D",
+        "texto": "morfina e atropina.",
+        "correta": true,
+        "explicacao": "Correta. A morfina é a droga de escolha para o manejo da dispneia em cuidados paliativos, enquanto anticolinérgicos como a escopolamina ou atropina são indicados para o controle da hipersecreção brônquica terminal ('sororoca')."
+      }
+    ],
+    "id": "q_1796846045201_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 92 anos, em ar ambiente, internado por Doença Pulmonar Obstrutiva Crônica em fase terminal. Paciente evolui com dispneia e secreção abundante em via aérea superior. A dispneia é refratária ao tratamento com pressão positiva, corticoide e broncodilatador. Qual é a melhor conduta para alívio dos sintomas do paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Intubação orotraqueal e ventilação mecânica.",
+        "correta": false,
+        "explicacao": "Incorreta, pois trata-se de paciente em fase terminal com doença avançada, sendo medidas invasivas fúteis e desproporcionais."
+      },
+      {
+        "letra": "B",
+        "texto": "Morfina e Hioscina.",
+        "correta": true,
+        "explicacao": "Correta. A morfina é o opioide de escolha para o alívio da dispneia refratária, e a hioscina (escopolamina) atua como anticolinérgico para reduzir a hipersecreção de vias aéreas superiores ('sororoca')."
+      },
+      {
+        "letra": "C",
+        "texto": "Midazolan e Fenobarbital.",
+        "correta": false,
+        "explicacao": "Incorreta, pois o uso isolado de sedativos sem tratar a dispneia com opioide e a secreção com anticolinérgico não constitui o manejo adequado inicial dos sintomas."
+      },
+      {
+        "letra": "D",
+        "texto": "Hioscina e Fentanil",
+        "correta": false,
+        "explicacao": "Incorreta, embora o fentanil seja opioide, a morfina é a primeira escolha padrão para dispneia na maioria dos cenários clínicos descritos."
+      },
+      {
+        "letra": "E",
+        "texto": "Atropina e Fenobarbital.",
+        "correta": false,
+        "explicacao": "Incorreta pela ausência de um opioide de ação padrão para a dispneia refratária."
+      }
+    ],
+    "id": "q_1796846045201_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
     "enunciado": "Homem de 25 anos com sarcoma alveolar de partes moles em coxa esquerda há três anos, vem com piora do controle álgico nas últimas semanas. Refere dor de intensidade 8/10 na maior parte do tempo, com irradiação para terço distal de membro. Há uma semana foi aumentada a dose do opioide em 50% com melhora parcial (intensidade 5/10), mas com piora da náusea. Está em uso de dipirona 2 g VO a cada 6 h, morfina 30 mg VO 4/4h e gabapentina 300 mg 3x ao dia. A melhor hipótese diagnóstica e conduta são:",
     "alternativas": [
       {
