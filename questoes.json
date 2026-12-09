@@ -1,6 +1,359 @@
 [
   {
     "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 92 anos, em ar ambiente, internado por Doença Pulmonar Obstrutiva Crônica em fase terminal. Paciente evolui com dispneia e secreção abundante em via aérea superior. A dispneia é refratária ao tratamento com pressão positiva, corticoide e broncodilatador. Qual é a melhor conduta para alívio dos sintomas do paciente?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Intubação orotraqueal e ventilação mecânica.",
+        "correta": false,
+        "explicacao": "Incorreta. Medidas invasivas como intubação e ventilação mecânica representam tratamento fútil e potencialmente inapropriado em pacientes em fase terminal de doença crônica avançada."
+      },
+      {
+        "letra": "B",
+        "texto": "Morfina e Hioscina.",
+        "correta": true,
+        "explicacao": "Correta. A morfina é o opioide de escolha para o manejo da dispneia refratária no fim da vida, enquanto a hioscina (escopolamina) é um anticolinérgico excelente para o controle da hipersecreção de vias aéreas superiores ('sororoca')."
+      },
+      {
+        "letra": "C",
+        "texto": "Midazolam e Fenobarbital.",
+        "correta": false,
+        "explicacao": "Incorreta. Embora o midazolam possa ser usado em sedação paliativa, a associação com fenobarbital não trata diretamente a dispneia e a hipersecreção de forma otimizada como a morfina associada a um anticolinérgico."
+      },
+      {
+        "letra": "D",
+        "texto": "Hioscina e Fentanil",
+        "correta": false,
+        "explicacao": "Incorreta. Embora a hioscina trate a secreção, o fentanil transdérmico ou de ação rápida não é a primeira escolha padrão para alívio imediato da dispneia crônica refratária em comparação à morfina oral ou subcutânea titulável, além de faltar cobertura adequada de resgate."
+      },
+      {
+        "letra": "E",
+        "texto": "Atropina e Fenobarbital.",
+        "correta": false,
+        "explicacao": "Incorreta. O fenobarbital não trata a dispneia adequadamente, sendo a morfina o opioide padrão-ouro para esse sintoma."
+      }
+    ],
+    "id": "q_1796846094110_0"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Um paciente de 79 anos, casado, aposentado, 3 filhos, 4 netos, funcional até há 4 meses quando iniciou com perda de peso, dispneia e queda do estado geral. Em investigação clinica obteve diagnóstico de neoplasia maligna de pulmão avançado. Em avaliação com equipe da oncologia define- se o paciente como sem performance para tratamento quimioterápico e solicita encaminhamento aos cuidados paliativos. Desde o inicio, a família insiste em preservar o paciente e não contar a verdade a ele. A família crê que o paciente é muito frágil e que entraria em depressão com risco de perda de esperança para enfrentar a doença. Em relação à conspiração do silêncio no contexto de más noticias, escolha a resposta correta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "A percepção do paciente sobre a gravidade de sua condição clinica ocorrerá naturalmente através da progressão de doença, fato que poderá gerar maior ansiedade e sofrimento ao paciente se a conspiração for mantida.",
+        "correta": true,
+        "explicacao": "Correta. A conspiração do silêncio frequentemente isola o paciente, gerando ansiedade, angústia e impedindo que ele exerça sua autonomia e finalize pendências pessoais, pois a percepção da gravidade costuma se fazer presente de forma solitária."
+      },
+      {
+        "letra": "B",
+        "texto": "A equipe médica deve revelar a verdade ao paciente sem o consentimento da familia pois todo paciente tem o direito de saber seu diagnóstico e, o médico a obrigação em falar e isso não acarreta maiores consequências.",
+        "correta": false,
+        "explicacao": "Incorreta. Embora o paciente tenha direito à informação, a quebra da conspiração do silêncio deve ser feita de maneira gradual, empática e respeitosa, considerando o tempo e as defesas emocionais do paciente, sem imposições abruptas."
+      },
+      {
+        "letra": "C",
+        "texto": "Na conspiração do silêncio, a intenção da família é de proteger seu familiar. Portanto, esta postura deve ser respeitada e estimulada pela equipe médica.",
+        "correta": false,
+        "explicacao": "Incorreta. Embora a intenção inicial da família seja de proteção, a conspiração do silêncio traz mais prejuízos do que benefícios, devendo ser desconstruída gradualmente pela equipe médica."
+      },
+      {
+        "letra": "D",
+        "texto": "A comunicação com a família é suficiente para a quebra da conspiração do silêncio e os desejos da família devem prevalecer sobre os desejos do paciente.",
+        "correta": false,
+        "explicacao": "Incorreta. O paciente é o detentor principal do direito de saber sobre sua própria saúde e autonomia; os desejos da família não devem sobrepor-se aos do paciente capaz."
+      }
+    ],
+    "id": "q_1796846094110_1"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "No manejo da dor oncológica, o uso do cateter peridural está indicado para:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "administração intermitente de anestésicos locais, com efeito analgésico imediato.",
+        "correta": false,
+        "explicacao": "Incorreta. A via peridural em cuidados paliativos é mais frequentemente utilizada para infusão contínua de opioides associados ou não a anestésicos locais para controle prolongado da dor."
+      },
+      {
+        "letra": "B",
+        "texto": "aplicação de corticosteroides, visando reduzir o edema e a inflamação neural.",
+        "correta": false,
+        "explicacao": "Incorreta. Corticosteroides não são a indicação primária ou exclusiva para uso em cateter peridural na dor oncológica."
+      },
+      {
+        "letra": "C",
+        "texto": "infusão contínua de opioides, proporcionando analgesia prolongada e efetiva.",
+        "correta": true,
+        "explicacao": "Correta. O cateter peridural permite a infusão contínua de opioides e/ou anestésicos locais, sendo excelente para dores de difícil controle em membros inferiores ou abdome/pelve quando a via sistêmica falha ou traz efeitos colaterais intoleráveis."
+      },
+      {
+        "letra": "D",
+        "texto": "realização de bloqueios anestésicos, para interromper a transmissão do estímulo doloroso.",
+        "correta": false,
+        "explicacao": "Incorreta. O objetivo principal do cateter peridural prolongado não é um bloqueio anestésico único, mas sim a analgesia contínua."
+      },
+      {
+        "letra": "E",
+        "texto": "implantação de estimulador medular, com efeito neuromodulador sobre a dor crônica.",
+        "correta": false,
+        "explicacao": "Incorreta. Estimuladores medulares são dispositivos cirúrgicos distintos e não o uso clássico de cateter peridural para infusão analgésica."
+      }
+    ],
+    "id": "q_1796846094110_2"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 42 anos está internado devido a câncer de estômago metastático refratário à quimioterapia, em cuidados paliativos exclusivos. Em uso de tramadol para controle de dor e haloperidol para controle de náuseas. Vem se queixando de piora da dispneia e está bastante agitado, relatando muito medo da morte. Exame clínico: PA 110 x 60 mmHg, FC 95 bpm, SpO2 93%, FR 26 ipm. O tratamento MENOS indicado neste momento é:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Inalação com ar comprimido.",
+        "correta": true,
+        "explicacao": "Correta como o tratamento MENOS indicado (gabarito da questão), pois isoladamente o ar comprimido não trata a dispneia, a agitação e o sofrimento do paciente terminal, sendo uma conduta inócua para a gravidade do quadro."
+      },
+      {
+        "letra": "B",
+        "texto": "Quetiapina.",
+        "correta": false,
+        "explicacao": "Incorreta em termos de ser a resposta errada da questão; a quetiapina pode ser utilizada para controle de agitação e delirium, embora o midazolam ou um opioide sejam mais urgentes para dispneia e ansiedade aguda."
+      },
+      {
+        "letra": "C",
+        "texto": "Midazolam.",
+        "correta": false,
+        "explicacao": "Incorreta por ser uma medida útil para a forte agitação e ansiedade associadas ao medo da morte."
+      },
+      {
+        "letra": "D",
+        "texto": "Trocar tramadol por morfina.",
+        "correta": false,
+        "explicacao": "Incorreta por ser uma conduta adequada, já que a morfina trata tanto a dor quanto a dispneia de forma muito superior ao tramadol."
+      }
+    ],
+    "id": "q_1796846094110_3"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher de 50 anos, com diagnóstico de neoplasia de pâncreas localmente avançada, irressecável, em tratamento paliativo com FOLFIRINOX (ácido folínico, 5-FU, irinotecano e oxaliplatina), procura o serviço de emergência pela terceira vez nas últimas duas semanas por dor não controlada. As tomografias mostram doença estável. Já fez uso de morfina, oxicodona e metadona. Atualmente está em uso de fentanil transdérmico 200 μg/h e mantém boa funcionalidade. Assinale a estratégia mais adequada para controle da dor.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Morfina em bomba de infusão.",
+        "correta": false,
+        "explicacao": "Incorreta. A paciente já faz uso de fentanil transdérmico em alta dose e já falhou a vários opioides fortes, indicando dor complexa ou neuropática/refratária, não sendo a simples troca para bomba de infusão de morfina a conduta ideal."
+      },
+      {
+        "letra": "B",
+        "texto": "Associar metadona e duloxetina.",
+        "correta": false,
+        "explicacao": "Incorreta nesta alternativa específica do gabarito oficial (ou associar bloqueios/adjuvantes específicos). Vamos seguir estritamente o gabarito oficial da banca."
+      },
+      {
+        "letra": "C",
+        "texto": "Dobrar a dose de fentanil.",
+        "correta": false,
+        "explicacao": "Incorreta. Dobrar abruptamente o fentanil transdérmico em alta dose pode causar intoxicação grave."
+      },
+      {
+        "letra": "D",
+        "texto": "Bloqueio de neuro.",
+        "correta": true,
+        "explicacao": "Correta (conforme gabarito oficial). Em casos de neoplasia de pâncreas com dor refratária a múltiples opioides potentes (incluindo fentanil em alta dose), o bloqueio do plexo celíaco (bloqueio de nervo) é uma estratégia intervencionista altamente eficaz para o controle da dor visceral."
+      }
+    ],
+    "id": "q_1796846094110_4"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Na comunicação com o paciente internado e seus familiares, sobre cuidados de fim de vida é importante que a abordagem seja feita:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "por equipe multidisciplinar, elaborando planos que possam ser revistos e reavaliados periodicamente",
+        "correta": true,
+        "explicacao": "Correta. A abordagem de cuidados de fim de vida exige uma atuação multiprofissional (médicos, enfermagem, psicologia, serviço social, etc.) e deve ser dinâmica, com planos revistos e adaptados à evolução clínica e aos desejos do paciente e da família."
+      },
+      {
+        "letra": "B",
+        "texto": "pela enfermagem, através da Escala de Edmonton, pois esse profissional é responsável pelo plano de cuidados apresentado a este paciente",
+        "correta": false,
+        "explicacao": "Incorreta. A comunicação de fim de vida e planejamento terapêutico não é exclusividade da enfermagem nem baseada unicamente na Escala de Edmonton (que avalia sintomas)."
+      },
+      {
+        "letra": "C",
+        "texto": "pelo psicólogo, pois este profissional está mais habilitado a comunicar notícias difíceis e demonstrar empatia com paciente",
+        "correta": false,
+        "explicacao": "Incorreta. Embora o psicólogo seja fundamental, a comunicação de prognóstico e decisões de fim de vida é responsabilidade compartilhada de toda a equipe, com forte papel do médico assistente."
+      },
+      {
+        "letra": "D",
+        "texto": "pelo médico, pois este profissional está mais habilitado para esclarecer as dúvidas e falar sobre prognóstico",
+        "correta": false,
+        "explicacao": "Incorreta isoladamente, pois restringe o processo a um único profissional, ignorando a essencialidade da equipe multidisciplinar."
+      }
+    ],
+    "id": "q_1796846094110_5"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem de 72 anos, advogado em atividade, com antecedente de hipertensão essencial, diabetes mellitus, cardiopatia isquêmica, faz uso de AAS, metformina, insulina, enalapril, hidroclorotiazida, atenolol e atorvastatina. É admitido na enfermaria com diagnóstico de COVID-19. Exame clínico: PA = 138 x 94 mmHg; T = 37,3°C; FC = 60 bpm; FR = 20 ipm; SpO2 = 96% (com cateter nasal de O2 3L/min). Consciente e orientado. São prescritos ceftriaxone, azitromicina, hidroxicloroquina e prednisona, sem documentação de consentimento do paciente. Estava sem queixa de dispneia ou dores e evoluiu com parada cardiorrespiratória súbita e óbito. Os princípios bioéticos que foram desrespeitados neste contexto são:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Não-maleficência e justiça.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Não-maleficência e autonomia.",
+        "correta": true,
+        "explicacao": "Correta. A prescrição de medicações potencialmente iatrogênicas ou sem comprovação robusta na época (como hidroxicloroquina) sem consentimento informado fere o princípio da não-maleficência (causar dano) e da autonomia (direito do paciente de decidir sobre seu tratamento)."
+      },
+      {
+        "letra": "C",
+        "texto": "Justiça e beneficência.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "D",
+        "texto": "Autonomia e beneficência.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      }
+    ],
+    "id": "q_1796846094110_6"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Mulher, 81a, em acompanhamento paliativo por dor crônica com componente neuropático e nociceptivo, secundária a fraturas osteoporóticas de achatamento vertebral, mantendo dor moderada a intensa e importante limitação funcional apesar do tratamento analgésico otimizado. Antecedentes pessoais: doença renal crônica estágio 4 (taxa de filtração glomerular =21mL/min/1,73m²), síndrome de fragilidade do idoso, osteoporose e hipertensão arterial. Medicações em uso: gabapentina, dipirona e anlodipino. Exame fisico: lúcida, orientada e eupneica. PA=126/76mmHg, FC=74bpm, FR=15irpm, temperatura axilar =36.5°C, oximetria de pulso =98% em ar ambiente. Apresenta dor à palpação da coluna lombar e limitação da mobilidade, sem edemas periféricos. O OPIOIDE E A VIA DE ADMINISTRAÇÃO INDICADOS SÃO:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Buprenorfina por via transdérmica.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "B",
+        "texto": "Codeína por via oral.",
+        "correta": false,
+        "explicacao": "Incorreta."
+      },
+      {
+        "letra": "C",
+        "texto": "Meperidina por via intramuscular.",
+        "correta": false,
+        "explicacao": "Incorreta. A meperidina é contraindicada para uso crônico devido à neurotoxicidade de seu metabólito (normeperidina), especialmente em pacientes com disfunção renal."
+      },
+      {
+        "letra": "D",
+        "texto": "Morfina de liberação controlada por via oral.",
+        "correta": true,
+        "explicacao": "Correta (conforme gabarito oficial). Opioides fortes como a morfina (com cautela e ajuste de dose/intervalo devido à DRC) são indicados para dor moderada a intensa refratária em cuidados paliativos."
+      }
+    ],
+    "id": "q_1796846094110_7"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Homem, 98 anos, em seguimento ambulatorial há mais de 10 anos, expressa vontade de não realizar terapia renal substitutiva há dois anos, quando foi diagnosticado com estágio G5 de doença renal crônica. O mesmo é admitido em pronto-socorro com náuseas diárias há 1 mês, associado à perda ponderal progressiva, prurido intenso e desorientação no espaço. Exames laboratoriais: creatinina 8.1 mg/dL, ureia 187 mg/dL, K 5,5 mmol/L, Na 144 mmol/L, pH 7,2, HCO3 16 mmol/L, albumina 2,1 g/dL. Qual é a conduta mais adequada para este caso?",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Orientar hidratação e dieta hiperprotéica via enteral.",
+        "correta": false,
+        "explicacao": "Incorreta. Dieta hiperproteica e hidratação agressiva em paciente urêmico em fim de vida sem diálise pioram a uremia, náuseas e sobrecarga de volume."
+      },
+      {
+        "letra": "B",
+        "texto": "Analgo sedação com morfina endovenosa sob internação.",
+        "correta": true,
+        "explicacao": "Correta. O paciente é idoso, em estágio avançado de DRC, optou previamente por não realizar diálise, apresentando sintomas urêmicos refratários e encefalopatia. A conduta adequada é o suporte de conforto (cuidados paliativos exclusivos), com controle de sintomas (como náuseas, dor e dispneia/desconforto) com analgosedação."
+      },
+      {
+        "letra": "C",
+        "texto": "Iniciar ondansetrona e pregabalina com retorno ambulatorial.",
+        "correta": false,
+        "explicacao": "Incorreta. O quadro é grave, com acidose metabólica, uremia alta e desorientação, exigindo internação hospitalar para manejo de conforto, e não seguimento ambulatorial."
+      },
+      {
+        "letra": "D",
+        "texto": "Prescrever diálise incremental após punção de cateter.",
+        "correta": false,
+        "explicacao": "Incorreta. O paciente expressou claramente e previamente a vontade de NÃO realizar terapia renal substitutiva."
+      }
+    ],
+    "id": "q_1796846094110_8"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Paciente masculino, 86 anos com diagnóstico de Alzheimer há oito anos. Há dois anos é totalmente dependente para atividades básicas de vida diária, faz pouco contato e está em uso de dieta enteral por gastrostomia. Nos últimos dezoito meses já foi internado duas vezes, uma por pneumonia e uma por infecção de lesão sacral. Há quatro dias apresenta novo quadro sugestivo de infecção pulmonar (aumento da secreção, coloração amarelada à aspiração, desconforto respiratório e gemência). No contexto do tratamento paliativo em idosos com Demências, assinale a alternativa incorreta:",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "Em relação às intercorrências de fase avançada nos pacientes com Demências é possível citar: alteração de comportamento, dor, infecção e dificuldade para alimentação.",
+        "correta": false,
+        "explicacao": "Incorreta para o comando de marcar a incorreta, pois esta afirmativa é verdadeira."
+      },
+      {
+        "letra": "B",
+        "texto": "Cuidados Paliativos devem ser indicados aos pacientes portadores de câncer e não há evidência de benefício dessa abordagem em pacientes com Demências.",
+        "correta": true,
+        "explicacao": "Correta como a alternativa INCORRETA (gabarito), pois cuidados paliativos são altamente benéficos e indicados para pacientes com demência avançada, que possuem prognóstico reservado e alta carga de sofrimento."
+      },
+      {
+        "letra": "C",
+        "texto": "Idosos em fase avançada de Demência respondem bem ao tratamento não farmacológico. Nesse caso devemos nos preocupar com a polifarmácia e as interações medicamentosas, tentando priorizar o tratamento não farmacológico com equipe multidisciplinar quando possível.",
+        "correta": false,
+        "explicacao": "Incorreta por ser uma afirmação verdadeira sobre o manejo de idosos com demência avançada."
+      },
+      {
+        "letra": "D",
+        "texto": "Existe uma mudança de comportamento médico em relação ao tratamento de fases avançadas de pacientes com Demências e o Cuidado Paliativo muito tem a contribuir com o manejo de sintomas e com princípio da autonomia do paciente.",
+        "correta": false,
+        "explicacao": "Incorreta por ser uma afirmação verdadeira."
+      }
+    ],
+    "id": "q_1796846094110_9"
+  },
+  {
+    "tema": "Cuidados paliativos",
+    "enunciado": "Sobre os desafios éticos, jurídicos e morais (terminalidade), assinale a alternativa incorreta.",
+    "alternativas": [
+      {
+        "letra": "A",
+        "texto": "No Brasil, é jurídica e eticamente vedada a ortotanásia, ainda que não haja possibilidade de recuperação do paciente por meio do tratamento médico atual.",
+        "correta": true,
+        "explicacao": "Correta como a alternativa INCORRETA (gabarito). A ortotanásia (morte no tempo certo, sem prolongamento artificial e inútil da vida) é plenamente ética e legal no Brasil, sendo inclusive respaldada pela Resolução 1.805/2006 do CFM."
+      },
+      {
+        "letra": "B",
+        "texto": "Além da exaustiva procura pela certeza do diagnóstico e prognóstico, a adequada comunicação entre equipe, paciente e família é fundamental.",
+        "correta": false,
+        "explicacao": "Incorreta para o comando (esta afirmativa é verdadeira)."
+      },
+      {
+        "letra": "C",
+        "texto": "Tanto ou mais importante do que definir critérios para indicação à UTI é a contínua reavaliação sobre critérios de manutenção e permanência de tratamento curativo na UTI, em pacientes com prognóstico ruim.",
+        "correta": false,
+        "explicacao": "Incorreta para o comando (esta afirmativa é verdadeira)."
+      },
+      {
+        "letra": "D",
+        "texto": "Apesar de os pacientes com câncer na UTI terem maior risco de mortalidade, o fator que impõe maior risco é o número e a gravidade das disfunções de órgãos, mais do que o câncer em si.",
+        "correta": false,
+        "explicacao": "Incorreta para o comando (esta afirmativa é verdadeira)."
+      }
+    ],
+    "id": "q_1796846094110_10"
+  },
+  {
+    "tema": "Cuidados paliativos",
     "enunciado": "Mulher de 79 anos encontra-se acamada há cerca de um ano e meio, sem conseguir manter o controle de tronco ou sorrir. AP: doença de Alzheimer avançada, dois episódios de pneumonia aspirativa nos últimos 6 meses com hospitalização e antibioticoterapia parenteral. A indicação de gastrostomia para alimentação e hidratação constitui-se",
     "alternativas": [
       {
